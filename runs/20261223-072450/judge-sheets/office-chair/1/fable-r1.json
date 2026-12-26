@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Very close match with all parts present; backrest top slightly more rounded with heavier cushion panelling, height lever more prominent, and finish a little glossier than the reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present and proportions close; backrest top is more rounded and tapered than the reference's squarer one, lever sticks out more, upholstery looks slightly smoother and more uniform.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Squarish backrest matches well, but seat and arms look more compact with a more upright back, the base sits forward so a caster pokes out in the top view, and the arm loop shape differs slightly.",
+   "tool": "threejs"
+  }
+ ]
+}

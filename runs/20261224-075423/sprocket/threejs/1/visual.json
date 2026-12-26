@@ -1,0 +1,33 @@
+{
+ "score": 3.25,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.333,
+   "clean_geometry": 4.0,
+   "score": 3.083,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present with close proportions, but tooth edges and recesses are sharper and the finish is dark reflective metal instead of rough matte white.",
+    "C r1: All parts and their layout closely match, but edges and tooth reliefs are more sharply defined and the finish is grey metallic instead of matte white.",
+    "B r2: The overall layout matches closely, but the hub opening has a round upper lip and teeth have sharper edges; the finish is metallic grey instead of matte white."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.417,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches the 13-tooth sprocket with splined bore, raised hub ring and eight holes; the finish is mid-grey brushed metal instead of the reference's plain matte white.",
+    "C r1: Same accurate sprocket layout with extra scooped tooth-root dimples; the uniform satin finish is clean but mid-grey metal rather than the matte white of the reference.",
+    "B r2: Same sprocket with all teeth, holes, hub and splines correctly placed; bore edge looks slightly more chamfered from the top, and the mid-grey satin metal is clearly darker than the matte white reference."
+   ]
+  }
+ }
+}

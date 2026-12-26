@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view, including all bores, holes and the underside pocket; the only real difference is a saturated tan/gold colour instead of the reference's white-grey.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry is effectively identical to the reference, with only tiny differences inside the large bore; the colour is a dull tan-brown rather than white-grey.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts are present and the pale cream is closest to the reference white, but the raised top plate runs the full depth instead of only the middle (side and low side views), leaving a ridge at the slot edge in the behind view.",
+   "tool": "moon"
+  }
+ ]
+}

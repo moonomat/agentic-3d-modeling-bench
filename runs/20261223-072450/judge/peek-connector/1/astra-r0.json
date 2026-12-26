@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Shapes, holes and recesses closely match; the surface is tan-brown instead of the reference\u2019s neutral white-grey.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Most features match, but thin projecting edges appear around the end sections, and the finish is cream rather than neutral white-grey.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry and feature placement closely match; the finish is distinctly yellow-gold instead of neutral white-grey.",
+   "tool": "threejs"
+  }
+ ]
+}

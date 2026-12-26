@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts and proportions match closely, but the finish is darker and more metallic than the reference, one boss holds a black ring insert, and a dark jagged artefact shows at the centre in the below view.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Light matte grey is closest in colour, but the gusset web under the mounting ear and the raised plate on the back are missing, ribs are simplified, and chrome inserts and a shiny inner rim are not in the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 4,
+   "reason": "Near-identical geometry including ribs, bosses, gusset and back plate; the main difference is a somewhat darker, glossier metallic finish than the reference's light matte grey.",
+   "tool": "threejs"
+  }
+ ]
+}

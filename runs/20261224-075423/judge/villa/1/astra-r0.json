@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main building matches closely, but roof parapets and projecting boundary walls are missing or reduced; glazing is too dark, doors are grey, and the base has triangular surface artefacts.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main volumes and balconies match well, but roof parapets and boundary walls are incomplete; glazing is too transparent with dark frames, paving is greenish, and the base shows triangular artefacts.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Building proportions largely match, but roof parapets and boundary walls are reduced; transparent glazing and heavy dark frames differ markedly, with visible seams and triangular artefacts at the base.",
+   "tool": "threejs"
+  }
+ ]
+}

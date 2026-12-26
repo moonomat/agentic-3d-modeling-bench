@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 22,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Parts and proportions closely match; the rim is brighter and smoother, with less weathering on the hub and tyre.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All main parts are present, but tread grooves are shallower and interrupted, and the metal has a paler, mottled finish.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Shapes and layout closely match, but the tyre is smoother and more uniformly brown, while the rim and hub are brighter.",
+   "tool": "blender"
+  }
+ ]
+}

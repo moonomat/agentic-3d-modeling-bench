@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present, but the backrest is shorter and squarer, the gas column thinner, the base legs flat rather than sloped, and the lever is oversized and sticks out; upholstery reads slightly greyer and glossier, with a pale fringe at the seat front.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Close match in proportions and padding layout; base legs are flatter and the lever longer than the reference, the upholstery is a little lighter and shinier, and there is a pale fringe on the seat front edge.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closest of the three: proportions, panel layout and dark matte finish match well; the main differences are the flatter star base, the longer lever and a slightly rounder seat front.",
+   "tool": "moon"
+  }
+ ]
+}

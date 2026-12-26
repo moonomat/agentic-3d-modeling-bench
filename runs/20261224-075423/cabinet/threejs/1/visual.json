@@ -1,0 +1,33 @@
+{
+ "score": 3.208,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 4.0,
+   "score": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Overall form and eight panels match, but the back has a more pronounced surrounding inset border, and the casing is golden brown instead of cool grey.",
+    "A r1: Parts and proportions closely match, but the golden-brown casing and cream panels differ strongly from the reference\u2019s cool grey finish.",
+    "C r2: Parts and layout closely match, but the golden-brown casing and darker rear panel differ substantially from the reference\u2019s cool-grey finish."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.333,
+   "clean_geometry": 4.0,
+   "score": 3.083,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Same overall box and drawer layout, but the back is a recessed panel with a full four-sided frame rather than the reference's left and bottom rails, and the carcass is the darkest, most saturated orange-tan of the three.",
+    "A r1: Same cabinet with eight drawer fronts, but the body is a saturated tan-brown wood colour instead of the reference's uniform pale grey-white, and the back panel is framed with a lip on all four sides rather than only two.",
+    "C r2: Front and proportions match, but the back panel is recessed inside a full four-sided frame, unlike the reference's back with slots on two edges; the body is a saturated brown-tan, the furthest from the pale grey-white."
+   ]
+  }
+ }
+}

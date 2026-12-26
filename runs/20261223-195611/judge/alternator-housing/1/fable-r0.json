@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All bosses, ribs, windows, lug wedge and raised bar match closely; main miss is the finish: noticeably darker, mottled grey with bright white machined faces instead of the uniform pale matte grey.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and proportions right, but the wedge under the mounting lug is straight rather than tapered and the upright pin has a cone tip; finish is mid-grey, somewhat darker than the reference, with a few brighter machined faces.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Closest pale colour, but the raised bar under the lug is missing, the lug wedge is a stepped block, the central hub gains an extra ring, and the upright pin is malformed; inner rim is too glossy and a seam shows on the lug wall.",
+   "tool": "moon"
+  }
+ ]
+}

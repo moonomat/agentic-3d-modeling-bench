@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main building and balconies match closely, but roof parapets and tall boundary-wall sections are missing; glazing is clearer with dark frames, railings are dark, and the garage is grey instead of brown.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main volumes match, but roof parapets and boundary-wall sections are missing; dark screens and railings, transparent glazing and greenish paving differ, with conspicuous overlapping railing lines.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Overall massing matches, but roof parapets, horizontal facade bands and boundary-wall sections are absent; glazing and railings are darker, doors are grey, and paving is greenish.",
+   "tool": "moon"
+  }
+ ]
+}

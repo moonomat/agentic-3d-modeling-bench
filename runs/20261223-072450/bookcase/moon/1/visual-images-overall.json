@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts and proportions match closely, but the wood is lighter with oversized swirling grain and more pronounced shelf edging.",
+    "C r1: Parts and layout closely match, but the finish is much lighter with conspicuous swirling grain instead of the reference's darker, mottled wood.",
+    "B r2: All main parts and proportions match closely, but the wood is lighter with exaggerated swirling grain and small irregularities along panel edges."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches closely (five shelves, X-braced sides, cornice top, feet), but the wood is much paler and greyer tan with a swirly grain instead of the reference's dark reddish-brown, and shelf edges are fainter in the front view.",
+    "C r1: Structure and proportions match; wood is a paler, greyish walnut with swirly burl grain rather than the reference's dark red-brown, and the shelf edges read faintly from the front.",
+    "B r2: All parts and proportions match, with clean geometry, but the finish is a pale, greyish walnut with swirly grain instead of the darker, warm reddish-brown of the reference."
+   ]
+  }
+ }
+}

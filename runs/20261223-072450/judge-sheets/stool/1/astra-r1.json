@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts are present, but the seat is wider and the wood has stronger striping, glossier highlights and conspicuously pale underside joints.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closely matches the structure, but the seat is wider and the wood is darker with more pronounced grain bands.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Complete and clean, with a wider seat and more strongly striped wood grain; the warm colour is close to the reference.",
+   "tool": "moon"
+  }
+ ]
+}

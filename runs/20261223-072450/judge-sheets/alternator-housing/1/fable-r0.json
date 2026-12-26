@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 10,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present and well placed, but the finish is noticeably darker and shinier than the light matte cast metal, with a black spot in one top boss and a small dark jagged artefact inside the underside.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Complete and clean with a tone close to the reference, but the top ribs and mounting ear are flatter and softer, and the surface is a more uniform grainy grey with less cast detail.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 4,
+   "reason": "Very close match in every part, rib and boss; only slightly darker and more contrasty than the lighter matte reference.",
+   "tool": "threejs"
+  }
+ ]
+}

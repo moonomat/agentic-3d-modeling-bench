@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 19,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Parts and proportions closely match, but the golden-brown casing and cream panels differ strongly from the reference\u2019s cool grey finish.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Parts, proportions and recessed back closely match, but the pale beige casing and warm off-white panels replace the reference\u2019s cool grey colours.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry and panel layout closely match, but the tan casing and cream-grey panels are warmer than the reference\u2019s uniform cool grey finish.",
+   "tool": "blender"
+  }
+ ]
+}

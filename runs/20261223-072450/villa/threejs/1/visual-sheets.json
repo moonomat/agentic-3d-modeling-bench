@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Main building and balconies are present, but roof parapets are missing, the boundary wall has a diagonal profile, and dark window frames, green paving and a grey garage replace the reference finishes.",
+    "C r1: Lighter blue glazing is closer, but dark frames, gray doors and greenish paving differ; roof parapets and boundary walls are simplified, with an incorrect diagonal front-base edge.",
+    "B r2: Building proportions and pale glazing are close, but roof parapets are missing, paving is greenish, doors are grey instead of brown, and the front boundary is diagonally distorted."
+   ]
+  },
+  "fable": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All massing, balconies, railings and the roof glass box are present and well placed; the ramp/base reads as a green wedge instead of a light walled plinth, the glazing has heavy dark frames rather than light blue glass, and the cream roof trim and brown garage door are missing.",
+    "C r1: Accurate massing with bluish glazing closest to the reference, but the ground is green rather than light grey, the brown garage door and cream roof trim are missing, and the base is a sloped wedge.",
+    "B r2: Same faithful massing with mullioned glazing slightly closer to the blue reference glass, but still darker and heavier-framed; ramp and forecourt are green instead of light grey, with no brown door or cream roof trim, and a wedge-shaped base."
+   ]
+  }
+ }
+}

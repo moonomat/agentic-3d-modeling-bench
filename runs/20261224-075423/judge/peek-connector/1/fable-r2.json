@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view (all bores, recesses and the top boss present); the only difference is colour: matte tan/beige instead of the reference's neutral light grey-white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view; colour is a saturated golden tan, the furthest of the three from the reference's neutral light grey-white, though the matte finish is right.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view; colour is a pale cream, close to but slightly warmer than the reference's neutral light grey-white.",
+   "tool": "moon"
+  }
+ ]
+}

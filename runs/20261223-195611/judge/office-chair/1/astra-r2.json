@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 20,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All main parts are present, but cushions are more inflated and smooth, controls are oversized, and the seat and back edges have awkward projecting layers.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Cushions are rounder and more segmented, the seat is shorter, controls protrude farther, and layered seat edges show visible surface artefacts; upholstery lacks the reference's wrinkles.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "The back is flatter and squarer, cushions are more uniformly rounded, the base has a different orientation, and sharp projecting back edges reduce cleanliness; upholstery is less naturally wrinkled.",
+   "tool": "blender"
+  }
+ ]
+}

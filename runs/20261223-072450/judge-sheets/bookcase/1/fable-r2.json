@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present with matching proportions and X side braces, but the wood is much lighter and less red than the reference, and the dark shelves contrast with the pale frame, unlike the uniform reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Complete bookcase with correct shelf count and X sides, but the wood is pale tan rather than rich reddish-brown, the shelf lines are faint from the front, and there are small stray marks on the side frame.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closest match: same structure, shelf layout and X braces with clean geometry; the wood is a medium brown that is somewhat lighter and less red than the reference, with slightly darker shelves.",
+   "tool": "blender"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All major parts and proportions match closely, but the wood is lighter with oversized swirling grain and more pronounced shelf edging.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Structure and brace placement closely match; the wood is lighter and less mottled, with darker shelf surfaces and more visible edge trim.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main structure matches closely, but pale broadly patterned panels contrast with dark shelves, and small edge specks and panel-joint gaps are visible.",
+   "tool": "threejs"
+  }
+ ]
+}

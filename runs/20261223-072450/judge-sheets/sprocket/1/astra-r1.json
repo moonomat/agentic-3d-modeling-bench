@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All main features are present, but teeth are more angular, the bore rim is more beveled, and the dark metallic finish differs strongly from the matte white reference; some surfaces appear faceted.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closely matches the part layout and splined opening, but has sharper tooth tips, a more rounded hub transition, and a brushed metallic finish instead of matte white.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Reproduces all main features with clean geometry, but teeth are more angular, the bore rim is more beveled, and the reflective gray metal differs strongly from the matte white reference.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.708,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.667,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present and clean, but upper shelf spacing differs slightly and the wood has larger knots and smoother, darker shelf grain.",
+    "C r1: Structure closely matches and geometry is clean; wood has larger grain and knots, darker shelves, and less mottled weathering.",
+    "B r2: Structure and proportions closely match; the brown finish is similar but has broader grain and less mottled surface variation."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present with matching proportions, X side braces and five shelves; wood is a slightly duller, less reddish brown and the back panel lacks the reference's warm mottled sheen, with a few dark knots added.",
+    "C r1: Geometry matches the reference and the dark brown tone is closest; it is slightly less red and saturated, with visible knots and grain on the back panel where the reference is smooth.",
+    "B r2: Geometry and proportions effectively identical to the reference; dark brown wood is close but less red and saturated, the back panel is plain grained wood with dark knots rather than the reddish mottled finish, and shelves are slightly darker."
+   ]
+  }
+ }
+}

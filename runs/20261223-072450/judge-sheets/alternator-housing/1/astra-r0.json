@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Major parts and proportions match closely, but surfaces are smoother, darker and more reflective, with sharper edges than the reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Parts and layout match closely, but the finish is more uniformly matte and grainy, with less distinct surface relief.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Shape and detail closely match, but surfaces are more reflective and some mounting-hole rims show jagged artefacts.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts are present and closely positioned, but tooth edges are sharper and the strongly brushed, reflective grey finish differs from the rough matte white reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Overall proportions and parts match well, but the hub and holes have more pronounced bevels, teeth are sharper, and the finish is reflective grey metal rather than matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All major features are present, but teeth are more angular and hub and hole rims more pronounced; the textured grey metallic finish differs substantially from the white reference.",
+   "tool": "blender"
+  }
+ ]
+}

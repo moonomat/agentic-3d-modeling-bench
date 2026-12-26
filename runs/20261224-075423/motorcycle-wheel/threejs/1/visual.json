@@ -1,0 +1,33 @@
+{
+ "score": 3.542,
+ "judges": {
+  "astra": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Main shapes and spoke layout closely match, but sprocket fasteners are missing, tread blocks are sharper and more pronounced, and the rim and hub are brighter than the reference.",
+    "B r1: All major parts are present; tread blocks are sharper and more pronounced, while the rim and hub are brighter and less weathered.",
+    "A r2: Main assembly matches closely, but hub fasteners and rear hub detailing are simplified, tread is sharper, and metal is brighter than the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Closest match: crisp, deep tread and correct proportions throughout; main differences are a cleaner, brighter polished rim, a slightly cleaner tyre with less dirt variation, and simplified hub-centre bolts.",
+    "B r1: Closest match, with deep crisp tread blocks and correct proportions; the rim and hub are cleaner and shinier than the reference's dull, grimy metal, the tyre lacks some dirt weathering, and the hub centre bolts are simplified.",
+    "A r2: All parts present with matching proportions and tread relief; rim is brighter and more polished chrome than the dull grey reference, tyre is cleaner with less grime, and the hub centre bolts are less defined."
+   ]
+  }
+ }
+}

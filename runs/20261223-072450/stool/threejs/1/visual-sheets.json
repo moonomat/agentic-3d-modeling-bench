@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All parts are present, but the seat is wider and the wood is darker and browner, with more pronounced grain bands.",
+    "B r1: Closely matches the structure, but the seat is wider and the wood is darker with more pronounced grain bands.",
+    "A r2: All parts are present, but the seat is wider and squarer, and the wood is darker with stronger contrasting grain."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Geometry is clean and closely matches the reference; wood is darker, browner and blotchier with a pale centre streak instead of the warm reddish-orange grain.",
+    "B r1: Same stool layout, but the wood is noticeably darker and browner with a strong pale streak on the seat; apron looks slightly thinner and the leg/seat junction differs a little.",
+    "A r2: All parts present with matching splayed legs, stretchers and curved seat; wood is noticeably darker and more olive-brown than the warm reddish reference, and the seat lip looks slightly thicker and more curved."
+   ]
+  }
+ }
+}

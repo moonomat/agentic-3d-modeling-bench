@@ -1,0 +1,33 @@
+{
+ "score": 3.292,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but some rims and ribs are sharper, small seams and slivers appear at joins, and the finish is darker and more uniformly grainy.",
+    "C r1: All major parts are present, but flange transitions are sharper, some ribs and joins have small discontinuities, and the finish is darker with patchy shading.",
+    "B r2: All major parts are present, but flange edges and rib junctions are sharper, with small stepped seams and darker, grainier metal."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.333,
+   "score": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and proportions very close, but the gusset under the mounting lug is not the reference's clean diagonal, the upright pin reads as a thin rib, and the finish is darker and blotchy metallic with brass-coloured inserts instead of uniform light matte grey.",
+    "C r1: All main parts present with good proportions, but the ear gusset is simplified to a step and the side pad is slightly warped; the finish is darker, mottled metal with a brass-coloured insert rather than uniform light matte grey.",
+    "B r2: Parts and proportions match closely, with the ear gusset slightly less diagonal than the reference; finish is darker and more metallic with slight blotchy shading rather than light matte grey."
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view (outline, bores, top recess, underside pocket); only difference is a pale cream tint instead of the reference's neutral white/light grey.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view, but the colour is a saturated tan/brown, far from the reference's neutral white/light grey; matte finish is the same.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view, but the colour is a beige/tan, clearly off from the reference's neutral white/light grey, though less saturated than B.",
+   "tool": "blender"
+  }
+ ]
+}

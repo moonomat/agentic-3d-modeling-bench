@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts are present, but tooth edges and hole rims are sharper and more chamfered; reflective silver replaces the reference\u2019s matte white finish.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "The overall layout matches closely, but the hub opening has a round upper lip and teeth have sharper edges; the finish is metallic grey instead of matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All major features are present, but the hub opening has a round upper lip and sharper tooth profiles; dark mottled metal differs strongly from the matte white reference.",
+   "tool": "blender"
+  }
+ ]
+}

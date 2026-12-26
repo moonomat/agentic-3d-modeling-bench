@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but ribs, recesses and flange edges are sharper, the metal is darker and shinier, and some junctions show abrupt seams.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but ribs and bosses are softened and flattened, the finish is uniformly grainy and matte, and rim junctions have visible notches.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present with close proportions, but flange and rib transitions are sharper, the finish is more uniformly textured, and several junctions show seams or protruding edges.",
+   "tool": "threejs"
+  }
+ ]
+}

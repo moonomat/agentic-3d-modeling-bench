@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present and brightness closest to the reference, but the gusset under the mounting lug is a plain stepped block instead of a tapered web, the raised band on the bracket flank is missing, the front rib is sharp with small pointed artefacts at its base, and the finish is glossier/brushed with a mirror-like inner rim.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Closest shape match, including the tapered lug gusset, the flank band and the rounded front rib, with clean geometry; but the metal is clearly darker than the light matte reference and has bright white machined patches on the bosses that the reference does not show.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and clean, but the lug gusset is straight rather than tapered, the front rib ends in an added cone tip, and the finish is a mid grey somewhat darker and more metallic than the reference, with lighter machined faces.",
+   "tool": "blender"
+  }
+ ]
+}

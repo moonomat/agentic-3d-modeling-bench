@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts are present, but the bore has a broader bevel and the hub has extra edging; the dark reflective metal differs from the matte white reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "The overall layout matches, but the bore bevel and hub edging differ, with visibly faceted sidewalls and a dark metallic finish instead of matte white.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closely matches the silhouette, holes and splined bore, but the hub edges are more rounded and the brushed metallic finish differs from matte white.",
+   "tool": "moon"
+  }
+ ]
+}

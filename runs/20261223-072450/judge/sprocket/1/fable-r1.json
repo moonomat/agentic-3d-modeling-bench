@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 19,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present (13 teeth, 8 holes, splined bore, raised boss) with matching proportions, but adds dished scallops between teeth that the flat reference face lacks and the bore top reads as a wider counterbored ring; dark mottled grey metal instead of matte white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and the boss and spline outline match the reference closely, but adds dished scallops between teeth not on the reference; light brushed silver metal is closest of the three to the matte white yet still glossier and greyer.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present with correct proportions, but adds dished scallops between teeth and the bore top reads as a wider counterbored ring unlike the reference; mid-grey brushed metal with strong reflections instead of matte white.",
+   "tool": "threejs"
+  }
+ ]
+}

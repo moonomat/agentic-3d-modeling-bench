@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present and clean, but the seat is wider and shallower, the rear lip curls farther back, and the wood grain is more streaky and muted.",
+    "C r1: All structural parts are present and clean, but the seat is wider and slightly shallower, with more uniform elongated grain and darker legs than the reference.",
+    "B r2: Complete and clean, but the seat is wider and less elongated, and the wood grain is smoother and more streaked than the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present with matching layout; seat is slightly wider than the reference and the legs are a little more tapered, and the wood is browner and less orange-red.",
+    "C r1: All parts present with clean geometry and close proportions; seat slightly wider and legs slightly rounded; wood is browner and less red/saturated than the reference, with more uniform grain.",
+    "B r2: All parts present with a very close shape (seat slightly wider, legs a touch heavier at the top); wood is a flatter, more muted mid-brown with less of the reference's reddish warmth and grain variation."
+   ]
+  }
+ }
+}

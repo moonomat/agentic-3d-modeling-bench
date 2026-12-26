@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Main shapes match well, but sprocket fasteners and rear hub ribs are absent, tread is overly regular, and metal has an excessively bright mottled finish.",
+    "B r1: The rear hub recess is filled in, front hub hardware is simplified, and the metal is brighter and more mottled than the reference.",
+    "A r2: Rear hub recess and internal ribs are missing; rim and hub are much brighter and more mottled, with sharper, more uniform tyre tread."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Geometry matches; the rim and hub have a noisy, hammered-looking bright silver finish, and the tyre is dark with painted-looking brown groove lines instead of the reference's dull, dusty wear.",
+    "B r1: All parts present and correctly shaped, but the tyre has uniform brown-filled grooves rather than patchy dust, the rim and hub are too bright with a mottled noise pattern, and the sprocket is too orange-brown.",
+    "A r2: All parts present with matching proportions, but the tread is shallower and smoother in silhouette, the rim is too bright with a mottled noise texture, the sprocket is too orange-brown, and the tyre lacks the reference's dusty weathering."
+   ]
+  }
+ }
+}

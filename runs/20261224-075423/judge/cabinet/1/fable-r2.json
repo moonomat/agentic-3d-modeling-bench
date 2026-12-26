@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference, including the eight drawer fronts and the back panel slots; the body is pale cream-beige with two-tone drawers instead of the uniform cool grey-white.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view; the body is a medium tan wood colour with grey drawers, further from the uniform pale grey-white than A.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Front and proportions match, but the back panel is recessed inside a full four-sided frame, unlike the reference's back with slots on two edges; the body is a saturated brown-tan, the furthest from the pale grey-white.",
+   "tool": "threejs"
+  }
+ ]
+}

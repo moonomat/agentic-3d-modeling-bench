@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 2.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "score": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but the cushions are more inflated and regular, the base is wider and flatter, and the controls are oversized; upholstery lacks the reference\u2019s wrinkles.",
+    "C r1: All main parts are present, but the pedestal is too long, the seat is shallower, and conspicuous gaps separate padding from its backing; upholstery is overly smooth.",
+    "B r2: Complete chair with a shorter back, shallower seat and longer exposed pedestal; flatter base spokes and enlarged controls differ, while upholstery is smoother than the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present; backrest and seat cushion thinner than the reference, base flatter and wider, height lever oversized and sticking out; finish slightly glossier with lighter edge highlights on seat front and back top.",
+    "C r1: All parts present with a squarer backrest like the reference; gas column is noticeably thinner, the seat pad is slimmer, the lever is longer, and the finish is a little glossier than the reference.",
+    "B r2: All parts present; the gas column is thinner, the base is wider and flatter with a caster poking out in the top view, the seat and back are slimmer, the lever is oversized, and the upholstery is slightly glossier and greyer than the reference."
+   ]
+  }
+ }
+}

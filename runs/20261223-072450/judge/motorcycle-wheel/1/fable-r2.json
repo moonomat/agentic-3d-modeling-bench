@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "All parts present and proportions match, but the tread relief is shallower and smoother; grooves are drawn as orange-brown lines, the rim and hub are a bright, noisy hammered silver instead of dull grey steel, the sprocket is too orange, and the tyre lacks the dusty weathering.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Tyre, rim, spokes, hub and sprocket all match in shape and position; weathered look is close, but the tread grooves and spokes are too orange-brown, and the rim is brighter and shinier with rust spots rather than dull grey.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches very closely with crisp tread and correct hub, sprocket and spoke lacing; tones are right, but the tyre is too clean and uniformly dark, missing the dusty brown weathering, and the rim is shinier than the dull reference.",
+   "tool": "threejs"
+  }
+ ]
+}

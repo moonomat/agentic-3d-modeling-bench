@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 24,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Main assembly matches closely, but hub fasteners and rear hub detailing are simplified, tread is sharper, and metal is brighter than the reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Main assembly is present, but hub details are simplified, rim contours are softer, and tread has uneven, fragmented-looking edges with different weathering.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Main proportions match well, but hub fasteners and rear recess details are simplified, tread is shallower, and metal is brighter with a more uniform brown tyre.",
+   "tool": "blender"
+  }
+ ]
+}

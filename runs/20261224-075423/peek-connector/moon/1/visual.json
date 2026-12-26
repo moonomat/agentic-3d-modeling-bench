@@ -1,0 +1,33 @@
+{
+ "score": 3.75,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Parts, proportions and openings match closely, with clean geometry, but the surface has a pale cream tint instead of neutral white.",
+    "A r1: All visible features and proportions match closely; the surface is pale cream rather than the reference's neutral white.",
+    "C r2: All visible features and proportions match closely with clean geometry, but the finish is warm cream rather than neutral white."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Geometry matches the reference in every view with all features present; the colour is a pale cream, slightly warmer than the reference's neutral light grey but the closest of the three.",
+    "A r1: Geometry matches the reference in every view (outline, bores, top recess, underside pocket); only difference is a pale cream tint instead of the reference's neutral white-grey.",
+    "C r2: Geometry matches the reference in every view; colour is a pale cream, close to but slightly warmer than the reference's neutral light grey-white."
+   ]
+  }
+ }
+}

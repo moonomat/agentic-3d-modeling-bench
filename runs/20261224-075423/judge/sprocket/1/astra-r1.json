@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts are present, but edges and tooth reliefs are sharper and the finish is dark, mottled metal instead of matte white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Overall proportions match closely, but tooth reliefs are sharper, the hub has uneven shading, and the finish is shiny silver instead of matte white.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts and their layout closely match, but edges and tooth reliefs are more sharply defined and the finish is grey metallic instead of matte white.",
+   "tool": "threejs"
+  }
+ ]
+}

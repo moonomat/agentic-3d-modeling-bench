@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts are present, but tooth edges and hole rims are sharper; the dark, reflective, textured metal differs strongly from the matte white reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Parts and proportions closely match, but teeth and bore edges are more angular, and the smooth reflective silver finish differs strongly from the rough matte white reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts are present with close proportions, but tooth edges and hole rims are sharper, and the mottled reflective grey finish differs strongly from the matte white reference.",
+   "tool": "blender"
+  }
+ ]
+}

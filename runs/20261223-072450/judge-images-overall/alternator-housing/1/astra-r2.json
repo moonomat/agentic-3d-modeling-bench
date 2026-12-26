@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All major parts are present, but edges and recesses are sharper, some rib junctions are stepped, and the surface is darker and more metallic.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "The main structure matches closely, but ribs and bosses have sharper transitions, several junctions show seams, and the finish is darker and shinier.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "The main parts and proportions match well, but rib junctions are angular, some seams remain visible, and the uniformly rough matte body contrasts with overly shiny inserts and inner rim.",
+   "tool": "moon"
+  }
+ ]
+}

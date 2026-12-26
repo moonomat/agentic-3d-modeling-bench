@@ -1,0 +1,33 @@
+{
+ "score": 2.958,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All parts are present with close proportions, but tooth and hole edges are more sharply bevelled; the rough reflective grey surface differs strongly from the matte white reference.",
+    "B r1: All parts are present with close proportions, but bevels are more pronounced and the rough metallic grey finish differs strongly from the white reference.",
+    "A r2: All parts are present, but tooth edges and hole rims are sharper; the dark, reflective, textured metal differs strongly from the matte white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 3.667,
+   "score": 2.917,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Same accurate sprocket geometry with the added hub lip and deeper scallops; darkest, rough mottled grey metal is furthest from the matte white reference, and the surface shows slightly noisy, uneven shading.",
+    "B r1: Same accurate sprocket geometry with added tooth-root scallops; finish is the darkest, a rough mid-grey metal, furthest from the reference's matte white.",
+    "A r2: All parts present (13 teeth, 8 holes, raised splined hub) with matching proportions, but adds scooped valley recesses and tooth chamfers not in the reference; dark mottled brushed-metal finish is far from the reference's plain matte white."
+   ]
+  }
+ }
+}

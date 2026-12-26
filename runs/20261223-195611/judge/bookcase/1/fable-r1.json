@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 10,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts and proportions match (five shelves, X side braces, back panel, feet), but the wood is clearly paler and more washed-out tan than the reference's dark reddish brown, with a different grain.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry is effectively identical to the reference; the wood is a slightly lighter, less red brown with stronger knotty grain, and it lacks the reference's darker, glossier back panel.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry is effectively identical to the reference; the wood is a slightly lighter, greyer, more muted brown than the reference's rich reddish tone, with a flatter back panel.",
+   "tool": "threejs"
+  }
+ ]
+}

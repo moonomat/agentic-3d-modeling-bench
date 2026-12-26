@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 23,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 2,
+   "reason": "All parts present (12 teeth, 8 holes, raised hub, splined bore) with matching proportions, but dark mottled metallic grey instead of matte white, added scalloped dimples at the tooth valleys, and the hub top has a smooth widened bore edge that partly hides the splines in the top view.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closest match: teeth, holes, hub and full-depth splines line up well with the reference; main differences are the light brushed-metal finish rather than matte white and the extra scalloped dimples at the tooth valleys.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 2,
+   "reason": "Complete and well proportioned, but mid-grey brushed metal instead of matte white, extra scalloped dimples at the tooth valleys, and the hub top has a widened smooth bore edge so the splines do not read as in the reference's top view.",
+   "tool": "threejs"
+  }
+ ]
+}

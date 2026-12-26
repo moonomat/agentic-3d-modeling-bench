@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and proportions match closely; wood is browner and less orange-red than the reference, with broader, streakier grain on the seat.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Seat, legs, aprons and stretchers all match in shape and position; wood tone is slightly browner and less reddish than the reference, with a prominent light streak on the seat.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry and layout match the reference, but two of the four legs are a washed-out grey instead of warm orange wood, and the remaining wood is browner with a strong light streak on the seat.",
+   "tool": "moon"
+  }
+ ]
+}

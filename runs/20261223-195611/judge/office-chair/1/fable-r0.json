@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 3,
+   "reason": "All parts present and very close overall; height lever is much longer and hangs out to the side, seat is a little shorter front-to-back with a thicker under-seat plate, and the seat front edge shows a faint ghosted rim.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present; base star is rotated relative to the reference, backrest top is flat rather than curved in the top view, lever is oversized, upholstery is slightly lighter with more prominent pale seams, and the seat front has a pale fringe artefact.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present with good proportions; lever is oversized and hangs lower, under-seat plate is thicker, upholstery is slightly greyer and smoother than the reference, and the seat front edge shows a translucent ghosted area in the side view.",
+   "tool": "moon"
+  }
+ ]
+}

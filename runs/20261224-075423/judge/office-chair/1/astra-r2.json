@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but cushions are puffier, the base is flatter, controls are oversized, and upholstery has rougher texture and ragged edges.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Cushions are more uniformly rounded, the base and controls differ, and smoother upholstery has conspicuous layered edges around the seat.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "The pedestal is longer and thinner, wheels are smaller, cushion seams are deeper, and upholstery is smoother with some uneven lower edges.",
+   "tool": "threejs"
+  }
+ ]
+}

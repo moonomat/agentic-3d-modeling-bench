@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions; hub ring has an added raised lip and the tooth-gap scallops are deeper than the reference; finish is mid-grey brushed metal instead of the reference's matte white.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Same accurate sprocket geometry with the added hub lip and deeper tooth-gap scallops; light silver metallic finish is the closest of the three in tone but still glossy grey metal rather than matte white.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "reason": "Same accurate sprocket geometry with the added hub lip and deeper scallops; darkest, rough mottled grey metal is furthest from the matte white reference, and the surface shows slightly noisy, uneven shading.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+PEEK connector
+Author: Damien Maillard, Annalisa De Pastina, Tom Larsen, Luis Guillermo Villanueva (EPFL), 2019
+Source: Modular interface and experimental setup for in-vacuum operation of microfluidic devices, Zenodo, https://zenodo.org/records/2605213, DOI 10.5281/zenodo.2605213
+License: CC-BY-4.0, https://creativecommons.org/licenses/by/4.0/
+Changes: the drawing converted to an image, with the designer's contact details removed. The model is the STEP file converted to a mesh in metres.

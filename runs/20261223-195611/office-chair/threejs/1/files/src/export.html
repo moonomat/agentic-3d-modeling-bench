@@ -1,0 +1,15 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+const log=(o)=>fetch('/log',{method:'POST',body:JSON.stringify(o)});
+try{
+const {buildChair}=await import('./chair.js');const THREE=await import('three');const {GLTFExporter}=await import('three/addons/exporters/GLTFExporter.js');
+const chair=buildChair();chair.updateMatrixWorld(true);
+const parts=[];chair.traverse(o=>{if(o.isMesh)parts.push([o.name,o.geometry.index.count/3])});
+const raw=chair.userData;chair.userData={};
+const scene=new THREE.Scene();scene.name='Scene';scene.add(chair);
+const buf=await new GLTFExporter().parseAsync(scene,{binary:true});
+await fetch('/save',{method:'POST',body:buf});
+const b=new THREE.Box3().setFromObject(chair);await log({raw,parts,size:b.getSize(new THREE.Vector3()).toArray(),min:b.min.toArray()});
+}catch(e){await log({error:String(e),stack:e.stack})}
+await fetch('/done',{method:'POST'});
+</script>

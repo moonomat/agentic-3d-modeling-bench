@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Frame, five shelves, X side braces, back panel and feet all match; wood is paler, greyer and more matte than the reference's rich red-brown, with a blotchy top.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Geometry matches closely, but the frame and back are light tan while the shelves are dark, a two-tone look the reference lacks; small peg dots protrude along the rear edge in the side and top views.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Structure and proportions match; wood is a paler, greyish walnut with swirly burl grain rather than the reference's dark red-brown, and the shelf edges read faintly from the front.",
+   "tool": "moon"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Complete chair with thicker arm pads, more pronounced cushion rolls, a flatter base and longer adjustment lever; upholstery is smoother and more uniformly padded.",
+    "A r1: All main parts are present, but cushions and armrests are bulkier, controls hang farther down, and layered cushion edges look uneven; upholstery lacks the reference\u2019s wrinkles.",
+    "C r2: All major parts are present, but padding is more segmented, arm pads are thicker and controls larger; conspicuous gaps around cushion edges and the rear shell weaken the geometry."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present with close proportions; height lever and knob larger and more prominent than the reference, seat front more bulbous; leather a little lighter and greyer with a pale rim on the seat front edge.",
+    "A r1: All parts present and very close overall; backrest top is more rounded and bulged in profile, the height lever is longer and more prominent, and the upholstery reads slightly lighter and greyer than the near-black reference.",
+    "C r2: All parts present and close to the reference; the lever is longer with a paddle, the base legs are flatter, the backrest top is more rounded, the finish is slightly greyer, and the casters look a little doubled or uneven with a pale edge at the seat front."
+   ]
+  }
+ }
+}

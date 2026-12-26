@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 25,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "All parts present and massing matches closely, but roof lacks the raised cream parapet border, ramp is green instead of light grey, garage door and louvres are dark rather than brown, railings dark instead of beige, glass transparent with dark frames; slightly tangled railing lines at the balcony corner.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Massing matches well but the floor band on the right block and the roof parapet border are missing, ramp is pale green, garage door and door panels are plain grey with no brown accents, railings dark and glass transparent with dark frames; ramp base profile differs slightly.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Closest match: all parts present, grey ramp and brown wood accents fit the reference, but the roof lacks the raised cream parapet border, garage door is dark grey instead of brown, railings are dark rather than beige and glass is transparent with dark frames; minor tangled railing lines at the balcony corner.",
+   "tool": "blender"
+  }
+ ]
+}

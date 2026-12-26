@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: The seat is wider and the wood more golden and glossy, with conspicuous pale patches at underside joints.",
+    "A r1: All parts are present, but the seat is wider and the wood has stronger striping, glossier highlights and conspicuously pale underside joints.",
+    "C r2: The seat is wider and squarer, while the wood is more golden and glossy, with conspicuous pale highlights underneath."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Shape and layout match closely; wood is yellower and glossier with stronger striping than the reference, and white artefacts appear at the leg tops and joints in the below view.",
+    "A r1: All parts and proportions match; wood is yellower-brown with broader plank banding than the reddish reference, and the leg tops show pale unshaded patches from below.",
+    "C r2: Parts and proportions match well, but the apron looks inset and rounded at the leg joints, white slivers show at the leg tops from below, and the wood is yellower-brown than the reference."
+   ]
+  }
+ }
+}

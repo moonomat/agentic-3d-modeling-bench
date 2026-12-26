@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 8,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts and proportions match; wood is yellower-brown with broader plank banding than the reddish reference, and the leg tops show pale unshaded patches from below.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Same stool layout, but the wood is noticeably darker and browner with a strong pale streak on the seat; apron looks slightly thinner and the leg/seat junction differs a little.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 4,
+   "reason": "Closest match in shape and proportions with clean geometry; wood is slightly browner and less red-orange than the reference, with a more striped grain.",
+   "tool": "moon"
+  }
+ ]
+}

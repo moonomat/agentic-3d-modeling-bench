@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 10,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present with matching proportions and spoke lacing; rim and hub are much brighter and cleaner silver than the dull, grimy reference metal, and the tyre has less dirt weathering.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Complete wheel with tyre, rim, spokes, hub and sprocket; tread blocks are coarser and the grooves browner than the reference, rim is shinier chrome and spokes are rust-coloured instead of dark.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Complete and well proportioned; tread pattern is shallower and smoother than the reference, rim is a cleaner polished chrome, spokes are rustier and the tyre lacks the dusty weathering.",
+   "tool": "threejs"
+  }
+ ]
+}

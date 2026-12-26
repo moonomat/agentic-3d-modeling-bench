@@ -1,0 +1,33 @@
+{
+ "score": 3.708,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.667,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All major geometry closely matches; oversized knots and sweeping grain replace the reference\u2019s finer mottled wood finish.",
+    "B r1: Parts, proportions and brace placement closely match; the wood has larger, more pronounced grain and a lighter, more uniform finish.",
+    "A r2: All major parts are present, but upper shelves sit slightly higher and the lighter wood has much larger, more pronounced grain."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: All parts and proportions match; wood tone is a warm mid-brown, closest of the three in hue but still lighter and less red than the reference, with a more pronounced plywood grain and no glossy back panel.",
+    "B r1: Geometry is effectively identical to the reference; the wood is a slightly lighter, less red brown with stronger knotty grain, and it lacks the reference's darker, glossier back panel.",
+    "A r2: All parts present with matching frame, X-braces, five shelves and feet; wood is a little lighter and less red than the reference, with a matte grained back panel instead of the darker mottled glossy one."
+   ]
+  }
+ }
+}

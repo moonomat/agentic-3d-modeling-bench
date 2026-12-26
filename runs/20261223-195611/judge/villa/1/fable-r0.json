@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 21,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Massing, balconies, railings, skylight box and ramp all match closely; lacks the cream roof parapet trim and the ramp's outer wall reads as a wedge; glass is grey-transparent with dark frames instead of sky blue, wood is on the stair-tower panels rather than the garage door (which is dark grey), and railings are dark instead of tan.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Same accurate massing and parts as the reference but no roof parapet trim and a wedge-shaped ramp base; ramp and forecourt are green instead of grey, panels and garage door are dark grey instead of brown, lower walls are darker grey, and glass and railings are dark-framed rather than light blue and tan.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Overall form and layout match well but the roof parapet trim and the floor-slab band on the front are missing and the base is slightly uneven; no brown door or wood accents, pale green ramp, two-tone grey walls, and dark-framed grey glass and dark railings instead of light blue and tan.",
+   "tool": "moon"
+  }
+ ]
+}

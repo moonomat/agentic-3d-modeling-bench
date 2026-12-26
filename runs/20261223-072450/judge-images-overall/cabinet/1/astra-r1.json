@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Parts and proportions closely match, but the tan casing and cream panels differ from the reference's uniform cool grey, making front divisions much more prominent.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry closely matches, but the golden-brown casing, darker rear panel and cream fronts strongly differ from the reference's cool grey finish.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Parts and proportions closely match, but the pale beige casing and off-white fronts are warmer than the reference and emphasize the front panel divisions.",
+   "tool": "moon"
+  }
+ ]
+}

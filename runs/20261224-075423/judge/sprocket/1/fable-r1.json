@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions, but scooped dimples are added at the tooth roots, and the dark, mottled, tarnished metal finish is far from the plain matte white reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Same accurate sprocket layout with extra scooped tooth-root dimples; the bright silver is the lightest of the three but is glossy metal rather than matte white, and small dark square patches show on tooth flanks in the side and low side views.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Same accurate sprocket layout with extra scooped tooth-root dimples; the uniform satin finish is clean but mid-grey metal rather than the matte white of the reference.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Very close chair with all parts; the height lever is longer and more prominent, the base legs are flatter, the armrests sit slightly differently and the upholstery is a touch greyer than the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present, but the backrest is squarer, the gas column is thinner and taller, the seat seam pattern differs, the lever is oversized and the upholstery is slightly greyer and glossier.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Very close chair with all parts; the lever is longer than the reference, the base legs are flatter, the seat is slightly thicker at the front edge and the upholstery sheen is slightly greyer.",
+   "tool": "blender"
+  }
+ ]
+}

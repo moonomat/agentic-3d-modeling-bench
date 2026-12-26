@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Building proportions and window positions are close, but roof parapets are missing, the boundary wall is distorted, and glazing is much darker and more opaque than the reference.",
+    "A r1: Main building and glazing are present, but roof parapets and boundary walls are simplified, the front base has a diagonal edge, and glass is too dark with gray doors instead of brown.",
+    "C r2: Main architectural elements match reasonably well, but roof parapets are missing, glazing is too dark and opaque, doors lack the brown finish, and the front boundary is diagonally distorted."
+   ]
+  },
+  "fable": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Massing and layout match closely and the light grey ramp and walls are nearest to the reference; the glass is a dark flat grey-blue instead of light blue, window detail and railings are simplified, and the cream trim and brown door are absent.",
+    "A r1: Massing, terraces, windows and roof box match well, but glass is dark slate instead of light blue, the brown garage door and cream roof trim are missing, and the base is a sloped wedge rather than a flat slab with ramp.",
+    "C r2: Massing and layout match, and the light grey ramp and walls are closest to the reference, but the glazing is dark slate rather than light blue, the brown garage door and cream roof trim are missing, and the base is wedge-shaped."
+   ]
+  }
+ }
+}

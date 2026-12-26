@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Matches the visible parts and geometry, but the tan casing and contrasting pale fronts are warmer than the grey reference, with stronger panel outlines.",
+    "A r1: Matches the cabinet proportions and panel layout, but panel gaps and rounded corners are more pronounced, and the tan body differs from the cool gray reference.",
+    "C r2: Matches the cabinet shape and parts, but the tan casing and cream fronts differ from the reference\u2019s cool grey surfaces, and panel seams are more conspicuous."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Geometry and drawer layout match the reference; the carcass is a mid tan-brown with contrasting light drawer fronts, further from the reference's uniform pale grey than A.",
+    "A r1: Same box and 2x4 drawer layout with the recessed back, but the carcass is tan wood with off-white drawers instead of the reference's uniform pale grey-blue; drawer fronts are more contrasted and rounded.",
+    "C r2: Shape and drawer layout match; tan/beige carcass with grey drawer fronts is noticeably darker and warmer than the reference's uniform pale grey-white."
+   ]
+  }
+ }
+}

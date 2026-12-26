@@ -1,0 +1,33 @@
+{
+ "score": 2.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: The complete cabinet shape closely matches, but its golden-brown casing, darker back and cream fronts strongly depart from the reference's cool grey colouring.",
+    "B r1: Geometry closely matches, but the golden-brown casing, darker rear panel and cream fronts strongly differ from the reference's cool grey finish.",
+    "A r2: Parts and proportions closely match, but the golden-brown casing and cream panels differ strongly from the reference's uniform cool grey."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 2.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Same body and drawer layout, but the back panel is recessed inside a frame on all four sides rather than the reference's two-sided offset, and the saturated orange-brown carcass is far from the reference's grey-white.",
+    "B r1: Same cabinet and drawer layout, but the back panel is recessed with a frame on all four sides rather than the reference's two-sided lip, and the saturated orange-brown carcass is furthest from the pale grey-white.",
+    "A r2: Geometry matches the reference (carcass, eight drawer fronts, recessed back), but the carcass is a saturated tan-brown wood colour with contrasting grey drawers instead of the uniform pale grey-white."
+   ]
+  }
+ }
+}

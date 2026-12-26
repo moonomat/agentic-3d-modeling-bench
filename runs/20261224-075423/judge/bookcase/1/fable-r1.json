@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts and proportions match the reference; the wood is a much lighter tan instead of the deep reddish-brown, and the back panel shows plywood grain rather than the smooth dark red-brown finish.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in frame, X-braces, shelves and feet; the wood is pale, desaturated tan with strong plywood grain, clearly lighter and less red than the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference and the dark brown tone is closest; it is slightly less red and saturated, with visible knots and grain on the back panel where the reference is smooth.",
+   "tool": "threejs"
+  }
+ ]
+}

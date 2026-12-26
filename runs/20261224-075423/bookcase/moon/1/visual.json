@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Parts and proportions closely match with clean geometry, but the wood is much lighter and has conspicuous broad grain and knots instead of the reference's darker mottled finish.",
+    "B r1: Structure and proportions closely match, but the wood is much paler with conspicuous oversized grain and knots.",
+    "A r2: All major parts and proportions closely match, but the wood is much lighter with oversized, conspicuous grain and knots."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Same structure and proportions as the reference with shelves very slightly shifted; wood is much paler and yellowish with heavy grain rather than the dark reddish-brown finish.",
+    "B r1: Geometry matches the reference in frame, X-braces, shelves and feet; the wood is pale, desaturated tan with strong plywood grain, clearly lighter and less red than the reference.",
+    "A r2: All parts present and geometry matches (frame, X side braces, five shelves, back panel, feet), with slightly shifted shelf heights; wood is much lighter, yellowish tan instead of the reference's dark red-brown, and the back panel lacks the reddish mottled finish."
+   ]
+  }
+ }
+}

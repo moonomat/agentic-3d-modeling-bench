@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Complete and well formed, but the seat is wider and shallower, the lip curls farther back, and the wood has exaggerated stripes and stronger glossy highlights.",
+    "A r1: All parts are present, but the seat is wider and slightly shallower, with darker, more striped wood and stronger glossy highlights.",
+    "C r2: All parts are present, but the seat is wider and less elongated, with overly glossy golden wood and conspicuous striped grain."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Complete and well proportioned, but the seat is slightly wider, the legs bulge/kink near the apron, and the wood is yellower and glossier with pale highlights underneath.",
+    "A r1: All parts present with near-identical layout; seat slightly wider and legs more rounded/swollen than the straight tapered originals; wood is yellower and glossier with a pale streak on the seat and washed-out highlights on the legs from below.",
+    "C r2: All parts present; legs bulge near the top and the apron's lower edge is curved where the reference is straight; golden-orange hue is close but glossier and more yellow, with pale washed-out leg faces in the below view."
+   ]
+  }
+ }
+}

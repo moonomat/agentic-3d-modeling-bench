@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and proportions match; tyre tread is shallower and smoother than the reference, tyre is browner and the rim brighter and cleaner, with less rust on the spokes and hub.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Closest match with crisp chevron tread and correct hub, sprocket and spoke layout; rim is cleaner and shinier, spokes paler with bright nipples, and overall less grime and rust than the reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present and spokes are a good rusty colour, but tyre tread is shallow and soft, sprocket and hub detail is blurrier, and surfaces look blotchy with a brighter rim than the reference.",
+   "tool": "moon"
+  }
+ ]
+}

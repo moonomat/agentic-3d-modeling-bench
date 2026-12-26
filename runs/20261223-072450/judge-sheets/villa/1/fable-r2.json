@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 9,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Massing, terraces, railings and rooftop glass box match well, but glazing is dark grey-black instead of light blue, the ramp is green instead of light grey, the brown garage door and cream roof trim are missing, and the base is a wedge rather than a full block.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Same faithful massing with mullioned glazing slightly closer to the blue reference glass, but still darker and heavier-framed; ramp and forecourt are green instead of light grey, with no brown door or cream roof trim, and a wedge-shaped base.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Massing and layout match, and the light grey ramp and walls are closest to the reference, but the glazing is dark slate rather than light blue, the brown garage door and cream roof trim are missing, and the base is wedge-shaped.",
+   "tool": "moon"
+  }
+ ]
+}

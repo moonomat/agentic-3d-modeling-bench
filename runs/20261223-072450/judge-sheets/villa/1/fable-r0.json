@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All massing, balconies, railings and the roof glass box are present and well placed; the ramp/base reads as a green wedge instead of a light walled plinth, the glazing has heavy dark frames rather than light blue glass, and the cream roof trim and brown garage door are missing.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Massing and layout match closely and the light grey ramp and walls are nearest to the reference; the glass is a dark flat grey-blue instead of light blue, window detail and railings are simplified, and the cream trim and brown door are absent.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Complete massing with balconies, railings and the roof box in the right places; the glazing is very dark, the ramp/ground is green-grey and wedge-like, the walls are slightly darker, and the cream roof trim and brown garage door are missing.",
+   "tool": "blender"
+  }
+ ]
+}

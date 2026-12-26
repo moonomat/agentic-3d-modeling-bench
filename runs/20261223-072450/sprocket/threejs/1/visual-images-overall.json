@@ -1,0 +1,33 @@
+{
+ "score": 2.833,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major features match, but tooth edges and hole rims are more sharply bevelled, and the dark brushed metal differs strongly from the rough matte white reference.",
+    "C r1: All main features are present, but teeth and hole rims have more pronounced bevels, and the smooth reflective grey finish differs from the rough matte white reference.",
+    "B r2: Complete with close proportions, but sharper teeth and pronounced hole and hub bevels differ; the finish is reflective grey metal instead of matte white."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 3.667,
+   "overall": 2.667,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions; adds scalloped reliefs between teeth not seen in the reference, and is brushed mid-grey metal instead of matte white.",
+    "C r1: Complete and well proportioned, but mid-grey brushed metal instead of matte white, extra scalloped dimples at the tooth valleys, and the hub top has a widened smooth bore edge so the splines do not read as in the reference's top view.",
+    "B r2: Same correct layout of teeth, holes, hub and spline, but with added valley scallops, a slightly shallower-looking spline from the top, and a darker glossy grey metal finish far from the matte white reference."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.292,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: All parts are present and clean; the seat is wider and shallower, and conspicuous pale grey leg faces contrast with the reference's consistent warm wood.",
+    "A r1: All parts are present and clean, but the seat is wider and less deep, with overly streaky wood grain and conspicuously pale grey leg faces.",
+    "C r2: All parts are present with clean geometry, but the seat is wider and shallower, several leg faces are pale grey, and the seat has conspicuous broad grain stripes."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Same complete structure with a slightly wider, shallower seat; two of the four legs are a pale grey washed-out wood that does not match the uniform warm orange finish, and the rest is browner than the reference.",
+    "A r1: All parts present and the form matches closely, with the seat slightly wider and shallower than the reference; two of the four legs are a washed-out grey instead of warm orange wood, and the seat has a pale streak.",
+    "C r2: Geometry and layout match the reference, but two of the four legs are a washed-out grey instead of warm orange wood, and the remaining wood is browner with a strong light streak on the seat."
+   ]
+  }
+ }
+}

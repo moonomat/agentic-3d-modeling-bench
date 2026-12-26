@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and geometry matches; weathered look is close, but the tread grooves are too orange and the rim is brighter chrome with rust spots instead of the reference's dull, grimy grey.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and geometry matches; the tyre is too uniformly dark and clean, without the dusty grooves, and the rim is polished chrome rather than dull, dirty metal.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present and geometry matches; the rim and hub have a shiny, mottled hammered look, and the tyre is smooth with thin brown groove lines, lacking the reference's dull, dusty weathering.",
+   "tool": "moon"
+  }
+ ]
+}

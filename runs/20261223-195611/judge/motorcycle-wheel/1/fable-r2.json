@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present and well placed, but the tyre tread is shallower and flatter, the rim is too clean and bright, the hub is paler and mottled, and the tyre lacks the reference's dusty wear; sprocket bolts are faint.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Very close overall with a weathered rim and hub, but the tread blocks are softer and shallower than the reference and the grooves are tinted too rusty brown, with a smoother sidewall.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Closest match in tread depth and proportions; the main differences are a brighter, cleaner rim and spoke nipples and slightly less grime and rust than the reference.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.417,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "score": 3.417,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Clean, complete chair, but upholstery is smoother and more uniformly rounded, arm supports differ in curvature, and the base and adjustment controls differ in proportions.",
+    "B r1: Complete and clean, but cushions are more uniformly rounded, arm supports are thinner, controls hang farther down, and upholstery lacks the reference's wrinkles.",
+    "A r2: All main parts are present, but cushions are more inflated and smooth, controls are oversized, and the seat and back edges have awkward projecting layers."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.333,
+   "clean_geometry": 3.333,
+   "score": 3.417,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: All parts present with good proportions; lever is oversized and hangs lower, under-seat plate is thicker, upholstery is slightly greyer and smoother than the reference, and the seat front edge shows a translucent ghosted area in the side view.",
+    "B r1: Very close match in parts, base orientation and dark matte black finish; main differences are a longer hanging lever and a slightly thicker, more rounded seat cushion than the reference.",
+    "A r2: All parts present; base legs flatter and less sloped than the reference, lever longer and hanging lower, seat cushion rounder; leather slightly greyer and glossier; faint ghost-like halo at the seat front edge."
+   ]
+  }
+ }
+}

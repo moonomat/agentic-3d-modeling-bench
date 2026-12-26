@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present with crisp tread, spokes, hub and sprocket matching closely; rim and spoke nipples are too clean and bright, and the tyre lacks the reference's dusty, rusty weathering.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present, but the tread blocks are shallower and smeared so the tyre reads flatter; spokes are too red-orange, the hub is blotchy and the sidewall detail is washed out.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present with good proportions, but the tread is softer and less deeply cut; the tyre is tinted too brown and smooth, though the rim and hub weathering is close to the reference.",
+   "tool": "blender"
+  }
+ ]
+}

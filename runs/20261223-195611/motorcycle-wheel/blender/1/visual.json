@@ -1,0 +1,33 @@
+{
+ "score": 3.583,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.667,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present; tread is sharper and blockier, hub details differ, and the rim and hub are brighter with less convincing wear.",
+    "C r1: Shapes and layout closely match, but the tyre is smoother and more uniformly brown, while the rim and hub are brighter.",
+    "B r2: Shapes and assembly closely match; the tyre is smoother and more uniform, and the rim and hub are brighter with different weathering."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and proportions match; tyre tread is shallower and smoother than the reference, tyre is browner and the rim brighter and cleaner, with less rust on the spokes and hub.",
+    "C r1: All parts present with good proportions, but the tread is softer and less deeply cut; the tyre is tinted too brown and smooth, though the rim and hub weathering is close to the reference.",
+    "B r2: Very close overall with a weathered rim and hub, but the tread blocks are softer and shallower than the reference and the grooves are tinted too rusty brown, with a smoother sidewall."
+   ]
+  }
+ }
+}

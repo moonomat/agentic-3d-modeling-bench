@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present; seat is slightly wider, shorter front-to-back and thinner than the reference, legs have a bulged upper profile, and the wood is more golden-brown than the reference's orange tone with a bold light streak.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present; seat is slightly wider and shorter with the front apron showing from above, legs have a more pronounced shaped bulge near the top, and the wood is a less saturated, greyer brown than the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present; seat is slightly wider and shorter than the reference with shaped upper legs, and the wood is noticeably darker and browner, especially on the legs, with a contrasting light streak on the seat.",
+   "tool": "threejs"
+  }
+ ]
+}

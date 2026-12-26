@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 3,
+   "reason": "All parts present and very close overall; height lever is longer and hangs lower than the reference, base legs are flatter with no hub highlight, backrest is thinner in side view, and the seat front edge shows a faint fringe.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present; backrest is a little shorter and thinner, lever is longer and pokes out in the top view, finish is slightly greyer and glossier than the reference, and a small stray piece sits under the base hub.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 3,
+   "reason": "Closest match with all parts and matching black leather and plastic; lever is longer than the reference, backrest is thinner in side view, and the seat front and backrest edges show soft ghosted fringes.",
+   "tool": "blender"
+  }
+ ]
+}

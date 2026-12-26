@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Same cabinet with all eight drawers, but the body is a saturated orange-brown wood tone instead of the reference's uniform pale grey-white, and the back panel is recessed on all four sides rather than two.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference including the drawer layout and back-panel strips; the body is a pale cream rather than cool grey-white, with drawers slightly contrasting instead of one uniform colour.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference including the drawer layout and back-panel strips, but the body is a mid tan/beige that contrasts clearly with the grey drawers, unlike the reference's uniform pale grey-white.",
+   "tool": "blender"
+  }
+ ]
+}

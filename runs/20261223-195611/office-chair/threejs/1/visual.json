@@ -1,0 +1,33 @@
+{
+ "score": 3.375,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All main parts are present, but cushions are more inflated, arms and base proportions differ, controls are oversized, and upholstery edges show minor irregularities.",
+    "C r1: All major parts are present, but the seat is shorter, padding is more bulging and segmented, controls are oversized, and seat edges show uneven layered seams.",
+    "B r2: Cushions are rounder and more segmented, the seat is shorter, controls protrude farther, and layered seat edges show visible surface artefacts; upholstery lacks the reference's wrinkles."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 4.0,
+   "clean_geometry": 3.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and very close overall; height lever is much longer and hangs out to the side, seat is a little shorter front-to-back with a thicker under-seat plate, and the seat front edge shows a faint ghosted rim.",
+    "C r1: Complete with matching dark finish, but the seat is noticeably shorter front-to-back than the reference, the lever is longer and sticks out in the top view, and there are faint bright speckled edges on seams.",
+    "B r2: All parts present; seat is noticeably shorter front-to-back and puffier, armrests shorter, base flatter and lever longer than the reference; dark leather finish matches well; slight halo artefact at the seat front."
+   ]
+  }
+ }
+}

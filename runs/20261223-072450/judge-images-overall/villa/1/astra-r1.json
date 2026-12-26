@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Building massing matches closely, but roof parapets and lower boundary walls are missing or altered, glazing is too dark, and brown doors are grey.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main volumes and balconies match, but roof parapets and boundary walls are incomplete, with overly dark transparent glazing, dark railings and greenish paving.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main architectural layout is close, but roof parapets and lower boundary walls are missing or altered; black window frames, transparent glazing and green paving differ visibly.",
+   "tool": "threejs"
+  }
+ ]
+}

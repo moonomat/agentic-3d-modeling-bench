@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main building parts align closely, but raised roof borders are missing, the perimeter wall has a diagonal front profile, and glazing, railings, paving and doors have different finishes.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Building masses and openings match closely, but roof borders are absent, the front perimeter profile slopes incorrectly, and windows are too dark while brown doors are grey.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main masses and balconies are close, but roof borders are missing, the front perimeter has an incorrect diagonal profile, and dark glazing and railings plus green-grey paving differ markedly.",
+   "tool": "blender"
+  }
+ ]
+}

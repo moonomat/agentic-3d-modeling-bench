@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present with correct layout, but the tread is shallower and softer, the tyre is too uniformly brown, the rim is too bright and speckled, and the sprocket is pale rather than dark rust; sprocket centre bolts are simplified.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Closest match, with deep crisp tread blocks and correct proportions; the rim and hub are cleaner and shinier than the reference's dull, grimy metal, the tyre lacks some dirt weathering, and the hub centre bolts are simplified.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present, and the dull rim and rusty sprocket match well, but the tread is shallow with thin outlined grooves instead of chunky blocks, and the tyre weathering is blotchy and mottled.",
+   "tool": "moon"
+  }
+ ]
+}

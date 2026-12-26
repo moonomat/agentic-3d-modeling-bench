@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "score": 3.167,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but some edges and openings differ, the finish is much darker and shinier, and side seams and underside banding are visible.",
+    "C r1: Major parts and proportions match well, but the finish is darker with conspicuously shiny rings, and the side wall and underside rim show thin seams and overlapping-looking edges.",
+    "B r2: Closely reproduces the parts and proportions, but has sharper flange details, a visible side-wall sliver and darker metal with brighter machined rings."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All bosses, ribs, windows, lug wedge and raised bar match closely; main miss is the finish: noticeably darker, mottled grey with bright white machined faces instead of the uniform pale matte grey.",
+    "C r1: Geometry matches very closely, including the pad and tapered gusset, but the finish is clearly darker grey with bright polished bosses and bores, unlike the uniform pale matte reference.",
+    "B r2: Closest shape match, including the tapered lug gusset, the flank band and the rounded front rib, with clean geometry; but the metal is clearly darker than the light matte reference and has bright white machined patches on the bosses that the reference does not show."
+   ]
+  }
+ }
+}

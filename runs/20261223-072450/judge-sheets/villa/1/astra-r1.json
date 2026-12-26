@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main building and glazing are present, but roof parapets and boundary walls are simplified, the front base has a diagonal edge, and glass is too dark with gray doors instead of brown.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Building proportions are close, but roof edging and boundary walls differ, the front base has a diagonal edge, and dark glazing, gray doors and greenish paving depart from the reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Lighter blue glazing is closer, but dark frames, gray doors and greenish paving differ; roof parapets and boundary walls are simplified, with an incorrect diagonal front-base edge.",
+   "tool": "threejs"
+  }
+ ]
+}

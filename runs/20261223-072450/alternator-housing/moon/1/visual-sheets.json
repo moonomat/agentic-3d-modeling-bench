@@ -1,0 +1,33 @@
+{
+ "score": 3.167,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Parts and layout match closely, but the finish is more uniformly matte and grainy, with less distinct surface relief.",
+    "A r1: Major features are present, but ribs and edge transitions are simplified, and the finish is more uniformly matte and grainy.",
+    "C r2: Closely matches the structure with clean geometry, but the uniformly matte, grainy finish and softer surface details differ from the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.333,
+   "clean_geometry": 3.667,
+   "overall": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Complete and clean with a tone close to the reference, but the top ribs and mounting ear are flatter and softer, and the surface is a more uniform grainy grey with less cast detail.",
+    "A r1: All parts present and proportions match; finish is flatter and grainier than the reference, the top mounting-ear boss is simplified with a smaller hole, and shiny chrome-like inserts appear in holes and on the lower rim.",
+    "C r2: Closest match in the matte pale-grey cast finish and all features; edges and small details are slightly softer, with a grainy surface compared to the reference."
+   ]
+  }
+ }
+}

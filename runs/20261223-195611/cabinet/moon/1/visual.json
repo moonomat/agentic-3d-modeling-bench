@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: The complete cabinet and panel layout closely match with clean geometry, but the pale tan casing and warm off-white panels differ from the cool grey reference.",
+    "B r1: Geometry and panel layout closely match, but the pale beige casing and off-white panels replace the reference's cool grey finish.",
+    "A r2: Parts and proportions closely match, with clean geometry, but the pale tan casing and cream panels replace the reference's cool grey finish."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Geometry matches the reference in every view; the carcass is a pale beige, the closest of the three but still clearly warmer than the reference's uniform pale grey-white, with light grey drawer fronts close to it.",
+    "B r1: Geometry matches the reference in every view; the carcass is a pale beige with light grey drawers, still a two-tone warm scheme rather than the reference's uniform pale grey-white, but the lightest and closest of the three.",
+    "A r2: Geometry matches the reference in every view (carcass, eight drawer fronts, recessed back); carcass is pale beige/tan instead of the reference's uniform pale grey-white, drawer fronts are close."
+   ]
+  }
+ }
+}

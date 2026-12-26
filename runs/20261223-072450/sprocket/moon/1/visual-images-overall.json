@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All parts are present with close proportions, but tooth tips are more angular and the smooth, circularly brushed silver finish lacks the reference's matte white roughness.",
+    "B r1: Parts and proportions are close, but teeth are more angular and the hub more rounded; shiny metal with concentric machining grooves replaces the matte white finish.",
+    "A r2: All main parts match closely, but teeth have sharper edges and the hub is more rounded; shiny brushed grey metal replaces the matte white finish."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Same accurate sprocket layout with added tooth-valley scallops; light brushed silver is the closest of the three to the white reference but is still metallic and glossy rather than matte white.",
+    "B r1: Closest match: teeth, holes, hub and full-depth splines line up well with the reference; main differences are the light brushed-metal finish rather than matte white and the extra scalloped dimples at the tooth valleys.",
+    "A r2: All parts present with matching 13 teeth, 9 holes, raised hub and splined bore; adds dished scallops at the tooth valleys that the flat-faced reference lacks, and is brushed light silver metal rather than matte white."
+   ]
+  }
+ }
+}

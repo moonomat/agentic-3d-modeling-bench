@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Overall housing, ribs, bosses and openings match well, but the diagonal gusset under the mounting ear and the raised pad on the ear's side are missing; the finish is a darker, grainy speckled metal with a chrome-like inner rim instead of the reference's uniform light matte grey.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Closest match: all parts present including the ear gusset and side pad, with accurate proportions and crisp geometry; the finish is darker and more metallic than the reference, with bright machined-looking boss faces.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All main parts present with good proportions, but the ear gusset is simplified to a step and the side pad is slightly warped; the finish is darker, mottled metal with a brass-coloured insert rather than uniform light matte grey.",
+   "tool": "blender"
+  }
+ ]
+}

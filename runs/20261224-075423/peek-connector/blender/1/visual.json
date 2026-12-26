@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Parts, proportions and openings match closely, with clean geometry, but the surface is substantially darker and tan instead of neutral white.",
+    "B r1: Geometry and visible features match closely, but the finish is noticeably darker and tan instead of neutral white.",
+    "A r2: Parts, proportions and openings match closely with clean geometry, but the surface is tan rather than the reference\u2019s neutral white."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Geometry matches the reference in every view with all features present; the colour is a mid tan/beige, clearly darker and warmer than the reference's near-white light grey.",
+    "B r1: Geometry matches the reference in every view; colour is a clearly darker tan/beige rather than the reference's neutral white-grey.",
+    "A r2: Geometry matches the reference in every view (all bores, recesses and the top boss present); the only difference is colour: matte tan/beige instead of the reference's neutral light grey-white."
+   ]
+  }
+ }
+}

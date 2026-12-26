@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts and proportions closely match, but the wood is lighter with much more pronounced swirling grain.",
+    "C r1: Parts and proportions closely match, but the lighter wood and conspicuous swirling grain differ substantially from the reference finish.",
+    "B r2: Structure and layout closely match, but the lighter wood and prominent swirling grain differ noticeably from the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present with matching five-shelf layout and X side braces, but the wood is much paler and more washed-out than the reference's dark reddish-brown, and the shelves look slightly thicker.",
+    "C r1: Complete with the right overall form, but the shelves look thicker and the side bars slightly off; the wood is paler with a blotchy back-panel texture, unlike the reference's darker red-brown.",
+    "B r2: Complete bookcase with correct shelf count and X sides, but the wood is pale tan rather than rich reddish-brown, the shelf lines are faint from the front, and there are small stray marks on the side frame."
+   ]
+  }
+ }
+}

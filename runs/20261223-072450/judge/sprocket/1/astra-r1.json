@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 21,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts are present, but tooth edges are more angular and hole rims more bevelled; dark reflective metal replaces the reference\u2019s matte white finish.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts and overall proportions match well, but teeth are sharper and the hub transition more rounded; brushed silver with concentric grooves differs strongly from matte white.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "All parts are present with close proportions, but tooth and hole edges have stronger bevels; reflective brushed metal lacks the reference\u2019s white finish and rough edge texture.",
+   "tool": "threejs"
+  }
+ ]
+}

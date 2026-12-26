@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All major features match, but tooth edges and hole rims are more sharply bevelled, and the dark brushed metal differs strongly from the rough matte white reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Parts and proportions closely match, but teeth have sharper edges and holes have pronounced bevels; the textured grey metallic finish is much darker and shinier.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts are present with close proportions, but tooth tips are more angular and the smooth, circularly brushed silver finish lacks the reference's matte white roughness.",
+   "tool": "moon"
+  }
+ ]
+}

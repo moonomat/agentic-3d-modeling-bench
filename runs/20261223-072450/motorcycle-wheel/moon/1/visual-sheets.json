@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All major parts are present, but the rear hub looks flatter, the metal is overly pale and mottled, and the tread lacks the reference's worn surface detail.",
+    "B r1: All major parts are present, but the tread appears shallower and smoother, while the hub and rim have a lighter, mottled finish.",
+    "A r2: Rear hub is flatter and lacks the reference's deep recess; metal is much brighter and mottled, and the tire looks smoother and less weathered."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: All parts present with a good hub and sprocket; rim is wider and brighter with a mottled finish, tread is simpler and shallower than the reference, and spokes are brown instead of dark.",
+    "B r1: Complete wheel with correct proportions, but the tread reads as circumferential grooves rather than the reference's zigzag blocks, and the rim is shinier with a noisy speckled finish.",
+    "A r2: All parts present with matching proportions and spoke lacing; rim and hub are much brighter and cleaner silver than the dull, grimy reference metal, and the tyre has less dirt weathering."
+   ]
+  }
+ }
+}

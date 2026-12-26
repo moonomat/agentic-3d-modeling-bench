@@ -1,0 +1,33 @@
+{
+ "score": 3.458,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All parts are present and clean; the seat is wider and slightly shallower, with darker wood and a conspicuous pale stripe across the seat.",
+    "B r1: Complete and clean, but the seat is wider and shallower, and the wood is darker with conspicuous contrasting grain bands.",
+    "A r2: All parts are present and cleanly formed; the seat is wider and squarer, and the wood is darker with stronger grain bands."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.417,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: All parts present and shape closely matches; wood is clearly darker and duller olive-brown than the warm orange reference, with a prominent light streak across the seat.",
+    "B r1: All parts present with matching layout; seat slightly wider and leg tops subtly rounded; wood is noticeably darker, duller brown than the warm reddish-orange reference, with a contrasting light streak on the seat.",
+    "A r2: All parts present with matching straight tapered legs, stretchers and curled seat lip; seat slightly wider, and the wood is a darker, olive-brown tone with a strong pale streak instead of the reference's reddish-orange."
+   ]
+  }
+ }
+}

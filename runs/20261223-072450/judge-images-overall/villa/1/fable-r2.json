@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 20,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Massing, windows, balconies and ramp match closely, but the cream roof parapet trim is missing, the ramp is a solid wedge, and the glass and railings are far too dark, with a green ramp and grey instead of brown garage door.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Same accurate massing with light blue glass closest to the reference, but the roof parapet trim is missing, the ramp is a solid wedge coloured green, railings are grey rather than cream and the garage door is grey instead of brown.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Same accurate massing with white walls, pale ramp and light railings near the reference, but the glass is a dark opaque slate instead of light blue, the cream parapet trim is missing and the garage door is not brown.",
+   "tool": "moon"
+  }
+ ]
+}

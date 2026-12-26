@@ -1,0 +1,38 @@
+{
+ "delivery": {
+  "delivered": true,
+  "triangles": 185562,
+  "generator": "THREE.GLTFExporter r187",
+  "scan_vertices": 0.0
+ },
+ "shape": {
+  "f": {
+   "0.25%": 0.9788,
+   "0.5%": 0.9978,
+   "1%": 0.9997,
+   "2%": 1.0
+  },
+  "precision": {
+   "0.25%": 0.9766,
+   "0.5%": 0.9971,
+   "1%": 0.9994,
+   "2%": 0.9999
+  },
+  "recall": {
+   "0.25%": 0.9811,
+   "0.5%": 0.9985,
+   "1%": 1.0,
+   "2%": 1.0
+  },
+  "translation": [
+   -2.9e-05,
+   1.2e-05,
+   -1.7e-05
+  ],
+  "diagonal": 0.2363,
+  "visible_share": {
+   "reference": 0.9847,
+   "result": 0.9769
+  }
+ }
+}

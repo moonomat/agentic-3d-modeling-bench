@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Parts and proportions closely match, with clean geometry, but the pale tan casing and cream panels replace the reference's cool grey finish.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Parts and proportions closely match without visible geometry defects, but the beige-brown casing and cream panels differ from the cool grey reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Parts and proportions closely match with clean geometry, but the strong golden-brown casing and warm panels substantially depart from the reference's cool grey finish.",
+   "tool": "threejs"
+  }
+ ]
+}

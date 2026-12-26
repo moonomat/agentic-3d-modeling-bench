@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference in every view (eight drawers, offset back panel); carcass is pale cream-beige with off-white drawers instead of the reference's uniform cool grey-white, the closest colour of the three.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference in every view; carcass is a medium tan wood colour that contrasts with the light drawers, clearly off from the reference's uniform grey-white.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 2,
+   "reason": "Same body and drawer layout, but the back panel is recessed inside a frame on all four sides rather than the reference's two-sided offset, and the saturated orange-brown carcass is far from the reference's grey-white.",
+   "tool": "threejs"
+  }
+ ]
+}

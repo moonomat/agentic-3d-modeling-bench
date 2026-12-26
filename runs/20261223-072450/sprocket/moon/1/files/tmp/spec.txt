@@ -1,0 +1,235 @@
+## Material
+
+`MaterialAsset Material({ color: number[], roughness?: number, metallic?: number, emissive?: number[], emissiveStrength?: number, transmission?: number, ior?: number, thickness?: number, attenuationColor?: number[], attenuationDistance?: number, clearcoat?: number, clearcoatRoughness?: number, specular?: number, specularColor?: number[], sheenColor?: number[], sheenRoughness?: number, unlit?: boolean, density?: number, friction?: number, restitution?: number, name?: string })`
+
+Creates a uniform PBR material from constant values. A material is inert until applied to geometry via ApplyMaterial or OverrideMaterial.
+
+Beyond color / roughness / metallic, the optional surface properties map 1:1 (names, units, defaults) onto core glTF emissive and the ratified `KHR_materials_*` extensions (emissive_strength, transmission, ior, volume, clearcoat, specular, sheen, unlit). An extension is written into the exported glTF only when a value differs from its default, so plain materials stay extension-free. Every extension degrades gracefully in viewers without support except `transmission`: there the surface renders opaque and hides what is behind it — for a lowest-common-denominator transparency use a `color` alpha below 1 (alpha blending) instead. Baked materials (BakeMaterial) drop these properties; TileMaterial keeps them.
+- `color`: Base color as [r, g, b, a] with values in range [0, 1]. An alpha below 1 renders alpha-blended.
+- `roughness`: Surface roughness in range [0, 1]. Default is 0.5.
+- `metallic`: Metalness in range [0, 1]. Default is 0.
+- `emissive`: Emitted light color as linear [r, g, b] in range [0, 1]. Default is [0, 0, 0] (none).
+- `emissiveStrength`: Multiplier on `emissive` for HDR-bright emitters (KHR_materials_emissive_strength). Default is 1.
+- `transmission`: Fraction of light refracted through the surface (glass, crystal) in range [0, 1] — physically based see-through that keeps reflections, unlike alpha (KHR_materials_transmission). Default is 0. Note: viewers without the extension render the surface opaque.
+- `ior`: Index of refraction (KHR_materials_ior). Water 1.33, glass 1.5, sapphire 1.77, diamond 2.42. Default is 1.5.
+- `thickness`: Thickness of the transmissive volume in meters, in the mesh's scale — 0 means thin-walled (KHR_materials_volume). Default is 0.
+- `attenuationColor`: Linear [r, g, b] the light is tinted to after traveling `attenuationDistance` through the volume (KHR_materials_volume). Default is [1, 1, 1].
+- `attenuationDistance`: Distance in meters at which the light reaches `attenuationColor` (KHR_materials_volume). Default is unlimited (no absorption).
+- `clearcoat`: Strength of an additional glossy coating layer (car paint, lacquer, polished wood) in range [0, 1] (KHR_materials_clearcoat). Default is 0.
+- `clearcoatRoughness`: Roughness of the clearcoat layer in range [0, 1]. Default is 0.
+- `specular`: Strength of the dielectric specular reflection in range [0, 1] (KHR_materials_specular). Default is 1.
+- `specularColor`: Linear [r, g, b] tint of the dielectric specular reflection (KHR_materials_specular). Default is [1, 1, 1].
+- `sheenColor`: Linear [r, g, b] color of the sheen layer for fabrics like velvet or satin; [0, 0, 0] disables (KHR_materials_sheen). Default is [0, 0, 0].
+- `sheenRoughness`: Roughness of the sheen layer in range [0, 1]. Default is 0.
+- `unlit`: Render the base color without lighting or shading (KHR_materials_unlit) — for labels, screens or pre-lit textures. Default is false.
+- `density`: Mass per volume in kg/m³, greater than 0. Used to weigh rigid bodies. Default is none (not stated).
+- `friction`: Friction coefficient against other surfaces, 0 or more. Default is none (not stated).
+- `restitution`: Bounciness, from 0 to 1. Default is none (not stated).
+- `name`: The material's name in the run summary and the glTF. Equal materials that differ only in their name are written as one, under the name that comes first. Default is the key of the asset whose value the material is, with the case key added under a `match:` or `variant:` (`finish/oak`), and none for a material written inline.
+
+`MaterialAsset Material({ color: ImageAsset, normal?: ImageAsset, roughness?: ImageAsset, metallic?: ImageAsset, textureSizeInMeters?: number, colorFactor?: number[], roughnessFactor?: number, metallicFactor?: number, emissiveFactor?: number[], emissiveStrength?: number, transmissionFactor?: number, ior?: number, thicknessFactor?: number, attenuationColor?: number[], attenuationDistance?: number, clearcoatFactor?: number, clearcoatRoughnessFactor?: number, specularFactor?: number, specularColorFactor?: number[], sheenColorFactor?: number[], sheenRoughnessFactor?: number, unlit?: boolean, density?: number, friction?: number, restitution?: number, name?: string })`
+
+Creates a PBR material from texture maps, with optional constant factors multiplied onto the maps at render time (glTF factor × texture semantics). A material is inert until applied to geometry via ApplyMaterial or OverrideMaterial.
+
+Viewers decode the color texture as sRGB (normal/roughness/metallic maps stay linear). A color texture computed in linear space must therefore be packed with `Image({ input, transfer: "srgb" })` — or its tint math done in sRGB — to display correctly. `colorFactor` is applied by the viewer after the sRGB decode, so it takes linear values like the constant-color variant and lets one shared texture be tinted per use without baking tinted copies.
+
+The extended surface properties (emissive, transmission, ior, volume, clearcoat, specular, sheen, unlit) are the same as in the constant-color variant and map 1:1 onto core glTF emissive and the `KHR_materials_*` extensions; properties that have a texture slot in glTF carry the `Factor` suffix, reserving the plain name for a future map input. See the constant-color variant for the per-property documentation and the transmission fallback note.
+- `color`: Base color (albedo) image asset. Decoded as sRGB by viewers.
+- `normal`: Tangent-space normal map image asset.
+- `roughness`: Single-channel roughness image asset.
+- `metallic`: Single-channel metallic image asset.
+- `textureSizeInMeters`: Physical size of the texture in meters. A value of 1.0 means the texture covers 1m × 1m. Default is 1.0.
+- `colorFactor`: Constant tint [r, g, b, a] multiplied onto the color texture, linear-space values in range [0, 1] — exactly as the constant-color variant's color. Default is [1, 1, 1, 1] (no tint).
+- `roughnessFactor`: Constant multiplier on the roughness map in range [0, 1]. Default is 1.
+- `metallicFactor`: Constant multiplier on the metallic map in range [0, 1]. Default is 1.
+- `emissiveFactor`: Emitted light color as linear [r, g, b]. Default is [0, 0, 0] (none).
+- `emissiveStrength`: Multiplier on `emissiveFactor` (KHR_materials_emissive_strength). Default is 1.
+- `transmissionFactor`: Fraction of light refracted through the surface in range [0, 1] (KHR_materials_transmission). Default is 0. Note: viewers without the extension render the surface opaque.
+- `ior`: Index of refraction (KHR_materials_ior). Default is 1.5.
+- `thicknessFactor`: Thickness of the transmissive volume in meters; 0 = thin-walled (KHR_materials_volume). Default is 0.
+- `attenuationColor`: Linear [r, g, b] the light is tinted to after `attenuationDistance` (KHR_materials_volume). Default is [1, 1, 1].
+- `attenuationDistance`: Distance in meters at which the light reaches `attenuationColor` (KHR_materials_volume). Default is unlimited.
+- `clearcoatFactor`: Strength of the glossy coating layer in range [0, 1] (KHR_materials_clearcoat). Default is 0.
+- `clearcoatRoughnessFactor`: Roughness of the clearcoat layer in range [0, 1]. Default is 0.
+- `specularFactor`: Strength of the dielectric specular reflection in range [0, 1] (KHR_materials_specular). Default is 1.
+- `specularColorFactor`: Linear [r, g, b] tint of the dielectric specular reflection (KHR_materials_specular). Default is [1, 1, 1].
+- `sheenColorFactor`: Linear [r, g, b] sheen color for fabrics; [0, 0, 0] disables (KHR_materials_sheen). Default is [0, 0, 0].
+- `sheenRoughnessFactor`: Roughness of the sheen layer in range [0, 1]. Default is 0.
+- `unlit`: Render the color texture without lighting (KHR_materials_unlit). Default is false.
+- `density`: Mass per volume in kg/m³, greater than 0. Used to weigh rigid bodies. Default is none (not stated).
+- `friction`: Friction coefficient against other surfaces, 0 or more. Default is none (not stated).
+- `restitution`: Bounciness, from 0 to 1. Default is none (not stated).
+- `name`: The material's name in the run summary and the glTF. Equal materials that differ only in their name are written as one, under the name that comes first. Default is the key of the asset whose value the material is, with the case key added under a `match:` or `variant:` (`finish/oak`), and none for a material written inline.
+### Material Asset
+
+A MATERIAL asset describes the PBR surface appearance of geometry.
+It is always **inert until explicitly applied** to a MESHES asset via `ApplyMaterial` or `OverrideMaterial`.
+
+**Internal representation:** A glTF 2.0 PBR metallic-roughness material — constant color/roughness/metallic factors, plus byte-precision texture maps for the texture variant.
+
+Two factory variants exist (both use the `Material` operation name):
+- **Constant material:** color given as `[r, g, b, a]` scalars; roughness and metallic as scalars.
+- **Texture material:** color, normal, roughness, and metallic as imported IMAGE asset nodes.
+
+Both variants accept the same optional **extended surface properties**, which map 1:1 (names, units, defaults) onto core glTF emissive and the ratified `KHR_materials_*` extensions: `emissive` + `emissiveStrength`, `transmission`, `ior`, `thickness` / `attenuationColor` / `attenuationDistance` (volume), `clearcoat` / `clearcoatRoughness`, `specular` / `specularColor`, `sheenColor` / `sheenRoughness`, and `unlit` (the texture variant names the ones that have a glTF texture slot with a `Factor` suffix, e.g. `transmissionFactor`). An extension is written to the exported glTF only when a value differs from its default, so plain materials stay extension-free. Every extension degrades gracefully in viewers that lack it, except transmission: there the surface renders opaque — use a `color` alpha below 1 for a lowest-common-denominator transparency instead.
+
+Both variants also take three optional **physical values**, none of them stated by default: `density` (mass per volume in kg/m³), `friction` (a coefficient of 0 or more) and `restitution` (bounciness from 0 to 1).
+They weigh rigid bodies (see Rigid bodies under Meshes Asset) and travel with the material through `ApplyMaterial`, `OverrideMaterial`, `TileMaterial` and the booleans.
+A material with a `density` does not make anything a body by itself.
+`BakeMaterial` keeps the mass of the bodies in its input. The baked material takes the `friction` and `restitution` of the source material that covers most of the baked area. The `physics` section of the summary lists the values it replaced.
+The baked material has no `density`, so textured meshes baked before they are in a body weigh by the default density afterwards. Bake over the `RigidBody`, or state a `density` on a `RigidBody` around the baked part.
+
+A material has a **name** in the run summary and the glTF: the `name` argument, else the key of the asset whose value it is (`steel`), with the case key added under a `match:` or `variant:` of materials (`finish/oak`), the case alone in a `render:`, and none when written inline. An asset that refers to another keeps its name, and a baked material takes the name of the asset its `op: BakeMaterial` is written in, else of its document. A `BakeMaterial` called in an expression gives no name.
+The name is a label: equal materials with different names are written as one, under the name that comes first.
+## Offset
+
+`PolygonsAsset Offset({ input: PolygonsAsset, delta: number, joinType?: string, miterLimit?: number, segmentsPerCorner?: integer })`
+
+Inflates or deflates polygon contours by a given delta. Positive values expand, negative values contract.
+- `delta`: Distance to offset contours. Positive expands, negative contracts.
+- `joinType`: Corner join style: "round", "miter", "square", or "bevel". Default is "round".
+- `miterLimit`: Limit for mitered joins (only used when joinType is "miter"). Default is 2.
+- `segmentsPerCorner`: Number of segments per rounded corner. 0 uses the standard circular resolution (64 segments for a full circle, i.e. 16 per right-angle corner), independent of scale. Default is 0.
+## Revolve
+
+`MeshesAsset Revolve({ input: PolygonsAsset, resolution?: integer, revolveDegrees?: number })`
+
+Constructs a solid of revolution by revolving a 2D profile around the 3D Y axis. 2D X maps to radial distance from the Y axis. 2D Y maps to 3D Y (height). Geometry at 2D X = 0 lies on the revolution axis; geometry at negative 2D X is silently clipped at the axis (a profile entirely at negative X yields valid empty geometry).
+- `resolution`: Number of segments for a full circle. Default is 64.
+- `revolveDegrees`: Degrees to revolve. Default is 360.
+## Path
+
+`PolygonsAsset Path({ d: string, resolution?: integer })`
+
+Constructs geometry from an SVG path data string. The path is treated as closed.
+- `d`: SVG path data string (e.g. "M 0 0 L 1 0 L 1 1 Z").
+- `resolution`: Number of segments for a full circle, controlling curve tessellation quality. Default is 64.
+### Image Asset
+
+An IMAGE asset is a raster image, used e.g. as a texture map input to the `Material` operation.
+Supported import formats: `.png`, `.jpg`, `.jpeg`, `.bmp`, `.gif`, `.tga`, `.webp`, `.tif`, `.tiff`.
+
+**Internal representation:** A raster image with automatic channel detection:
+- Grayscale → single-channel (used for roughness/metallic maps)
+- RGB → three-channel (used for normal maps)
+- RGBA → four-channel (used for base color maps)
+
+#### Images from data
+
+Two surfaces bridge the packed image and float tensors:
+
+- **Reading** — an IMAGE value exposes `width` / `height` / `channels`, the raw packed bytes as `pixels` (an `[H, W, C]` tensor of integers in `0–255`), and `values` (the same pixels as an `[H, W, C]` float tensor normalized to `[0, 1]`).
+  > **Authoring rule: compute on `values`, never `pixels`.**
+  > `img.values * 0.6` darkens correctly in the `[0, 1]` convention; `img.pixels * 0.6` is a `0–255` field that clamps to white when packed.
+  > `pixels` is for inspection / raw byte access; `values` is the math surface.
+
+- **Constructing** — `Image(field)` packs a numeric pixel field into an IMAGE asset: values are written in the `[0, 1]` convention, clamped to `[0, 1]`, scaled `×255` and rounded to bytes.
+  The field is `[H, W, C]` (C ∈ {1, 3, 4}) or `[H, W]` (grayscale, reshaped to `[H, W, 1]`); all values must be finite.
+  An IMAGE holds display-encoded (sRGB) bytes when used as a `Material` color texture — viewers decode a glTF color texture as sRGB — and raw data for non-color maps. A color texture computed in linear space (the space of `Material` color values) must be packed with `Image({ input, transfer: "srgb" })`, which applies the linear→sRGB encoding per channel (alpha excluded); the default `transfer: "none"` stays byte-exact.
+  Like `Data(…)` it is callable bare: `Image(field)` ≡ `Image({ input: field })`.
+  An expression declaring `produces: IMAGE` may equivalently **return the bare field directly** — the runtime packs it exactly as `Image(...)` would (the same convention as returning a bare mesh record under `produces: MESHES`).
+
+```yaml id=images_from_data_grayscale.moon
+moon: "1.0"
+doc: |
+    Grayscale via Rec. 709 luminance: per-channel weights broadcast over an [H, W, 3] colour field, Sum over axis 2 reduces it to [H, W]
+render:
+    expression: |
+        const n = 128
+        const [x, y] = Coords({ shape: [n, n], normalize: true })
+        const rgb = StackAxis({ input: [x, y, 1 - x], axis: 2 })  // [n, n, 3] colour field
+        const w = Data([0.2126, 0.7152, 0.0722])                  // per-channel weights
+        return Image(Sum({ input: rgb * w, axis: 2 }))            // [n, n] grayscale
+    produces: IMAGE
+```
+
+**The vectorized convention — don't loop over pixels, compute with coordinate grids.**
+Per-pixel ECMAScript (nested loops, or `map` over rows) costs one script call per pixel; whole-tensor math over coordinate grids from `Coords` costs one native operation per step, independent of resolution:
+
+```yaml id=images_from_data_checker.moon
+moon: "1.0"
+doc: An 8×8 checkerboard, generated vectorized from coordinate grids (no per-pixel loop).
+params:
+    size: 256
+    squares: 8
+render:
+    expression: |
+        const n = params.size, cell = n / params.squares
+        const [x, y] = Coords({ shape: [n, n] })
+        return Image((Floor(x / cell) + Floor(y / cell)) % 2)
+    produces: IMAGE
+```
+
+Tone, channel mixing, blending, and compositing need no dedicated operations — they are ordinary tensor math (`p * 0.6`, `1 - p`, `p ** 2.2`).
+Neighbourhood filters and resampling are dedicated `IMAGE → IMAGE` operations (see the Moon API reference) and chain on an imported `.png` with no expression at all.
+Two neighbors differ: `Noise` returns a tensor (pack it with `Image(...)`), and `Rasterize` turns polygons into an image.
+
+Performance (style): each operator step materializes a full-resolution intermediate image, so prefer a single dedicated operation over a long chain of element-wise steps where one exists, and keep working resolution modest while iterating.
+## Noise
+
+`DataAsset Noise({ shape: integer[], seed: integer, scale?: number, type?: string, octaves?: integer, persistence?: number, lacunarity?: number })`
+
+Generates a deterministic, seeded grayscale noise field as a single-channel `[H, W]` `Float64` tensor in `[0, 1]`.
+
+Returns a **tensor, not a packed image**, so mid-pipeline math (octave blends, warps, thresholds) stays high-precision. Pack it with `Image(...)` (or return it under `produces: IMAGE`) when done. Identical arguments always produce identical output.
+
+```js
+// An fbm noise field, ready to drive Heightmap or pack into an IMAGE
+Noise({ shape: [256, 256], seed: 7, scale: 4, type: "fbm" })
+```
+- `shape`: Field size `[H, W]`.
+- `seed`: Integer seed for reproducibility.
+- `scale`: Feature size — number of noise cells across the larger dimension. Higher = finer. Default is 4.
+- `type`: `perlin` (default), `simplex`, or `fbm` (sums octaves).
+- `octaves`: fbm only — number of summed layers. Default is 4.
+- `persistence`: fbm only — amplitude falloff per octave. Default is 0.5.
+- `lacunarity`: fbm only — frequency growth per octave. Default is 2.0.
+## Image
+
+`ImageAsset Image({ input: DataAsset, transfer?: string })`
+
+Packs a numeric pixel field into an IMAGE asset (UInt8, GPU / glTF-ready).
+
+Pixel values are written in the `[0, 1]` convention, where `0.5` is mid-gray and `[1, 0, 0]` is red. Values outside `[0, 1]` are clamped, then scaled `×255` and rounded to bytes. The high-precision float tensor is the scratch space you compute in (read it back with `image.values`); the packed image is the committed result you feed to `Material` or export in a `.glb`.
+
+An IMAGE holds display-encoded (sRGB) bytes when used as a `Material` color texture — viewers decode a glTF color texture as sRGB — and raw data for non-color maps (normal, roughness, metallic). A color texture computed in linear space (the space of `Material` color values) must therefore be packed with `transfer: "srgb"` to display correctly; packing it byte-exact renders oversaturated/shifted.
+
+The first argument is named `input`, so — like `Data(…)` — it is callable bare: `Image(field)` ≡ `Image({ input: field })`.
+
+```js
+// A 2×2 RGB image: red, green, blue, white
+Image([
+    [[1, 0, 0], [0, 1, 0]],
+    [[0, 0, 1], [1, 1, 1]],
+])
+
+// Darken an imported texture by scaling its pixel values
+Image(asset.values * 0.6)
+
+// Pack a linear-space color field for use as a Material color texture
+Image({ input: field, transfer: "srgb" })
+```
+- `transfer`: Transfer function applied on pack: "none" writes values byte-exact; "srgb" applies the linear→sRGB encoding per channel (alpha excluded) — use it when packing linear-space values for a Material color texture. Default is "none".
+## Difference
+
+`MeshesAsset Difference({ input: MeshesAsset[] })`
+
+Computes the boolean difference, subtracting all subsequent meshes from the first. Cost scales with total triangle count (see Union). A fully subtracted result is valid empty geometry.
+
+`PolygonsAsset Difference({ input: PolygonsAsset[] })`
+
+Computes the boolean difference, subtracting all subsequent polygons from the first.
+## Sphere
+
+`MeshesAsset Sphere({ radius: number, resolution?: integer, anchor?: number[] })`
+
+Constructs a geodesic sphere centered at the origin.
+- `radius`: Radius of the sphere.
+- `resolution`: Number of segments for a full circle. Default is 64.
+- `anchor`: The normalized [0–1] point of the bounding box placed at the origin. Default is [0.5, 0.5, 0.5] (centered).
+## Polygon
+
+`PolygonsAsset Polygon({ points: number[][] })`
+
+Constructs a closed polygon from an array of vertex positions.
+- `points`: Array of vertices as [x, y].

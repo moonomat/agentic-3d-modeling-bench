@@ -1,0 +1,33 @@
+{
+ "score": 3.583,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.667,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Structure closely matches; lighter wood, stronger flowing grain and more conspicuous pale shelf edging differ from the reference.",
+    "A r1: All major parts match, but shelf edges and framing look thicker and more trimmed; the wood is lighter with different grain.",
+    "C r2: Shapes and shelf placement closely match; the wood is lighter with more conspicuous grain and stronger contrasting shelf-edge trim."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Geometry and layout match the reference closely, but the wood is clearly paler and washed-out tan with a blotchy grain, well off the reference's dark reddish-brown, glossy finish.",
+    "A r1: All parts and proportions match (five shelves, X side braces, back panel, feet), but the wood is clearly paler and more washed-out tan than the reference's dark reddish brown, with a different grain.",
+    "C r2: Same structure and proportions as the reference, but the wood is noticeably paler and tan rather than rich red-brown, with a blotchy light back panel and a plank-striped top."
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Shape and parts match the reference almost exactly; finish is a darker, more metallic grey with a black bushing in one boss that the reference lacks, and a dark stray shard shows in the hub from below.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and the matte light grey is close, but the raised plate on the back flange is missing, ribs are slightly softer, and chrome-like hole inserts and a mirror-bright inner rim differ from the uniform reference finish.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Near-identical shape and layout including the back plate and bosses; main difference is a darker, glossier metallic grey than the reference's uniform matte light grey, plus a small dark spot in the hub from below.",
+   "tool": "threejs"
+  }
+ ]
+}

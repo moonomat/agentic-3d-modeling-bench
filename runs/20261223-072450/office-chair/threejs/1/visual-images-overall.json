@@ -1,0 +1,33 @@
+{
+ "score": 2.833,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 2.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "overall": 2.667,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but the back is squarer, padding more segmented, base wider and flatter, and controls oversized; upholstery lacks the reference's wrinkles and some edges appear rough.",
+    "C r1: All main parts are present, but the pedestal is too long, the seat is shallower, and exaggerated cushion separation creates an open gap behind the head cushion.",
+    "B r2: The seat is shorter, the pedestal taller and base wider, with conspicuous gaps around the head cushion and smoother upholstery than the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present, but the backrest is shorter and squarer, the gas column thinner, the base legs flat rather than sloped, and the lever is oversized and sticks out; upholstery reads slightly greyer and glossier, with a pale fringe at the seat front.",
+    "C r1: Complete and clean, but the gas column is thinner and taller, the backrest squarer, the base pokes out in front in the top view, the lever is larger, and the finish is glossier than the reference.",
+    "B r2: All parts present, but the backrest is squarer, the gas column is thinner and taller, the seat seam pattern differs, the lever is oversized and the upholstery is slightly greyer and glossier."
+   ]
+  }
+ }
+}

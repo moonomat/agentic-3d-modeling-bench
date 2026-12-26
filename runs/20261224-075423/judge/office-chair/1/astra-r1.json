@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All main parts are present, but cushions are squarer and more segmented, the base is flatter, controls are oversized, and upholstery edges show minor irregularities.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All main parts are present, but padding is more pronounced, the base and controls differ, and the upholstery is grainier with rough edges.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 2,
+   "reason": "All main parts are present, but padding is overly smooth and segmented, controls are oversized, and conspicuous gaps and layered edges appear around the headrest and seat.",
+   "tool": "moon"
+  }
+ ]
+}

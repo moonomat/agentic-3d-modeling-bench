@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present and proportions near identical (seat slightly wider, back lip a bit taller); wood is darker, olive-brown rather than the reference's warm reddish-orange, with a prominent pale streak on the seat.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with a very close shape (seat slightly wider, legs a touch heavier at the top); wood is a flatter, more muted mid-brown with less of the reference's reddish warmth and grain variation.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present; legs bulge near the top and the apron's lower edge is curved where the reference is straight; golden-orange hue is close but glossier and more yellow, with pale washed-out leg faces in the below view.",
+   "tool": "blender"
+  }
+ ]
+}

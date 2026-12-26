@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present, including the raised pad under the lug; the gusset beside the lug is straight-walled rather than tapered, and the finish is a darker, more metallic grey than the pale matte reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Missing the raised pad and tapered gusset under the mounting lug, replaced by a plain flat face with odd shading; top-face detail is softer, and the light grey is close but more metallic than the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches very closely, including the pad and tapered gusset, but the finish is clearly darker grey with bright polished bosses and bores, unlike the uniform pale matte reference.",
+   "tool": "threejs"
+  }
+ ]
+}

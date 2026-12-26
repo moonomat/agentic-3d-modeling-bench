@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main building and balconies are present, but roof parapets are missing, the front boundary has a diagonal distortion, and glazing, paving and doors are too dark.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Building proportions and pale glazing are close, but roof parapets are missing, paving is greenish, doors are grey instead of brown, and the front boundary is diagonally distorted.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main architectural elements match reasonably well, but roof parapets are missing, glazing is too dark and opaque, doors lack the brown finish, and the front boundary is diagonally distorted.",
+   "tool": "moon"
+  }
+ ]
+}

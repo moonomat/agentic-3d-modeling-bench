@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf8"><body style="margin:0"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+const post=(n,b)=>fetch('/out/'+n,{method:'POST',body:b});
+window.onerror=(m,s,l)=>post('__error',m+' '+s+':'+l); window.onunhandledrejection=e=>post('__error',String(e.reason&&e.reason.stack||e.reason));
+const m=await import('/src/'+new URLSearchParams(location.search).get('job')+'.js'); await m.run(post); await post('__done','ok');
+</script>

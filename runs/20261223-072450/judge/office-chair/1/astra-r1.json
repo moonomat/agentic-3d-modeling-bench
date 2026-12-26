@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All main parts are present, but cushions and armrests are bulkier, controls hang farther down, and layered cushion edges look uneven; upholstery lacks the reference\u2019s wrinkles.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Complete and clean, but padding is more uniformly rounded, the base and controls differ, and upholstery is smoother and less creased than the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 2,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All main parts are present, but the pedestal is too long, the seat is shallower, and conspicuous gaps separate padding from its backing; upholstery is overly smooth.",
+   "tool": "threejs"
+  }
+ ]
+}

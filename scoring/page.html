@@ -1,0 +1,34 @@
+<!doctype html><html><head><link rel="icon" href="data:,"></head><body style="margin:0"><canvas id="c" width="1024" height="1024"></canvas>
+<script type="importmap">{"imports":{"gl-matrix":"/node_modules/gl-matrix/esm/index.js"}}</script>
+<script type="module">
+import { GltfView, GltfState } from '/node_modules/@khronosgroup/gltf-viewer/dist/gltf-viewer.module.js';
+const canvas = document.getElementById('c');
+const gl = canvas.getContext('webgl2', { antialias: true, preserveDrawingBuffer: true, alpha: false });
+const view = new GltfView(gl);
+const state = view.createState();
+const loader = view.createResourceLoader(undefined, undefined, '/node_modules/@khronosgroup/gltf-viewer/dist/libs/');
+state.environment = await loader.loadEnvironment('/assets/neutral.hdr', { lut_sheen_E_file: '/assets/lut_sheen_E.png' });
+const p = state.renderingParameters;
+p.toneMap = GltfState.ToneMaps.KHR_PBR_NEUTRAL;
+p.renderEnvironmentMap = false;
+p.clearColor = [0.55, 0.58, 0.62, 1];
+p.exposure = parseFloat(new URLSearchParams(location.search).get('exposure') ?? '1');
+
+// views: [{name, node, size}] -> {name: png data URL}
+window.renderGlb = async (url, views) => {
+  state.gltf = await loader.loadGltf(url);
+  state.sceneIndex = state.gltf.scene ?? 0;
+  const out = {};
+  for (const v of views) {
+    canvas.width = canvas.height = v.size;
+    state.cameraNodeIndex = v.node;
+    for (let i = 0; i < 4; i++) {
+      view.renderFrame(state, v.size, v.size);
+      await new Promise(r => requestAnimationFrame(r));
+    }
+    out[v.name] = canvas.toDataURL('image/png');
+  }
+  return out;
+};
+window.ready = true;
+</script></body></html>

@@ -1,0 +1,33 @@
+{
+ "score": 3.625,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Complete wheel assembly with closely matched proportions, but tread is more angular and the rim and hub look smoother, cleaner and brighter.",
+    "A r1: Parts and proportions closely match; the rim is brighter and smoother, with less weathering on the hub and tyre.",
+    "C r2: All major parts are present, but tread edges are angular and irregular, while the rim and hub look smoother, cleaner and less weathered."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Closest match with crisp chevron tread and correct hub, sprocket and spoke layout; rim is cleaner and shinier, spokes paler with bright nipples, and overall less grime and rust than the reference.",
+    "A r1: All parts present with crisp tread, spokes, hub and sprocket matching closely; rim and spoke nipples are too clean and bright, and the tyre lacks the reference's dusty, rusty weathering.",
+    "C r2: Closest match in tread depth and proportions; the main differences are a brighter, cleaner rim and spoke nipples and slightly less grime and rust than the reference."
+   ]
+  }
+ }
+}

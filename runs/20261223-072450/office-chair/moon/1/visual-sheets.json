@@ -1,0 +1,33 @@
+{
+ "score": 3.167,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Complete and clean, but the cushions are more uniformly rounded, the base and controls differ, and the upholstery is flatter and less textured.",
+    "B r1: Close overall silhouette, but the seat front is more rounded, the wheelbase is flatter, and upholstery lacks the reference's wrinkles and sheen.",
+    "A r2: All major parts are present, but the seat is more rounded, the base and controls differ, and the upholstery is smoother with less wrinkling."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Closest match in proportions, armrest loops, base and casters; only minor differences in backrest top contour, cushion panel seams and a slightly more satin finish, plus a longer lever.",
+    "B r1: All parts present and proportions close; backrest top is more rounded and tapered than the reference's squarer one, lever sticks out more, upholstery looks slightly smoother and more uniform.",
+    "A r2: All parts present with matching arms, base and casters; backrest is wider and more rounded at the top than the reference, the seat cushion is thicker, an oversized height lever is added, and the finish is slightly greyer and more uniform."
+   ]
+  }
+ }
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Shape and layout match very closely, but the raised pad under the mounting ear is missing, a visible seam/gap runs along the ear-to-body joint, and the chrome hole inserts and polished bottom rim are not in the uniformly matte grey reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present including the pad under the ear, ribs and bosses, with near-identical proportions; the finish is somewhat darker and more metallic/satin than the reference's uniform matte light grey, and it lacks the fine cast surface texture.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present with matching proportions, but one boss has a black insert not in the reference, the finish is glossier/more metallic, and a dark jagged artefact shows at the interior centre in the below view.",
+   "tool": "blender"
+  }
+ ]
+}

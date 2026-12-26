@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present; backrest and seat cushion thinner than the reference, base flatter and wider, height lever oversized and sticking out; finish slightly glossier with lighter edge highlights on seat front and back top.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present with close proportions; height lever and knob larger and more prominent than the reference, seat front more bulbous; leather a little lighter and greyer with a pale rim on the seat front edge.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 4,
+   "reason": "Closest match: all parts present, proportions and dark matte black finish very near the reference; main difference is the longer, more prominent height lever and slightly shorter gas column.",
+   "tool": "moon"
+  }
+ ]
+}

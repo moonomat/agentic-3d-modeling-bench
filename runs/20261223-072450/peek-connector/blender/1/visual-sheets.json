@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Matches the visible parts and proportions closely, but the tan-brown colour differs noticeably from the reference\u2019s pale grey finish.",
+    "C r1: All major geometric features closely match; the darker brown-tan finish differs substantially from the reference.",
+    "B r2: Geometry closely matches the reference; the darker tan-brown colour differs substantially from its light grey finish."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches the reference in every view (bores, recesses, small holes, stepped ends all present); the main difference is the dark tan/brown colour instead of the reference's white/light grey.",
+    "C r1: Shape, holes and pockets all match the reference with clean geometry; colour is a darker tan-brown rather than the reference white/grey.",
+    "B r2: Geometry matches the reference with all holes and pockets present; the colour is a darker brown-tan, clearly off from the white/light grey reference."
+   ]
+  }
+ }
+}

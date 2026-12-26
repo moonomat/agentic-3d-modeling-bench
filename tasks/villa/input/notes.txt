@@ -1,0 +1,2 @@
+The basement floor level is -8'10", as drawn in the elevations. The printed label -10'6" is wrong.
+Model the house with its ramp and terraces. Leave out terrain, plants, cars and furniture.

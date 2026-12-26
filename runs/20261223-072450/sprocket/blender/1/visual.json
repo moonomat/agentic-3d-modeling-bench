@@ -1,0 +1,33 @@
+{
+ "score": 2.958,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Complete and closely proportioned, but teeth are more angular and the reflective grey finish differs from the reference's matte white surface.",
+    "A r1: All parts are present, but tooth edges are more angular and hole rims more bevelled; dark reflective metal replaces the reference\u2019s matte white finish.",
+    "C r2: All major features are present, but teeth are more angular and hub and hole rims more pronounced; the textured grey metallic finish differs substantially from the white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.333,
+   "clean_geometry": 3.333,
+   "score": 2.917,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Same complete sprocket layout with added tooth scallops (on the underside too) and shallower-looking splines; darker, mottled grey metal is furthest from the matte white reference, and the surface looks slightly blotchy.",
+    "A r1: All parts present (13 teeth, 8 holes, splined bore, raised boss) with matching proportions, but adds dished scallops between teeth that the flat reference face lacks and the bore top reads as a wider counterbored ring; dark mottled grey metal instead of matte white.",
+    "C r2: Same outline, holes and hub, but the hub ring is thin with an off-centre-looking bore over recessed splines, grooves are added between teeth, and the finish is mottled mid-grey metal instead of matte white."
+   ]
+  }
+ }
+}

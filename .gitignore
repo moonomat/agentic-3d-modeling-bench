@@ -1,0 +1,23 @@
+node_modules/
+assets/
+__pycache__/
+.pytest_cache/
+.venv/
+*.part
+
+# unpacked by bench.py setup from scan.glb.xz
+tasks/*/input/scan.glb
+
+# runs: only the agents' code, the scores and the judges' answers
+runs/**/files/input/
+runs/**/node_modules/
+runs/**/log.jsonl
+runs/**/*.glb
+runs/**/*.png
+runs/**/*.jpg
+runs/**/*.webp
+runs/**/*.blend
+runs/**/*.blend1
+runs/**/*.npz
+runs/**/*.npy
+runs/**/*.pyc

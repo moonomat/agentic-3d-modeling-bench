@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Parts and proportions closely match, with clean geometry, but the tan casing and cream panels differ markedly from the reference's uniform cool grey.",
+    "C r1: Parts, proportions and recessed back closely match, but the tan casing and cream panels differ from the reference's cool grey colouring.",
+    "B r2: Parts and proportions closely match without visible geometry defects, but the beige-brown casing and cream panels differ from the cool grey reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches the reference in every view (eight drawer fronts, carcass, recessed back), but the carcass is tan wood-coloured instead of the reference's uniform pale grey-white; only the drawer fronts are close in colour.",
+    "C r1: Geometry matches the reference in every view; the carcass is a mid tan with light grey drawers, a two-tone warm scheme instead of the reference's uniform pale grey-white, sitting between A and B in saturation.",
+    "B r2: Geometry matches the reference in every view; carcass is a medium tan wood colour, further from the reference's uniform pale grey-white than A, drawer fronts off-white and close."
+   ]
+  }
+ }
+}

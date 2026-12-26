@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with matching proportions, but the tread is shallower and smoother in silhouette, the rim is too bright with a mottled noise texture, the sprocket is too orange-brown, and the tyre lacks the reference's dusty weathering.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Very close match in parts, proportions and blocky tread, with a weathered tyre and rust-spotted rim; the rim is brighter and cleaner than the dull reference and the tread grooves are over-emphasised in brown.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry and tread relief match closely, but the finish is too clean: the tyre is darker and uniform without dust or grime, and the rim is polished chrome rather than dull, dirty metal.",
+   "tool": "threejs"
+  }
+ ]
+}

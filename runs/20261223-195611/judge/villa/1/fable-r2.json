@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Massing, balconies, windows and ramp all match closely, but the raised cream roof parapet is missing, the ramp is a thin sloped slab rather than a solid base, glazing is grey with dark frames instead of flat light blue, railings are dark not beige, the garage door is not brown and the driveway is tinted green.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Massing and layout match closely, but the roof parapet trim is missing and the base is a sloped wedge; brown wood panels appear on the window louvres where the reference is blue, the garage door is dark grey instead of brown, glazing is pale grey with dark frames and railings are dark.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Massing and layout match closely and the glazing is the nearest blue, but the roof parapet trim is missing, the base is a sloped wedge, the driveway is green instead of grey, the garage door and louvre panels are dark grey rather than brown/blue, and railings are dark not beige.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 20,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All main parts are present, but cushions are more inflated, arms and base proportions differ, controls are oversized, and upholstery edges show minor irregularities.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Complete chair with a differently oriented, angular base, more pronounced cushion rolls, oversized controls, and rougher upholstery edges and highlights.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Clean, complete chair, but upholstery is smoother and more uniformly rounded, arm supports differ in curvature, and the base and adjustment controls differ in proportions.",
+   "tool": "moon"
+  }
+ ]
+}

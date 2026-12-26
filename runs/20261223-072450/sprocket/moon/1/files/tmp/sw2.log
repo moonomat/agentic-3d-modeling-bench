@@ -1,0 +1,30 @@
+check: running sprocket.moon
+check: analysing
+check: configuration 2 of 6 (spline_count=13)
+Link Import ./sprocket.moon
+check: configuration 3 of 6 (spline_count=16)
+Link Import ./sprocket.moon
+check: configuration 4 of 6 (hole_count=6)
+Link Import ./sprocket.moon
+check: configuration 5 of 6 (hole_count=10)
+Link Import ./sprocket.moon
+check: configuration 6 of 6 (plate_thickness=0.005)
+Link Import ./sprocket.moon
+sprocket.moon: 71.3 x 8.8 x 70.9 mm, 64,608 triangles, 1 piece, 2 draw calls, glb 9.3 MB, textures 33.0 MB, run 2.3 s, check 32.2 s
+support: floor, 1 piece at its lowest y = 0.0 mm, assembly: loose pieces are defects
+sweep: spline_count (13, 16), hole_count (6, 10), plate_thickness (0.005)
+
+MINOR    mesh              1 piece, 44 zero-area triangles
+         at [1.1, 2.9, 2.4] mm
+         config: default, hole_count=10, hole_count=6, spline_count=13, spline_count=16, plate_thickness=0.005
+         part: finished (44 of 64,608 triangles)
+         highlight: #1 red in tmp/sw2.glb, camera [0.134, 0.096, 0.135] looking at [0.001, 0.003, 0.002]
+         Remove them: they draw nothing and spoil the normals around them.
+
+INFO     cost              64,608 triangles in 1 piece, 2 draw calls
+         largest pieces: finished 64,608
+         slowest nodes: sprocket.moon:1 0.1 s (cached run, moon profile runs
+         cold)
+         For information.
+
+verdict: clean (0 blocker, 0 major, 1 minor, 1 info)

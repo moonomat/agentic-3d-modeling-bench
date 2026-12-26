@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Thicker, more rounded seat and arm padding, altered backrest seams, and a flatter wheelbase; upholstery is smoother and less wrinkled.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Close overall silhouette, but the seat front is more rounded, the wheelbase is flatter, and upholstery lacks the reference's wrinkles and sheen.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 2,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 2,
+   "reason": "Shallower seat and shorter backrest sit above a longer exposed pedestal; cushion contours differ and upholstery is too smooth.",
+   "tool": "threejs"
+  }
+ ]
+}

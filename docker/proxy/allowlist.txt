@@ -1,0 +1,8 @@
+# Hosts the run containers may reach through the proxy, found by testing
+# Claude Code: the model API, also the login with a setup-token
+api.anthropic.com
+# npm registry
+registry.npmjs.org
+# Python package index: the index and its files
+pypi.org
+files.pythonhosted.org

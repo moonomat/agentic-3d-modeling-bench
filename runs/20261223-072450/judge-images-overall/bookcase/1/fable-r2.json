@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Geometry matches the reference closely (frame, X side braces, five shelves, back panel, feet), but the wood is much lighter tan, the shelves are a contrasting dark brown unlike the uniform reddish-brown reference, and small screw-like dots protrude at the back edge.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts and proportions match, with clean geometry, but the finish is a pale, greyish walnut with swirly grain instead of the darker, warm reddish-brown of the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Shape and layout match closely and the mid-brown tone is the nearest of the three, but it is still duller and less red than the reference, with a blotchy top texture and pale foot tips.",
+   "tool": "blender"
+  }
+ ]
+}

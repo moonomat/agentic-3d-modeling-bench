@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All major parts are present, but the back is squarer, padding more segmented, base wider and flatter, and controls oversized; upholstery lacks the reference's wrinkles and some edges appear rough.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "The chair is broadly faithful, but has thicker armrests, more pronounced cushion rims, a flatter base and longer controls, with uneven edge detail and less natural upholstery creasing.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Major parts and proportions are close and geometry looks clean, but cushions are smoother and more regularly segmented, the base is flatter, and adjustment controls are larger and longer.",
+   "tool": "moon"
+  }
+ ]
+}

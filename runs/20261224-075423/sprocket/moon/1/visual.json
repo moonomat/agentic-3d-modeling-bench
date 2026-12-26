@@ -1,0 +1,33 @@
+{
+ "score": 3.25,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 3.667,
+   "score": 3.083,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All parts are present, but tooth edges are more angular and the hub looks more rounded; the bright silver finish is much more reflective than the matte white reference.",
+    "B r1: Overall proportions match closely, but tooth reliefs are sharper, the hub has uneven shading, and the finish is shiny silver instead of matte white.",
+    "A r2: All parts are present, but tooth edges and hole rims are sharper and more chamfered; reflective silver replaces the reference\u2019s matte white finish."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 3.667,
+   "score": 3.417,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Same accurate sprocket geometry with all parts present; the bright light-silver finish is closest to the reference's white but is still metallic and glossy rather than matte.",
+    "B r1: Same accurate sprocket layout with extra scooped tooth-root dimples; the bright silver is the lightest of the three but is glossy metal rather than matte white, and small dark square patches show on tooth flanks in the side and low side views.",
+    "A r2: All parts present (13 teeth, 8 holes, raised hub, splined bore) with near-identical proportions; finish is shiny brushed silver metal instead of the reference's plain matte white, and edges are slightly crisper than the reference's rough ones."
+   ]
+  }
+ }
+}

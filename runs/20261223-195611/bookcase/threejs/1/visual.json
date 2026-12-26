@@ -1,0 +1,33 @@
+{
+ "score": 3.708,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.667,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Parts and proportions closely match; wood is lighter and less richly mottled, with darker shelf surfaces.",
+    "C r1: The structure and layout closely match, but the wood is lighter and smoother, with different grain and darker shelf surfaces.",
+    "B r2: Complete and clean, but upper shelf spacing differs slightly and the wood is lighter, with smoother, broader grain patterns."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and proportions match (five shelves, X-braced sides, back panel, crown top, feet); wood is a lighter, greyer brown than the reference's deep reddish-brown and lacks the glossy, mottled back-panel finish.",
+    "C r1: Geometry is effectively identical to the reference; the wood is a slightly lighter, greyer, more muted brown than the reference's rich reddish tone, with a flatter back panel.",
+    "B r2: Geometry and proportions match the reference throughout; wood is duller and more desaturated brown, lacking the reddish tone and glossy mottled back panel, and shelves read darker."
+   ]
+  }
+ }
+}

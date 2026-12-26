@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Geometry and feature placement closely match; the surface is noticeably beige rather than the reference's white-grey.",
+    "A r1: All visible features and proportions match closely, with clean geometry, but the finish is tan rather than the reference\u2019s neutral white-grey.",
+    "C r2: Shapes, openings and details match closely with clean geometry, but the surface is beige with brownish shading rather than neutral white-grey."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Geometry matches the reference in every view; the colour is a mid beige/sand, lighter than A but still clearly warm and darker than the reference's neutral light grey-white.",
+    "A r1: Geometry matches the reference in every view, including all bores, top recess and underside pocket; the only difference is a tan/beige colour instead of the reference's white-grey.",
+    "C r2: Geometry matches the reference in every view, but the colour is a beige/tan, clearly off from the reference's neutral white/light grey, though less saturated than B."
+   ]
+  }
+ }
+}

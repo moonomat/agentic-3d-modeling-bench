@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Most features match, but thin projecting edges appear around the end sections, and the finish is cream rather than neutral white-grey.",
+    "A r1: All features are present, but thin raised lips extend beyond the central top step; the finish is cream rather than neutral white.",
+    "C r2: Most geometry matches, but raised thin lips extend along upper edges, and the finish is cream rather than neutral white-grey."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "score": 3.417,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present, but the raised top plate spans the full depth in the side and low-side views and the groove beside the right block reads as a raised ridge; pale cream colour is close to, but warmer than, the reference white.",
+    "A r1: All parts present and near-identical; the raised top step spans the full depth in the side views where the reference's is narrower, and the colour is pale cream instead of white/light grey.",
+    "C r2: All parts are present and the pale cream is closest to the reference white, but the raised top plate runs the full depth instead of only the middle (side and low side views), leaving a ridge at the slot edge in the behind view."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but the tread is blockier, the rim is too bright and polished, and the rubber lacks the reference's worn finish.",
+    "C r1: Matches the main assembly, but the shoulder tread is more angular and pronounced, with stronger brown accents and a brighter, cleaner rim.",
+    "B r2: Main components match closely, but tread blocks look chunkier and more angular, while the rim is brighter and the tire less weathered."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present (tyre, rim, spokes, hub, sprocket); rim is wider and much brighter/cleaner, spokes are rusty brown instead of dark, and the tread is a coarser zigzag than the reference's block pattern.",
+    "C r1: Complete wheel with correct proportions, but the tread zigzag is coarser and larger than the reference, with strong brown colouring in the grooves, and the rim is too bright and clean.",
+    "B r2: Complete wheel with tyre, rim, spokes, hub and sprocket; tread blocks are coarser and the grooves browner than the reference, rim is shinier chrome and spokes are rust-coloured instead of dark."
+   ]
+  }
+ }
+}

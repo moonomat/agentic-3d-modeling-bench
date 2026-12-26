@@ -1,0 +1,7 @@
+Using Blender, build a parametric 3D model of the object described in input/.
+
+The drawing sheets show the object with its dimensions. If there is a notes.txt, it adds to them.
+
+Model all visible parts with their shapes, dimensions, positions and openings. Build the model from dimensions and operations that can be changed later. Only surfaces that can be seen from outside count. Leave out logos and lettering.
+
+Save the final model as result.glb in the working folder, written by Blender: in metres at real size, with Y up. The front faces +Z. The front is the side with the drawers.

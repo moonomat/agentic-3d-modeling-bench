@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference in every view, including bores, top recess and underside pocket; the only real difference is the tan/brown colour instead of the reference's white-grey.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All features present and the pale cream colour is the closest to the white reference, but the raised top plate is too deep, spanning the full width in the side and low-side views and leaving a lip at the slot in the behind view.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference in every view, with only faint extra specks on the top face; the colour is a saturated yellowish tan rather than the reference's white-grey.",
+   "tool": "threejs"
+  }
+ ]
+}

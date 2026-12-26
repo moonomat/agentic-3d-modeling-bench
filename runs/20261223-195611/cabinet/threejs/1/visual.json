@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 4.0,
+   "score": 3.417,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Parts and proportions closely match without visible geometry defects, but the golden-brown casing and cream panels replace the reference's cool grey finish.",
+    "A r1: Parts and proportions closely match, but the golden-brown casing and cream panels differ substantially from the reference's uniform cool grey.",
+    "C r2: Parts and proportions closely match with clean geometry, but the strong golden-brown casing and warm panels substantially depart from the reference's cool grey finish."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Geometry matches the reference in every view, but the carcass is the most saturated orange-tan of the three, furthest from the reference's uniform pale grey-white; drawer fronts are also slightly warmer.",
+    "A r1: Geometry matches the reference in every view (8-drawer chest, recessed back, same proportions), but the carcass is a saturated orange-tan wood colour with contrasting off-white drawers instead of the reference's uniform pale grey-white; furthest colour of the three.",
+    "C r2: Geometry matches the reference in every view; carcass is the darkest, most saturated brown-tan of the three, far from the reference's uniform pale grey-white, and drawer fronts are slightly warmer grey."
+   ]
+  }
+ }
+}

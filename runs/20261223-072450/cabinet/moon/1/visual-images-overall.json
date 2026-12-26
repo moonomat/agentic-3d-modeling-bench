@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Parts and proportions closely match, but the beige casing and warm pale panels differ from the reference's uniform cool grey, making front divisions much more prominent.",
+    "C r1: Parts and proportions closely match, but the pale beige casing and off-white fronts are warmer than the reference and emphasize the front panel divisions.",
+    "B r2: Geometry closely matches, but the pale beige casing and off-white panels are warmer and more contrasting than the cool-grey reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches the reference in every view (eight drawers, offset back panel); carcass is pale cream-beige with off-white drawers instead of the reference's uniform cool grey-white, the closest colour of the three.",
+    "C r1: Geometry matches the reference in every view, including the back recess; the pale cream carcass with light grey drawers is the closest colour but still warmer and two-toned against the uniform cool grey-white.",
+    "B r2: Geometry matches the reference; the pale cream carcass with light grey drawers is the closest in tone, but still warm and two-tone rather than uniform cool grey-white."
+   ]
+  }
+ }
+}

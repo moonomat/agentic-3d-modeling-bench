@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 9,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view (all bores, holes, top ring and bottom pocket present), but the colour is a saturated tan/caramel instead of the reference's neutral light grey-white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view; the colour is a mid beige/sand, lighter than A but still clearly warm and darker than the reference's neutral light grey-white.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view; the colour is a pale cream, closest in lightness to the reference but with a visible warm yellow tint rather than neutral grey-white.",
+   "tool": "moon"
+  }
+ ]
+}

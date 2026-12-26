@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present with matching 13-tooth outline, raised hub and splined bore; differs by brushed grey metal instead of matte white, added scalloped dimples at the tooth roots and more/smaller holes than the reference's 8.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 2,
+   "reason": "Sprocket, hub and holes present, but the spline teeth are shallower with a larger bore, teeth are slightly more hooked, tooth-root scallops and extra holes are added, and the finish is shiny grey metal rather than matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Close overall silhouette, hub and splined bore; differs by brushed grey metal instead of white, added scallops at the tooth roots, extra holes and a slightly larger bore with thinner hub ring.",
+   "tool": "blender"
+  }
+ ]
+}

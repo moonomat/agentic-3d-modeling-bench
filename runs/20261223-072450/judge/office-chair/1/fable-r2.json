@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present and very close overall; the under-seat lever is longer with a large paddle, the base legs are flatter than the sloped reference legs, the backrest top is rounder, the black is slightly greyer, and there is a faint pale halo at the seat's front edge.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present; the gas column is thinner, the base is wider and flatter with a caster poking out in the top view, the seat and back are slimmer, the lever is oversized, and the upholstery is slightly glossier and greyer than the reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present and close to the reference; the lever is longer with a paddle, the base legs are flatter, the backrest top is more rounded, the finish is slightly greyer, and the casters look a little doubled or uneven with a pale edge at the seat front.",
+   "tool": "blender"
+  }
+ ]
+}

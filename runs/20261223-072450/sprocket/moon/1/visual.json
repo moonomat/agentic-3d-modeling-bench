@@ -1,0 +1,33 @@
+{
+ "score": 3.167,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All parts are present, but teeth have sharper corners and the smooth metallic finish with prominent circular brushing replaces the rougher matte white finish.",
+    "B r1: All parts and overall proportions match well, but teeth are sharper and the hub transition more rounded; brushed silver with concentric grooves differs strongly from matte white.",
+    "A r2: All parts are present and closely positioned, but tooth edges are sharper and the strongly brushed, reflective grey finish differs from the rough matte white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 4.0,
+   "score": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Complete and well proportioned, with the spline profile closest to the reference, but adds scalloped grooves between teeth, and the light brushed-metal finish is still grey and glossy rather than matte white.",
+    "B r1: All parts present and the boss and spline outline match the reference closely, but adds dished scallops between teeth not on the reference; light brushed silver metal is closest of the three to the matte white yet still glossier and greyer.",
+    "A r2: All parts present with matching 13 teeth, 9 holes, hub and splined bore; adds scalloped grooves between teeth that the flat-faced reference lacks, and is brushed light silver metal rather than matte white."
+   ]
+  }
+ }
+}

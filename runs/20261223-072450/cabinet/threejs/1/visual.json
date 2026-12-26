@@ -1,0 +1,33 @@
+{
+ "score": 3.125,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All main forms closely match and appear clean, but the golden-brown casing and contrasting cream panels depart strongly from the cool-grey reference.",
+    "B r1: Geometry closely matches, but the strongly golden-brown casing and contrasting pale panels substantially differ from the cool-grey reference.",
+    "A r2: Parts and proportions closely match, but the golden-brown casing and cream panels differ strongly from the reference's uniform cool grey."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Box and drawers match, but the back panel is recessed inside a full frame rather than offset on two edges; saturated orange-brown carcass is far from the pale grey-white reference.",
+    "B r1: Same box and drawer layout, but the back panel is recessed inside a full four-sided frame rather than the reference's left and bottom strips, and the saturated orange-brown wood colour is far from the pale grey-white.",
+    "A r2: Same cabinet with all eight drawers, but the body is a saturated orange-brown wood tone instead of the reference's uniform pale grey-white, and the back panel is recessed on all four sides rather than two."
+   ]
+  }
+ }
+}

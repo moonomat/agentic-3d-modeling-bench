@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 1.333,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Closely matches the silhouette, holes and splined bore, but the hub edges are more rounded and the brushed metallic finish differs from matte white.",
+    "B r1: Closely matches the part layout and splined opening, but has sharper tooth tips, a more rounded hub transition, and a brushed metallic finish instead of matte white.",
+    "A r2: All major features are present, but tooth tips are squarer and the hub more rounded; brushed silver differs strongly from the matte white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Closest match: tooth profile, hub, splines and hole count and placement are near the reference, with added scallops at the tooth roots; the finish is light brushed metal rather than matte white.",
+    "B r1: Tooth count, 8 holes, raised hub and splines match well; scalloped dimples at the tooth valleys and a deeper hub groove are added, and the finish is light metallic silver rather than matte white.",
+    "A r2: All parts present with matching 13-tooth outline, raised hub and splined bore; differs by brushed grey metal instead of matte white, added scalloped dimples at the tooth roots and more/smaller holes than the reference's 8."
+   ]
+  }
+ }
+}

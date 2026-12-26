@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "All parts present and proportions very close, but the gusset under the mounting lug is not the reference's clean diagonal, the upright pin reads as a thin rib, and the finish is darker and blotchy metallic with brass-coloured inserts instead of uniform light matte grey.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Overall housing matches well and lightness is closest, but the triangular gusset under the lug and the raised strip beneath it are missing, there are visible seams where the lug meets the body, and the surface has a speckled noise texture with an over-shiny bottom rim.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Closest match in form, including the lug gusset and raised strip, with clean geometry; main differences are a somewhat darker, more metallic grey with bright machined patches on the bosses and rim, and the upright pin reading as a thin rib.",
+   "tool": "threejs"
+  }
+ ]
+}

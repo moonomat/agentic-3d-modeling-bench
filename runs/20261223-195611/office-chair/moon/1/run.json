@@ -1,0 +1,75 @@
+{
+ "task": "office-chair",
+ "tool": "moon",
+ "n": 1,
+ "model_requested": "claude-opus-5-6",
+ "effort": "high",
+ "minutes": 30,
+ "model": "claude-opus-5-6",
+ "models": [
+  "claude-opus-5-6"
+ ],
+ "claude_code": "2.1.354",
+ "tools_offered": [
+  "Task",
+  "Bash",
+  "CronCreate",
+  "CronDelete",
+  "CronList",
+  "Edit",
+  "EnterWorktree",
+  "ExitWorktree",
+  "ListAgents",
+  "Monitor",
+  "NotebookEdit",
+  "Read",
+  "RemoteTrigger",
+  "ReportFindings",
+  "ScheduleWakeup",
+  "SendMessage",
+  "TaskStop",
+  "ToolSearch",
+  "Workflow",
+  "Write"
+ ],
+ "turns": 81,
+ "cost_usd": 4.1041616,
+ "tool_calls": {
+  "Bash:files": 2,
+  "Bash:moon": 13,
+  "Bash:other": 4,
+  "Bash:python": 9,
+  "Read": 47
+ },
+ "versions": {
+  "image": "sha256:a9dd7aa3f3eb93a18a68564446c4d80bdc47cf1f44914128e292387faa938a38",
+  "node": "v22.24.0",
+  "python": "3.13.5",
+  "numpy": "2.5.5",
+  "pillow": "13.0.0",
+  "chrome": "159.0.8154.112",
+  "claude-code": "2.1.354",
+  "moon": "0.1.0 build 6ce32dff2b49dd9a"
+ },
+ "started": "2026-12-23T15:47:20+00:00",
+ "ended": "2026-12-23T16:03:36+00:00",
+ "seconds": 976,
+ "outcome": "finished",
+ "web_calls": 0,
+ "moon_downloads": 0,
+ "delivery": {
+  "delivered": true,
+  "triangles": 250854,
+  "generator": "Moonomat Moon 863"
+ },
+ "warned": false,
+ "stale_sources": [],
+ "rerun": {
+  "done": true,
+  "design": "chair.moon",
+  "flags": [
+   "--summary"
+  ],
+  "same": true
+ }
+}

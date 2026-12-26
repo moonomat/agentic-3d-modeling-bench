@@ -1,0 +1,33 @@
+{
+ "score": 3.292,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All major parts are present, but tread is shallower with visible center seams, hub openings appear filled, and metal weathering is overly mottled.",
+    "B r1: All main parts are present, but tread grooves are shallower and interrupted, and the metal has a paler, mottled finish.",
+    "A r2: All major parts are present, but tread grooves are broken and flattened, hub details are simplified, and metal surfaces are paler and mottled."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.333,
+   "score": 3.25,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: All parts present and spokes are a good rusty colour, but tyre tread is shallow and soft, sprocket and hub detail is blurrier, and surfaces look blotchy with a brighter rim than the reference.",
+    "B r1: All parts present, but the tread blocks are shallower and smeared so the tyre reads flatter; spokes are too red-orange, the hub is blotchy and the sidewall detail is washed out.",
+    "A r2: All parts present and well placed, but the tyre tread is shallower and flatter, the rim is too clean and bright, the hub is paler and mottled, and the tyre lacks the reference's dusty wear; sprocket bolts are faint."
+   ]
+  }
+ }
+}

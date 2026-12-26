@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Massing, windows, railings and ramp all match, but the roof parapet trim and the floor band are missing, the glass is dark slate instead of light blue, the ramp is greenish, and the garage door is grey rather than brown with no beige trim.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Same accurate massing with clean geometry; the roof parapet trim and floor band are missing, the glass is pale translucent blue (closer to the reference), but the ramp is greenish, the garage door is grey and the railings are dark instead of beige.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Accurate massing and it includes the floor band; the roof parapet trim is missing, the glass is see-through rather than light blue, the brown is on the louvre panels instead of the garage door (which is dark), the ramp is green, and there is a stray dark line on the ramp.",
+   "tool": "threejs"
+  }
+ ]
+}

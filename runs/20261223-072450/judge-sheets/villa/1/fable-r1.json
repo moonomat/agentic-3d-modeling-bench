@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Massing, terraces, windows and roof box match well, but glass is dark slate instead of light blue, the brown garage door and cream roof trim are missing, and the base is a sloped wedge rather than a flat slab with ramp.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Same accurate massing and layout, but glass is near-black, walls are greyer, the ground is green instead of light grey, and the brown door and cream roof trim are missing; base is a wedge.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Accurate massing with bluish glazing closest to the reference, but the ground is green rather than light grey, the brown garage door and cream roof trim are missing, and the base is a sloped wedge.",
+   "tool": "threejs"
+  }
+ ]
+}

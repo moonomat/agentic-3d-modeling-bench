@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All components are present with clean geometry; the seat is wider and slightly lower, and the wood is more golden with smoother, elongated grain.",
+    "B r1: All parts are present, but the seat is wider and sits lower, its front edge curls downward more, and the wood grain is smoother and more streaked.",
+    "A r2: All parts are present and clean; the seat is wider and sits lower, with darker, smoother and more streaked wood than the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: All parts present with matching layout; legs bulge slightly near the top, and the seat sits slightly lower and is a little wider; warm golden-brown wood with a ply edge is the closest in tone but yellower and less red than the reference, with broader grain bands.",
+    "B r1: All parts present; seat is slightly wider and sits a touch lower, legs are a bit thicker at the top; wood is more golden-yellow than the orange reference, with a broad pale band on the seat.",
+    "A r2: All parts present; seat is slightly wider, shorter front-to-back and thinner than the reference, legs have a bulged upper profile, and the wood is more golden-brown than the reference's orange tone with a bold light streak."
+   ]
+  }
+ }
+}

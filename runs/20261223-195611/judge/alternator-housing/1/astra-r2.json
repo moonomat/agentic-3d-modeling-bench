@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but sharper rib junctions, angular transitions and visible seams replace the reference\u2019s rounded casting; the finish is more metallic.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Closely reproduces the parts and proportions, but has sharper flange details, a visible side-wall sliver and darker metal with brighter machined rings.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major features are present, but ribs and bosses have sharper, less blended joins, with visible panel seams and a darker finish with shiny inner rims.",
+   "tool": "blender"
+  }
+ ]
+}

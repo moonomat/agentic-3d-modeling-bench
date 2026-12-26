@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Structure and layout closely match; the wood is lighter and less reddish, with darker shelf surfaces.",
+    "A r1: All major parts and proportions match closely; the wood is lighter and more muted, with more pronounced shelf edging.",
+    "C r2: Complete and closely matched in shape; the finish is lighter and less richly mottled, with darker shelves and more visible edge borders."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Closest match: same shelf layout, X braces and back panel, with a medium brown that is still lighter and less red than the reference; small pale patches at the feet.",
+    "A r1: All parts present with matching proportions, X side panels and five shelves; the wood is noticeably lighter and less red-brown than the reference, with a flatter grain.",
+    "C r2: Closest match: same structure, shelf layout and X braces with clean geometry; the wood is a medium brown that is somewhat lighter and less red than the reference, with slightly darker shelves."
+   ]
+  }
+ }
+}

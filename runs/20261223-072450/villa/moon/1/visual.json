@@ -1,0 +1,33 @@
+{
+ "score": 2.833,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "score": 2.75,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Building masses and openings match closely, but roof borders are absent, the front perimeter profile slopes incorrectly, and windows are too dark while brown doors are grey.",
+    "A r1: Main building matches closely, but roof parapets and tall outer boundary walls are missing or reduced; glazing is darker, doors are grey, and railings show irregular lines.",
+    "C r2: Building proportions largely match, but roof parapets are missing, the boundary wall slopes incorrectly, and glazing is dark and opaque with grey rather than brown doors."
+   ]
+  },
+  "fable": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "score": 2.917,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Same accurate massing with an off-white ramp that matches the reference, but the roof parapet rim is missing, glass is dark opaque slate rather than light blue, the garage door is grey not brown, and the balcony railing looks slightly messy in the low side view.",
+    "A r1: Massing, windows, railings and roof box all match, but the raised cream roof parapet is missing, the ramp is a plain wedge without side walls, the glass is dark slate instead of light blue, the walls are stark white rather than warm beige, and the garage door is not brown.",
+    "C r2: Accurate massing with a light grey ramp and pale rails like the reference, but the glass is opaque slate blue rather than light blue, the roof parapet and brown/cream accents are missing, and there is a small stray cube by the entrance."
+   ]
+  }
+ }
+}

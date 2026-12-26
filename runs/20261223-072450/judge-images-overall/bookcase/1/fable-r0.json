@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches closely (five shelves, X-braced sides, cornice top, feet), but the wood is much paler and greyer tan with a swirly grain instead of the reference's dark reddish-brown, and shelf edges are fainter in the front view.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts and proportions match; wood is a mid brown closer to the reference than the others but still lighter, less red and somewhat blotchy/dull, with slightly more flared feet.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Structure and proportions match, but the frame and back are light tan while the shelves are dark, unlike the uniform reddish-brown reference; small peg-like dots protrude along the back edge in the side and top views.",
+   "tool": "threejs"
+  }
+ ]
+}

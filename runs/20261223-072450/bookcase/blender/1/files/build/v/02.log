@@ -1,0 +1,228 @@
+01:49:26 | INFO: Data are loaded, start creating Blender stuff
+01:49:26 | INFO: Blender create Mesh node Back_panel_0
+01:49:26 | INFO: Blender create Mesh node Back_panel_1
+01:49:26 | INFO: Blender create Mesh node Back_panel_2
+01:49:26 | INFO: Blender create Mesh node Back_panel_3
+01:49:26 | INFO: Blender create Mesh node Back_panel_4
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_0
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_1
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_2
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_3
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_4
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_5
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_6
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_7
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_8
+01:49:26 | INFO: Blender create Mesh node Back_screw_0_9
+01:49:26 | INFO: Blender create Mesh node Back_screw_1_0
+01:49:26 | INFO: Blender create Mesh node Back_screw_1_1
+01:49:26 | INFO: Blender create Mesh node Back_screw_1_2
+01:49:26 | INFO: Blender create Mesh node Back_screw_1_3
+01:49:26 | INFO: Blender create Mesh node Back_screw_1_4
+01:49:26 | INFO: Blender create Mesh node Back_screw_1_5
+01:49:26 | INFO: Blender create Mesh node Back_screw_1_6
+01:49:26 | INFO: Blender create Mesh node Back_screw_2_0
+01:49:26 | INFO: Blender create Mesh node Back_screw_2_1
+01:49:26 | INFO: Blender create Mesh node Back_screw_2_2
+01:49:26 | INFO: Blender create Mesh node Back_screw_2_3
+01:49:26 | INFO: Blender create Mesh node Back_screw_2_4
+01:49:26 | INFO: Blender create Mesh node Back_screw_2_5
+01:49:26 | INFO: Blender create Mesh node Back_screw_2_6
+01:49:26 | INFO: Blender create Mesh node Back_screw_3_0
+01:49:26 | INFO: Blender create Mesh node Back_screw_3_1
+01:49:26 | INFO: Blender create Mesh node Back_screw_3_2
+01:49:26 | INFO: Blender create Mesh node Back_screw_3_3
+01:49:26 | INFO: Blender create Mesh node Back_screw_3_4
+01:49:26 | INFO: Blender create Mesh node Back_screw_3_5
+01:49:26 | INFO: Blender create Mesh node Back_screw_3_6
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_0
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_1
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_2
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_3
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_4
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_5
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_6
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_7
+01:49:26 | INFO: Blender create Mesh node Back_screw_4_8
+01:49:26 | INFO: Blender create Mesh node Brace_L0_a
+01:49:26 | INFO: Blender create Mesh node Brace_L0_b
+01:49:26 | INFO: Blender create Mesh node Brace_L0_through
+01:49:26 | INFO: Blender create Mesh node Brace_L1_a
+01:49:26 | INFO: Blender create Mesh node Brace_L1_b
+01:49:26 | INFO: Blender create Mesh node Brace_L1_through
+01:49:26 | INFO: Blender create Mesh node Brace_R0_a
+01:49:26 | INFO: Blender create Mesh node Brace_R0_b
+01:49:26 | INFO: Blender create Mesh node Brace_R0_through
+01:49:26 | INFO: Blender create Mesh node Brace_R1_a
+01:49:26 | INFO: Blender create Mesh node Brace_R1_b
+01:49:26 | INFO: Blender create Mesh node Brace_R1_through
+01:49:26 | INFO: Blender create Mesh node Cleat_screw_L0
+01:49:26 | INFO: Blender create Mesh node Cleat_screw_L1
+01:49:26 | INFO: Blender create Mesh node Cleat_screw_R0
+01:49:26 | INFO: Blender create Mesh node Cleat_screw_R1
+01:49:26 | INFO: Blender create Mesh node Crown
+01:49:26 | INFO: Blender create Mesh node Post_front_L
+01:49:26 | INFO: Blender create Mesh node Post_front_R
+01:49:26 | INFO: Blender create Mesh node Post_rear_L
+01:49:26 | INFO: Blender create Mesh node Post_rear_R
+01:49:26 | INFO: Blender create Mesh node Shelf0_board
+01:49:26 | INFO: Blender create Mesh node Shelf0_front_rail
+01:49:26 | INFO: Blender create Mesh node Shelf1_board
+01:49:26 | INFO: Blender create Mesh node Shelf1_front_rail
+01:49:26 | INFO: Blender create Mesh node Shelf2_board
+01:49:26 | INFO: Blender create Mesh node Shelf2_front_rail
+01:49:26 | INFO: Blender create Mesh node Shelf3_board
+01:49:26 | INFO: Blender create Mesh node Shelf3_front_rail
+01:49:26 | INFO: Blender create Mesh node Shelf4_board
+01:49:26 | INFO: Blender create Mesh node Shelf4_front_rail
+01:49:26 | INFO: Blender create Mesh node Side_rail_L_0
+01:49:26 | INFO: Blender create Mesh node Side_rail_L_2
+01:49:26 | INFO: Blender create Mesh node Side_rail_L_3
+01:49:26 | INFO: Blender create Mesh node Side_rail_L_top
+01:49:26 | INFO: Blender create Mesh node Side_rail_R_0
+01:49:26 | INFO: Blender create Mesh node Side_rail_R_2
+01:49:26 | INFO: Blender create Mesh node Side_rail_R_3
+01:49:26 | INFO: Blender create Mesh node Side_rail_R_top
+01:49:26 | INFO: Blender create Mesh node Top_cleat_L
+01:49:26 | INFO: Blender create Mesh node Top_cleat_R
+01:49:26 | INFO: Blender create Mesh node Top_rail_front
+01:49:26 | INFO: Blender create Mesh node Top_rail_rear
+01:49:26 | INFO: glTF import finished in 0.17s
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:32:49)
+Fra:1 Mem:20.68M (Peak 20.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_panel_0
+Fra:1 Mem:20.68M (Peak 20.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_panel_1
+Fra:1 Mem:20.68M (Peak 20.68M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_panel_2
+Fra:1 Mem:22.69M (Peak 22.69M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_panel_3
+Fra:1 Mem:22.72M (Peak 22.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | l
+Fra:1 Mem:22.72M (Peak 22.72M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top_rail_rear
+Fra:1 Mem:22.76M (Peak 22.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_panel_4
+Fra:1 Mem:22.76M (Peak 22.76M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_1
+Fra:1 Mem:22.78M (Peak 22.78M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_2
+Fra:1 Mem:22.91M (Peak 22.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_3
+Fra:1 Mem:22.93M (Peak 22.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top_cleat_R
+Fra:1 Mem:22.96M (Peak 22.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_4
+Fra:1 Mem:22.94M (Peak 22.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_5
+Fra:1 Mem:23.03M (Peak 23.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_6
+Fra:1 Mem:23.07M (Peak 23.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_7
+Fra:1 Mem:23.05M (Peak 23.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Top_cleat_L
+Fra:1 Mem:23.04M (Peak 23.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_8
+Fra:1 Mem:23.07M (Peak 23.07M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_0_9
+Fra:1 Mem:23.18M (Peak 23.18M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_1_0
+Fra:1 Mem:23.21M (Peak 23.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_R_top
+Fra:1 Mem:23.17M (Peak 23.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_1_1
+Fra:1 Mem:23.18M (Peak 23.21M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_1_2
+Fra:1 Mem:23.21M (Peak 23.22M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_1_3
+Fra:1 Mem:23.30M (Peak 23.30M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_R_3
+Fra:1 Mem:23.30M (Peak 23.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_1_4
+Fra:1 Mem:23.30M (Peak 23.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_1_5
+Fra:1 Mem:23.36M (Peak 23.36M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_1_6
+Fra:1 Mem:23.38M (Peak 23.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_2_0
+Fra:1 Mem:23.40M (Peak 23.40M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_R_2
+Fra:1 Mem:23.43M (Peak 23.43M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_2_1
+Fra:1 Mem:23.51M (Peak 23.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_2_2
+Fra:1 Mem:23.49M (Peak 23.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_R_0
+Fra:1 Mem:23.49M (Peak 23.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_2_3
+Fra:1 Mem:23.52M (Peak 23.52M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_2_4
+Fra:1 Mem:23.53M (Peak 23.53M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_2_5
+Fra:1 Mem:23.58M (Peak 23.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_L_top
+Fra:1 Mem:23.59M (Peak 23.59M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_2_6
+Fra:1 Mem:23.68M (Peak 23.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_3_0
+Fra:1 Mem:23.62M (Peak 23.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_L_3
+Fra:1 Mem:23.65M (Peak 23.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_3_2
+Fra:1 Mem:23.67M (Peak 23.68M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_3_3
+Fra:1 Mem:23.79M (Peak 23.79M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_3_4
+Fra:1 Mem:23.77M (Peak 23.79M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_L_2
+Fra:1 Mem:23.79M (Peak 23.79M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_3_5
+Fra:1 Mem:23.82M (Peak 23.82M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_3_6
+Fra:1 Mem:23.88M (Peak 23.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_0
+Fra:1 Mem:23.87M (Peak 23.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Side_rail_L_0
+Fra:1 Mem:23.87M (Peak 23.88M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_1
+Fra:1 Mem:23.96M (Peak 23.96M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_2
+Fra:1 Mem:23.95M (Peak 23.96M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_3
+Fra:1 Mem:23.99M (Peak 23.99M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf4_front_rail
+Fra:1 Mem:24.06M (Peak 24.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_4
+Fra:1 Mem:24.05M (Peak 24.06M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_5
+Fra:1 Mem:24.07M (Peak 24.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_6
+Fra:1 Mem:24.03M (Peak 24.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf4_board
+Fra:1 Mem:24.04M (Peak 24.07M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_7
+Fra:1 Mem:24.19M (Peak 24.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Back_screw_4_8
+Fra:1 Mem:24.19M (Peak 24.19M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_L0_a
+Fra:1 Mem:24.22M (Peak 24.22M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_L0_b
+Fra:1 Mem:24.22M (Peak 24.22M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_L0_through
+Fra:1 Mem:24.25M (Peak 24.25M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_L1_a
+Fra:1 Mem:24.28M (Peak 24.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_L1_b
+Fra:1 Mem:24.26M (Peak 24.28M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf3_front_rail
+Fra:1 Mem:24.29M (Peak 24.29M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_L1_through
+Fra:1 Mem:24.30M (Peak 24.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_R0_a
+Fra:1 Mem:24.28M (Peak 24.30M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_R0_b
+Fra:1 Mem:24.32M (Peak 24.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_R0_through
+Fra:1 Mem:24.30M (Peak 24.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf3_board
+Fra:1 Mem:24.32M (Peak 24.32M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_R1_a
+Fra:1 Mem:24.38M (Peak 24.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Brace_R1_b
+Fra:1 Mem:24.38M (Peak 24.38M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cleat_screw_L0
+Fra:1 Mem:24.39M (Peak 24.39M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cleat_screw_L1
+Fra:1 Mem:24.50M (Peak 24.50M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cleat_screw_R0
+Fra:1 Mem:24.51M (Peak 24.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Cleat_screw_R1
+Fra:1 Mem:24.51M (Peak 24.51M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf2_front_rail
+Fra:1 Mem:24.55M (Peak 24.55M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Crown
+Fra:1 Mem:24.58M (Peak 24.58M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Post_front_L
+Fra:1 Mem:24.61M (Peak 24.61M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf2_board
+Fra:1 Mem:24.60M (Peak 24.61M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Post_front_R
+Fra:1 Mem:24.60M (Peak 24.61M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Post_rear_L
+Fra:1 Mem:24.73M (Peak 24.73M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Post_rear_R
+Fra:1 Mem:24.97M (Peak 24.97M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf0_board
+Fra:1 Mem:25.00M (Peak 25.00M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf0_front_rail
+Fra:1 Mem:25.01M (Peak 25.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf1_board
+Fra:1 Mem:24.99M (Peak 25.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | Shelf1_front_rail
+Fra:1 Mem:24.99M (Peak 25.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:24.62M (Peak 25.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading board_normal
+Fra:1 Mem:24.62M (Peak 25.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading ply_mr
+Fra:1 Mem:24.62M (Peak 25.01M) | Time:00:00.01 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading pine_color
+Fra:1 Mem:117.97M (Peak 129.97M) | Time:00:00.05 | Mem:12.00M, Peak:12.00M | Scene, ViewLayer | Updating Images | Loading board_mr
+Fra:1 Mem:117.96M (Peak 129.97M) | Time:00:00.05 | Mem:24.00M, Peak:24.00M | Scene, ViewLayer | Updating Images | Loading pine_mr
+Fra:1 Mem:149.08M (Peak 187.32M) | Time:00:00.08 | Mem:62.22M, Peak:62.22M | Scene, ViewLayer | Updating Images | Loading pine_normal
+Fra:1 Mem:149.08M (Peak 187.32M) | Time:00:00.08 | Mem:62.22M, Peak:62.22M | Scene, ViewLayer | Updating Images | Loading board_color
+Fra:1 Mem:151.09M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:151.09M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:151.09M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:151.09M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:151.17M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:151.17M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:151.17M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:151.17M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:151.17M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:151.17M (Peak 187.32M) | Time:00:00.10 | Mem:129.33M, Peak:129.33M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:151.19M (Peak 187.32M) | Time:00:00.10 | Mem:129.35M, Peak:129.35M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:151.19M (Peak 187.32M) | Time:00:00.10 | Mem:129.35M, Peak:129.35M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:151.19M (Peak 187.32M) | Time:00:00.10 | Mem:129.35M, Peak:129.35M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:151.64M (Peak 187.32M) | Time:00:00.11 | Mem:129.35M, Peak:129.35M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:151.64M (Peak 187.32M) | Time:00:00.11 | Mem:129.35M, Peak:129.35M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:152.55M (Peak 187.32M) | Time:00:00.11 | Mem:129.36M, Peak:129.36M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:152.53M (Peak 187.32M) | Time:00:00.11 | Mem:130.24M, Peak:130.24M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:152.54M (Peak 187.32M) | Time:00:00.11 | Mem:130.24M, Peak:130.24M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:152.54M (Peak 187.32M) | Time:00:00.11 | Mem:130.77M, Peak:130.77M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:152.54M (Peak 187.32M) | Time:00:00.12 | Mem:131.34M, Peak:131.87M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:152.54M (Peak 187.32M) | Time:00:00.12 | Mem:131.34M, Peak:131.87M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:131.34M, Peak:131.87M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.29M, Peak:132.29M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.29M, Peak:132.29M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.29M, Peak:132.29M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.29M, Peak:132.29M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.29M, Peak:132.29M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.37M, Peak:132.37M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.37M, Peak:132.37M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.37M, Peak:132.37M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:153.48M (Peak 187.32M) | Time:00:00.12 | Mem:132.37M, Peak:132.37M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:153.49M (Peak 187.32M) | Time:00:00.12 | Mem:132.29M, Peak:132.37M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:153.49M (Peak 187.32M) | Time:00:00.12 | Mem:132.38M, Peak:132.38M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:153.49M (Peak 187.32M) | Time:00:00.12 | Mem:132.38M, Peak:132.38M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:153.49M (Peak 187.32M) | Time:00:00.12 | Mem:132.38M, Peak:132.38M | Scene, ViewLayer | Loading denoising kernels (may take a few minutes the first time)
+Fra:1 Mem:153.49M (Peak 187.32M) | Time:00:00.12 | Mem:132.38M, Peak:132.38M | Scene, ViewLayer | Sample 0/40
+Fra:1 Mem:188.43M (Peak 188.43M) | Time:00:00.48 | Remaining:00:14.20 | Mem:167.25M, Peak:167.25M | Scene, ViewLayer | Sample 1/40
+Fra:1 Mem:203.12M (Peak 225.14M) | Time:00:18.47 | Mem:167.25M, Peak:167.25M | Scene, ViewLayer | Sample 40/40
+Fra:1 Mem:203.12M (Peak 225.14M) | Time:00:18.47 | Mem:167.25M, Peak:167.25M | Scene, ViewLayer | Finished
+Saved: 'v/02.png'
+Time: 00:18.53 (Saving: 00:00.05)
+
+
+Blender quit

@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present with near-identical layout; seat slightly wider and legs more rounded/swollen than the straight tapered originals; wood is yellower and glossier with a pale streak on the seat and washed-out highlights on the legs from below.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present and proportions close; seat slightly wider and legs a bit rounded; wood is noticeably darker and browner than the warm reddish-orange reference, with a prominent light streak across the seat.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with clean geometry and close proportions; seat slightly wider and legs slightly rounded; wood is browner and less red/saturated than the reference, with more uniform grain.",
+   "tool": "moon"
+  }
+ ]
+}

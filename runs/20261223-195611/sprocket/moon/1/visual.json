@@ -1,0 +1,33 @@
+{
+ "score": 3.083,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present, but tooth edges and hole rims are sharper and more bevelled; the smooth reflective grey finish differs strongly from the matte white reference.",
+    "C r1: All parts are present, but teeth and hole rims have sharper bevels, and surfaces are smooth reflective grey rather than matte white with textured edges.",
+    "B r2: Parts and proportions closely match, but teeth and bore edges are more angular, and the smooth reflective silver finish differs strongly from the rough matte white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 4.0,
+   "score": 3.167,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions; hub ring has an added raised lip and the tooth-gap scallops are deeper than the reference; finish is mid-grey brushed metal instead of the reference's matte white.",
+    "C r1: Same accurate sprocket geometry with added tooth-root scallops; smooth glossy silver metal rather than the reference's matte white, clean mesh.",
+    "B r2: Same accurate sprocket geometry with extra scooped valley recesses and chamfers; smooth glossy grey metal with strong highlights instead of the reference's matte white."
+   ]
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main building and balconies match closely, but roof parapets are missing, the front boundary slopes incorrectly, and dark frames, greenish paving and grey doors replace lighter finishes.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Building proportions and openings are close, but roof parapets are absent, the front boundary slopes incorrectly, and glazing is much darker with grey rather than brown doors.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Main masses and balconies are reproduced, but roof parapets are missing, the front boundary slopes incorrectly, and dark glazing and railings plus greenish paving differ from the reference.",
+   "tool": "blender"
+  }
+ ]
+}

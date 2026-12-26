@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 8,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All bosses, ribs, cut-outs and the lug match closely; the finish is a little darker and glossier, more brushed-metal than the reference's matte cast surface.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Shape matches very well, but the finish is darker and shinier, one boss has a black insert, and the below view shows a small dark broken patch inside.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 4,
+   "clean_geometry": 3,
+   "overall": 4,
+   "reason": "Closest match in the matte pale-grey cast finish and all features; edges and small details are slightly softer, with a grainy surface compared to the reference.",
+   "tool": "moon"
+  }
+ ]
+}

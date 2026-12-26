@@ -1,0 +1,33 @@
+{
+ "score": 3.042,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present, but tooth edges and hub transitions are sharper, and the dark brushed metal differs strongly from the matte white reference.",
+    "C r1: All parts are present with close proportions, but tooth and hole edges have stronger bevels; reflective brushed metal lacks the reference\u2019s white finish and rough edge texture.",
+    "B r2: Overall proportions and parts match well, but the hub and holes have more pronounced bevels, teeth are sharper, and the finish is reflective grey metal rather than matte white."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 3.667,
+   "score": 3.083,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present (13 teeth, 8 holes, raised hub, splined bore) with matching proportions, but adds scalloped grooves between teeth, splines look shallower in top view, and it is brushed mid-grey metal instead of the reference's matte white.",
+    "C r1: All parts present with correct proportions, but adds dished scallops between teeth and the bore top reads as a wider counterbored ring unlike the reference; mid-grey brushed metal with strong reflections instead of matte white.",
+    "B r2: Same outline, holes and hub, but the hub ring is thinner with a wider smooth bore above recessed splines, grooves are added between teeth, and the finish is a darker metallic grey instead of matte white."
+   ]
+  }
+ }
+}

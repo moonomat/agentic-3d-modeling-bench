@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.333,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Major parts and proportions match closely, but surfaces are smoother, darker and more reflective, with sharper edges than the reference.",
+    "C r1: Main features are present, but the finish is too smooth and reflective, with uneven rim transitions and visible seams around the side supports.",
+    "B r2: Matches the main structure closely, but surfaces are too shiny and smooth, with rough rim seams and dark angular artefacts underneath."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and well placed, but the finish is noticeably darker and shinier than the light matte cast metal, with a black spot in one top boss and a small dark jagged artefact inside the underside.",
+    "C r1: Shape and layout match closely; metal is darker and glossier than the reference, with a blackened hole on top and small dark artefacts at the centre of the underside.",
+    "B r2: Shape matches very well, but the finish is darker and shinier, one boss has a black insert, and the below view shows a small dark broken patch inside."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.458,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present and clean; the seat is wider and the wood is darker with broader, more streaked grain.",
+    "C r1: All parts are present and geometry appears clean, but the seat is wider and slightly shallower, with stronger striped grain and darker framing than the reference.",
+    "B r2: Complete and clean, but the seat is wider, the front stretcher slightly higher, and the wood grain broader and less finely textured."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "score": 3.417,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present (seat with upturned lip, four splayed legs, aprons, stretchers); legs have a slight bulge near the top instead of a straight taper and the seat is a little wider and thinner; wood is a duller, browner tone than the reference's orange-red, with a pale streak down the seat.",
+    "C r1: All parts present; seat is slightly wider and the legs show a visible bulge or kink below the apron; wood is duller brown with finer grain than the orange reference, with a pale streak on the seat.",
+    "B r2: All parts present; seat is slightly wider and shorter with the front apron showing from above, legs have a more pronounced shaped bulge near the top, and the wood is a less saturated, greyer brown than the reference."
+   ]
+  }
+ }
+}

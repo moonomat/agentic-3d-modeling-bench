@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All bosses, ribs, windows, lugs and the plate under the mounting ear are present and well placed; the finish is a slightly darker, more satin metal than the reference's matte light grey, with pale patches around some bosses.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Very close shape, including the tapered side ribs, but one boss has a black ring not in the reference, a dark stray piece shows at the centre in the below view, and the finish is slightly darker and more metallic.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Overall form matches and the matte grey tone is close, but the raised plate under the mounting ear and the tapered side ribs are missing, the hub has added slits, and shiny chrome inserts and a polished rim are not in the reference.",
+   "tool": "moon"
+  }
+ ]
+}

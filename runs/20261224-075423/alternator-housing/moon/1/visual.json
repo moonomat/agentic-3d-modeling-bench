@@ -1,0 +1,33 @@
+{
+ "score": 3.167,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Major parts and layout match, but edges and flange transitions are more angular, several joins show abrupt steps, and the surface is more uniformly mottled.",
+    "A r1: All major parts are present, but rims and ribs are sharper and more angular, some joins are abrupt, and the finish is darker and more uniformly grainy.",
+    "C r2: Preserves the major parts and layout, but simplifies rounded transitions into sharp seams and angular edges, with coarse grain and an overly shiny inner rim."
+   ]
+  },
+  "fable": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.333,
+   "score": 3.083,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Overall housing matches well and lightness is closest, but the triangular gusset under the lug and the raised strip beneath it are missing, there are visible seams where the lug meets the body, and the surface has a speckled noise texture with an over-shiny bottom rim.",
+    "A r1: Overall housing, ribs, bosses and openings match well, but the diagonal gusset under the mounting ear and the raised pad on the ear's side are missing; the finish is a darker, grainy speckled metal with a chrome-like inner rim instead of the reference's uniform light matte grey.",
+    "C r2: Overall form matches, but the diagonal gusset/web under the mounting ear is replaced by a plain straight wall and some top bosses are enlarged; brightness is close but the surface is speckled and the machined rim is shiny."
+   ]
+  }
+ }
+}

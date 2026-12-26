@@ -1,0 +1,33 @@
+{
+ "score": 3.542,
+ "judges": {
+  "astra": {
+   "completeness": 3.667,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "score": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but the tread is more angular and blocky, the rim is too bright, and the hub and axle details differ.",
+    "C r1: All major parts are present, but shoulder tread blocks are overly angular and prominent, with a brighter rim and different weathering.",
+    "B r2: Main parts and proportions match well, but hub fasteners are simplified, shoulder tread is blockier, and the rim is too bright and polished."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and geometry matches; weathered look is close, but the tread grooves are too orange and the rim is brighter chrome with rust spots instead of the reference's dull, grimy grey.",
+    "C r1: Geometry matches the reference closely and the weathering is the nearest of the three (dusty tyre, rust spots on the rim, rusty spokes), but the rim is still shinier and the groove dirt more orange than the reference.",
+    "B r2: Tyre, rim, spokes, hub and sprocket all match in shape and position; weathered look is close, but the tread grooves and spokes are too orange-brown, and the rim is brighter and shinier with rust spots rather than dull grey."
+   ]
+  }
+ }
+}

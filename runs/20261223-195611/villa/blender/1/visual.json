@@ -1,0 +1,33 @@
+{
+ "score": 2.833,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 2.667,
+   "score": 2.667,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Main building and balconies match closely, but roof parapets and tall boundary-wall sections are missing; glazing is clearer with dark frames, railings are dark, and the garage is grey instead of brown.",
+    "C r1: Building proportions largely match, but roof parapets and tall outer walkway walls are missing; brown shutters, dark frames and transparent glass differ, and the front base forms a sloping wedge.",
+    "B r2: Main architectural volumes match, but roof parapets are absent, the front boundary has a conspicuous diagonal wedge, and dark framing, brown screens and grey doors differ."
+   ]
+  },
+  "fable": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Massing, balconies, railings, skylight box and ramp all match closely; lacks the cream roof parapet trim and the ramp's outer wall reads as a wedge; glass is grey-transparent with dark frames instead of sky blue, wood is on the stair-tower panels rather than the garage door (which is dark grey), and railings are dark instead of tan.",
+    "C r1: Closest match: all parts present, grey ramp and brown wood accents fit the reference, but the roof lacks the raised cream parapet border, garage door is dark grey instead of brown, railings are dark rather than beige and glass is transparent with dark frames; minor tangled railing lines at the balcony corner.",
+    "B r2: Massing and layout match closely, but the roof parapet trim is missing and the base is a sloped wedge; brown wood panels appear on the window louvres where the reference is blue, the garage door is dark grey instead of brown, glazing is pale grey with dark frames and railings are dark."
+   ]
+  }
+ }
+}

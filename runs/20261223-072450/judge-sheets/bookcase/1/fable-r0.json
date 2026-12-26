@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present with matching five-shelf layout and X side braces, but the wood is much paler and more washed-out than the reference's dark reddish-brown, and the shelves look slightly thicker.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Closest match: same shelf layout, X braces and back panel, with a medium brown that is still lighter and less red than the reference; small pale patches at the feet.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Structure and proportions match, but the finish is two-tone, with a light tan frame and dark shelves, instead of the reference's uniform dark reddish-brown.",
+   "tool": "threejs"
+  }
+ ]
+}

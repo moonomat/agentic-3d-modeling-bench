@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions; adds dished scallops at the tooth roots not evident in the reference; light speckled metallic grey instead of matte white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Same accurate sprocket geometry with added tooth-root scallops; finish is the darkest, a rough mid-grey metal, furthest from the reference's matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Same accurate sprocket geometry with added tooth-root scallops; smooth glossy silver metal rather than the reference's matte white, clean mesh.",
+   "tool": "moon"
+  }
+ ]
+}

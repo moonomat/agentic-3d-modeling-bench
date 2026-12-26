@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Closely matches the main geometry, but has a warm cream colour and thin projecting edges along the central top step.",
+    "A r1: Parts, proportions and openings closely match, but the finish is cream rather than neutral white-grey.",
+    "C r2: The surface is cream rather than white-grey, and thin raised edges extend beyond the central top plate into the end regions."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All features present and the pale cream colour is the closest to the white reference, but the raised top plate is too deep, spanning the full width in the side and low-side views and leaving a lip at the slot in the behind view.",
+    "A r1: All parts and holes present and well placed; the raised top boss looks deeper than the reference in the side and low-side views, and the colour is cream rather than the reference's white/light grey.",
+    "C r2: Cream colour is the closest to the reference's white, but the raised top pad runs the full depth of the block (side and low side views) and leaves an extra ridge along the slot that the reference lacks."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.083,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: All parts and their layout closely match, but the teeth have sharper edges and the surface is mottled grey metal rather than matte white.",
+    "A r1: All parts are present, but edges and tooth reliefs are sharper and the finish is dark, mottled metal instead of matte white.",
+    "C r2: All major features are present, but the hub opening has a round upper lip and sharper tooth profiles; dark mottled metal differs strongly from the matte white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.167,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Same accurate sprocket geometry with all parts present; the dark, mottled, blotchy steel finish is the furthest from the reference's uniform matte white.",
+    "A r1: All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions, but scooped dimples are added at the tooth roots, and the dark, mottled, tarnished metal finish is far from the plain matte white reference.",
+    "C r2: Geometry matches the reference in all parts and proportions, but the dark, mottled, blotchy grey metal is the furthest from the uniform matte white reference."
+   ]
+  }
+ }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "agentic-3d-modeling-bench",
+  "private": true,
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@khronosgroup/gltf-viewer": "1.2.0",
+    "gl-matrix": "3.4.4",
+    "playwright-core": "1.66.1"
+  }
+}

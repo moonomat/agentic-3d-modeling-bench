@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 20,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present with matching 13 teeth, 9 holes, hub and splined bore; adds scalloped grooves between teeth that the flat-faced reference lacks, and is brushed light silver metal rather than matte white.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "reason": "Same outline, holes and hub, but the hub ring is thinner with a wider smooth bore above recessed splines, grooves are added between teeth, and the finish is a darker metallic grey instead of matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "reason": "Same outline, holes and hub, but the hub ring is thin with an off-centre-looking bore over recessed splines, grooves are added between teeth, and the finish is mottled mid-grey metal instead of matte white.",
+   "tool": "blender"
+  }
+ ]
+}

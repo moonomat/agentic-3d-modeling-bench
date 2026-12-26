@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Matches the cabinet proportions and panel layout, but the cream casing and pale fronts differ from the reference's uniform cool grey, with more prominent panel gaps.",
+    "C r1: Matches the overall form and parts, but has more visible rounded panel edges and gaps, with cream and beige surfaces instead of cool gray.",
+    "B r2: Matches the overall geometry and panel arrangement, but the pale beige casing and cream fronts are warmer than the reference, with more visible panel borders."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Same box proportions, 2x4 drawer layout and recessed back as the reference; the carcass is pale beige wood with off-white drawer fronts instead of uniform pale grey, and the drawer fronts are more strongly outlined with rounded corners.",
+    "C r1: Shape and drawer layout match; pale cream carcass with light drawers is the closest in tone, but still warm beige and two-toned rather than the reference's cool uniform grey-blue.",
+    "B r2: Same box and drawer layout; pale cream carcass with off-white drawers is the closest to the reference's uniform light grey-white, though still warmer and two-toned."
+   ]
+  }
+ }
+}

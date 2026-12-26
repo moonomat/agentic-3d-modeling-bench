@@ -1,0 +1,33 @@
+{
+ "score": 3.25,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: All major parts are present, but ribs and bosses are softened and flattened, the finish is uniformly grainy and matte, and rim junctions have visible notches.",
+    "A r1: All major parts are present, but ribs and bosses have sharper, less blended joins, with small rim notches and a grainier finish with shiny bore inserts.",
+    "C r2: Major parts are present, but rib and opening contours are less rounded, the body is uniformly rough and matte with bright inserts, and several rim joins show notches."
+   ]
+  },
+  "fable": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.25,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present and the matte light grey is close, but the raised plate on the back flange is missing, ribs are slightly softer, and chrome-like hole inserts and a mirror-bright inner rim differ from the uniform reference finish.",
+    "A r1: Shape and layout match very closely, but the raised pad under the mounting ear is missing, a visible seam/gap runs along the ear-to-body joint, and the chrome hole inserts and polished bottom rim are not in the uniformly matte grey reference.",
+    "C r2: Overall form matches and the matte grey tone is close, but the raised plate under the mounting ear and the tapered side ribs are missing, the hub has added slits, and shiny chrome inserts and a polished rim are not in the reference."
+   ]
+  }
+ }
+}

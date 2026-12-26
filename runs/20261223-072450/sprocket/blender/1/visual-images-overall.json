@@ -1,0 +1,33 @@
+{
+ "score": 2.833,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Parts and proportions closely match, but teeth have sharper edges and holes have pronounced bevels; the textured grey metallic finish is much darker and shinier.",
+    "A r1: All main parts match, but tooth edges are sharper and hole rims more bevelled; dark reflective metal differs strongly from the rough matte white reference.",
+    "C r2: All parts are present with close layout, but tooth edges are more angular and holes more beveled; textured reflective grey surfaces differ from the matte white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 3.0,
+   "overall": 2.667,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Same accurate sprocket layout with added tooth-valley scallops; darker, mottled grey metal is furthest from the reference's plain matte white, and the surface looks slightly blotchy.",
+    "A r1: All parts present (12 teeth, 8 holes, raised hub, splined bore) with matching proportions, but dark mottled metallic grey instead of matte white, added scalloped dimples at the tooth valleys, and the hub top has a smooth widened bore edge that partly hides the splines in the top view.",
+    "C r2: Correct teeth, holes, hub and spline, but with added valley scallops, a hub ring that reads as a separate washer with a stepped inner lip from the top, and a mottled dark grey metal finish instead of matte white."
+   ]
+  }
+ }
+}

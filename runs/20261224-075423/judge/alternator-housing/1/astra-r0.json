@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 24,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but some rims and ribs are sharper, small seams and slivers appear at joins, and the finish is darker and more uniformly grainy.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Major parts and layout match, but edges and flange transitions are more angular, several joins show abrupt steps, and the surface is more uniformly mottled.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Major parts closely match, but the rear ledge and some rim profiles differ, pronounced grooves appear inside bores and the lower rim, and the finish is darker and more metallic.",
+   "tool": "threejs"
+  }
+ ]
+}

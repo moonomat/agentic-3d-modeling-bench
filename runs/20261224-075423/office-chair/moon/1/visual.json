@@ -1,0 +1,33 @@
+{
+ "score": 3.375,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 2.667,
+   "score": 3.167,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All main parts are present, but cushions are more inflated and regular, controls hang lower, and layered seat edges and back seams look ragged.",
+    "C r1: All main parts are present, but padding is overly smooth and segmented, controls are oversized, and conspicuous gaps and layered edges appear around the headrest and seat.",
+    "B r2: Cushions are more uniformly rounded, the base and controls differ, and smoother upholstery has conspicuous layered edges around the seat."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.667,
+   "clean_geometry": 3.333,
+   "score": 3.583,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and very close overall; height lever is longer and hangs lower than the reference, base legs are flatter with no hub highlight, backrest is thinner in side view, and the seat front edge shows a faint fringe.",
+    "C r1: Nearly indistinguishable in proportions, padding layout and finish; the only notable differences are a longer lever with a hanging handle and different castor orientations.",
+    "B r2: All parts present with a dark matte finish closest to the reference; seat is thicker and rounder, the lever is oversized and drooping, the base is rotated with bulkier twin casters, the backrest top is squarer, and there is slight edge fringing on the seat front."
+   ]
+  }
+ }
+}

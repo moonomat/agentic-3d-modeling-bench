@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Shapes, holes and recesses closely match, but the surface is tan-brown instead of the reference's pale neutral grey.",
+    "C r1: All major forms and openings closely match, but the darker brown-tan finish and stronger shading around bores differ from the reference.",
+    "B r2: All main details are present, but large side bores sit slightly lower and the surface is brown-tan instead of white-grey."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches the reference in every view, including bores, top recess and underside pocket; the only real difference is the tan/brown colour instead of the reference's white-grey.",
+    "C r1: Geometry matches the reference very closely, with only slight differences in the side bore placement; the colour is a dull tan/brown instead of white/light grey.",
+    "B r2: Geometry is essentially the same as the reference, with only a tiny difference in the inner bore intersection; the colour is a muted tan/brown rather than white/light grey."
+   ]
+  }
+ }
+}

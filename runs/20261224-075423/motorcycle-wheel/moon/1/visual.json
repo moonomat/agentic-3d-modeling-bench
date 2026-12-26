@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.167,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Main assembly matches, but the valve and sprocket fasteners are missing, the rim is flatter, and the tread looks fragmented with patchier surface wear.",
+    "C r1: Main parts and proportions match closely, but tread grooves are thinner and shallower, the rim profile is smoother, and hub colouring differs.",
+    "B r2: Main assembly is present, but hub details are simplified, rim contours are softer, and tread has uneven, fragmented-looking edges with different weathering."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and well placed; tread is shallower and softer than the reference, the rim reads as a wider, flat pale-grey band, the tyre has blotchy brown staining instead of dusty grey-black rubber, and the hub-centre bolts are simplified.",
+    "C r1: All parts present, and the dull rim and rusty sprocket match well, but the tread is shallow with thin outlined grooves instead of chunky blocks, and the tyre weathering is blotchy and mottled.",
+    "B r2: All parts present and the dull grey rim and rusty sprocket match well; tread is shallower with a smoother silhouette, the rim looks flatter and wider, and the tyre has blotchy brown mottling instead of the reference's even dark grime."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.583,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Parts and proportions closely match, but the beige casing and cream panels differ from the reference\u2019s uniform cool grey.",
+    "C r1: Parts and proportions closely match with clean surfaces, but the beige casing and warm pale panels replace the reference's cool-grey finish.",
+    "B r2: Parts, proportions and recessed back closely match, but the pale beige casing and off-white panels replace the reference's cool grey finish."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 4.0,
+   "score": 3.667,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches the reference in every view (8 drawers, offset back panel); carcass is warm cream with separate grey drawer fronts instead of the uniform pale grey-white.",
+    "C r1: Geometry matches the reference including the back recess; pale cream carcass with light grey drawers is the closest of the three, but still warmer and two-toned against the uniform cool grey-white.",
+    "B r2: Geometry matches the reference including the drawer layout and back-panel strips; the body is a pale cream rather than cool grey-white, with drawers slightly contrasting instead of one uniform colour."
+   ]
+  }
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 10,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with matching splayed legs, stretchers and curved seat; wood is noticeably darker and more olive-brown than the warm reddish reference, and the seat lip looks slightly thicker and more curved.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closest match in proportions and layout; wood tone is warm but still browner and less orange-red than the reference, with a more striped grain on the seat.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Parts and proportions match well, but the apron looks inset and rounded at the leg joints, white slivers show at the leg tops from below, and the wood is yellower-brown than the reference.",
+   "tool": "blender"
+  }
+ ]
+}

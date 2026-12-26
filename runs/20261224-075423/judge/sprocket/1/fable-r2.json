@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present (13 teeth, 8 holes, raised hub, splined bore) with near-identical proportions; finish is shiny brushed silver metal instead of the reference's plain matte white, and edges are slightly crisper than the reference's rough ones.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Same sprocket with all teeth, holes, hub and splines correctly placed; bore edge looks slightly more chamfered from the top, and the mid-grey satin metal is clearly darker than the matte white reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in all parts and proportions, but the dark, mottled, blotchy grey metal is the furthest from the uniform matte white reference.",
+   "tool": "blender"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Shape and layout match closely, but the raised plate and gusset rib under the mounting ear are missing, the finish is a darker flat grey, and chrome-like bushings and an inner rim appear that the reference lacks.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 4,
+   "reason": "Nearly identical in parts, proportions and detail, including the plate under the ear; the only visible difference is a slightly more metallic, darker sheen than the reference's pale matte cast finish.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts and proportions match, but one boss has a black ring insert, a dark jagged artefact shows at the centre in the below view, and the finish is somewhat more metallic than the reference.",
+   "tool": "blender"
+  }
+ ]
+}

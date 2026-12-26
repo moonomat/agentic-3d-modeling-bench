@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: The parts and proportions closely match, but sharper flange edges, altered rib junctions, visible seams and a more metallic surface distinguish it from the reference.",
+    "B r1: Closely matches the component layout, but flange edges and recesses are more angular, some rib junctions have visible seams, and the finish is more metallic.",
+    "A r2: All major parts are present, but edges and recesses are sharper, some rib junctions are stepped, and the surface is darker and more metallic."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 4.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Near-identical geometry including ribs, bosses, gusset and back plate; the main difference is a somewhat darker, glossier metallic finish than the reference's light matte grey.",
+    "B r1: Nearly identical in parts, proportions and detail, including the plate under the ear; the only visible difference is a slightly more metallic, darker sheen than the reference's pale matte cast finish.",
+    "A r2: Near-exact match in every part and proportion; finish is slightly darker and more brushed-metallic than the reference's pale matte cast, with a tiny pale patch on the bracket and a dark spot inside the hub."
+   ]
+  }
+ }
+}

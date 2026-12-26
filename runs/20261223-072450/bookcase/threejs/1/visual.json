@@ -1,0 +1,33 @@
+{
+ "score": 3.25,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: The structure closely matches, but pale, strongly patterned backing contrasts with dark shelves, and small edge specks and panel-joint gaps are visible.",
+    "B r1: Structure closely matches, but wood grain is oversized and lighter, shelves are darker, and small jagged specks appear along some edges.",
+    "A r2: All major parts are present, but shelf and brace heights differ slightly; wood is lighter with oversized grain, dark shelf faces, and small edge artefacts."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: All parts and proportions match; frame and back are too light a tan while the shelves are much darker, a two-tone look the reference lacks, and small fastener dots protrude past the back edge in the top and side views.",
+    "B r1: Structure matches the reference, but the frame and back are a pale tan while the shelves are much darker, a two-tone look the reference lacks; small stray dots show along the back edges in the top and side views.",
+    "A r2: All parts and proportions match, but the frame and back are a pale tan with contrasting dark shelves instead of a uniform rich red-brown, and small fastener studs poke out past the back edge in the side and top views."
+   ]
+  }
+ }
+}

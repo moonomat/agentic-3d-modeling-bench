@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Main structure matches closely, but pale broadly patterned panels contrast with dark shelves, and small edge specks and panel-joint gaps are visible.",
+    "B r1: Structure and proportions closely match, but the lighter wood has oversized grain patterns, dark shelves, and small irregularities along some edges.",
+    "A r2: Structure and proportions closely match, but wood is paler with oversized grain, darker shelves, and small edge speckles or protrusions."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Structure and proportions match, but the frame and back are light tan while the shelves are dark, unlike the uniform reddish-brown reference; small peg-like dots protrude along the back edge in the side and top views.",
+    "B r1: Geometry matches closely, but the frame and back are light tan while the shelves are dark, a two-tone look the reference lacks; small peg dots protrude along the rear edge in the side and top views.",
+    "A r2: Geometry matches the reference closely (frame, X side braces, five shelves, back panel, feet), but the wood is much lighter tan, the shelves are a contrasting dark brown unlike the uniform reddish-brown reference, and small screw-like dots protrude at the back edge."
+   ]
+  }
+ }
+}

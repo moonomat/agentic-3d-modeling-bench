@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 19,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main building and balconies match closely, but roof parapets and boundary-wall sections are missing or reduced; dark frames, transparent glazing and grey doors differ from the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Main architectural volumes match, but roof parapets are absent, the front boundary has a conspicuous diagonal wedge, and dark framing, brown screens and grey doors differ.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Main volumes and balconies are present, but roof parapets are missing, the front boundary forms a diagonal wedge, and dark panels, black frames and greenish paving differ.",
+   "tool": "threejs"
+  }
+ ]
+}

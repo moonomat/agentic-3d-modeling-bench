@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main building and balconies match closely, but roof parapets and outer walkway walls are missing or reduced; dark frames, transparent glazing and greenish paving differ, with a wedge-like base edge.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main masses and window positions are close, but roof parapets and walkway walls are reduced; glazing is greyer and more transparent, railings are dark, and the base has uneven edges.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Building proportions largely match, but roof parapets and tall outer walkway walls are missing; brown shutters, dark frames and transparent glass differ, and the front base forms a sloping wedge.",
+   "tool": "blender"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.167,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present, but the seat is wider, the apron deeper, and the wood darker with stronger linear grain.",
+    "C r1: Complete and clean, with a wider seat and more strongly striped wood grain; the warm colour is close to the reference.",
+    "B r2: The seat is wider and squarer than the reference; the wood grain is more regular and striped, though the colour is close."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "overall": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present with matching proportions; wood is browner and less reddish-orange than the reference, and the legs show a ribbed, darker look with slightly heavier seat edge.",
+    "C r1: Closest match in shape and proportions with clean geometry; wood is slightly browner and less red-orange than the reference, with a more striped grain.",
+    "B r2: Closest match in proportions and layout; wood tone is warm but still browner and less orange-red than the reference, with a more striped grain on the seat."
+   ]
+  }
+ }
+}

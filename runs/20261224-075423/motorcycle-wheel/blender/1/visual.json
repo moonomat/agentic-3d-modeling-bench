@@ -1,0 +1,33 @@
+{
+ "score": 3.208,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 4.0,
+   "score": 3.167,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Overall proportions match well, but the rear hub recess is filled, sprocket fasteners are absent, and the metal is brighter while the tyre is smoother and less weathered.",
+    "A r1: Main assembly matches, but the rear hub recess is filled or flattened, tread is shallower, and metal is much brighter and more mottled.",
+    "C r2: Main proportions match well, but hub fasteners and rear recess details are simplified, tread is shallower, and metal is brighter with a more uniform brown tyre."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present with matching layout; tread blocks are shallow and smoothed, the tyre is a uniform brown rather than dark grimy rubber, the rim is too bright and shiny with rust specks, and the hub and sprocket are paler than the reference.",
+    "A r1: All parts present with correct layout, but the tread is shallower and softer, the tyre is too uniformly brown, the rim is too bright and speckled, and the sprocket is pale rather than dark rust; sprocket centre bolts are simplified.",
+    "C r2: All parts present with correct layout; tread is somewhat shallower, the tyre is too brown, the rim is shiny with rust speckles, and the sprocket and hub are light grey metal rather than dark and rusty."
+   ]
+  }
+ }
+}

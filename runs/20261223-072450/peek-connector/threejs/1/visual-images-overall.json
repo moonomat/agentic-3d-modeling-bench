@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Geometry and feature placement closely match, but the yellow-gold surface differs clearly from the reference's pale neutral grey.",
+    "B r1: Geometry closely matches throughout, but the surface is noticeably golden tan and darker than the reference.",
+    "A r2: Geometry and details closely match, but the surface is gold-tan instead of neutral white-grey."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Geometry matches the reference in every view, with only faint extra specks on the top face; the colour is a saturated yellowish tan rather than the reference's white-grey.",
+    "B r1: Geometry matches the reference almost exactly in every view, including the top boss and bores; the main difference is the tan/gold colour instead of white/light grey.",
+    "A r2: Geometry matches the reference in every view (outline, bores, top recess, underside pocket); the main difference is the saturated tan/gold colour instead of the reference's white/light grey."
+   ]
+  }
+ }
+}

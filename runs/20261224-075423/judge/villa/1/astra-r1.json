@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 23,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Main building and balconies match closely, but roof parapets and tall boundary-wall sections are missing; glazing and railings are darker, paving is greenish, and the front boundary has a conspicuous triangular defect.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Major volumes and openings align well, but roof parapets and boundary-wall sections are missing; dark frames, transparent glazing and grey doors differ, with a triangular front-wall defect and visible paving seams.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Building proportions and balconies are close, but roof parapets and boundary-wall sections are missing; glazing is much darker, doors are grey and paving greenish, with a triangular front-wall defect and a stray white piece beside the glazing.",
+   "tool": "moon"
+  }
+ ]
+}

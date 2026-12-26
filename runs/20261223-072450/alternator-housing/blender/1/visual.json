@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "score": 3.167,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but ribs, recesses and flange edges are sharper, the metal is darker and shinier, and some junctions show abrupt seams.",
+    "C r1: All major features are present, but ribs and bosses are more angular and sharply joined, the surface is darker and shinier, and dark seams appear around a bore and underneath.",
+    "B r2: Major parts and proportions match closely, but ribs and bosses have harder transitions, surfaces are darker and shinier, and some joins look abrupt."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Shape and parts match the reference almost exactly; finish is a darker, more metallic grey with a black bushing in one boss that the reference lacks, and a dark stray shard shows in the hub from below.",
+    "C r1: All parts present with matching proportions, but one boss has a black insert not in the reference, the finish is glossier/more metallic, and a dark jagged artefact shows at the interior centre in the below view.",
+    "B r2: Very close shape, including the tapered side ribs, but one boss has a black ring not in the reference, a dark stray piece shows at the centre in the below view, and the finish is slightly darker and more metallic."
+   ]
+  }
+ }
+}

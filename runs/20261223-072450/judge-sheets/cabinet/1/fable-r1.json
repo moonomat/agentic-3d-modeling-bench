@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 8,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Same box and 2x4 drawer layout with the recessed back, but the carcass is tan wood with off-white drawers instead of the reference's uniform pale grey-blue; drawer fronts are more contrasted and rounded.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 2,
+   "reason": "Shape, proportions and drawer grid match, but the saturated orange-brown wood carcass and grey drawers are far from the reference's uniform pale grey-blue finish.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Shape and drawer layout match; pale cream carcass with light drawers is the closest in tone, but still warm beige and two-toned rather than the reference's cool uniform grey-blue.",
+   "tool": "moon"
+  }
+ ]
+}

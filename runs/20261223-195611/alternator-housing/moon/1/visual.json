@@ -1,0 +1,33 @@
+{
+ "score": 3.167,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All major parts are reproduced, but the central boss has an exaggerated base transition, surfaces are shinier, and conspicuous seams and abrupt surface patches remain.",
+    "B r1: The overall assembly matches closely, but the central boss has an exaggerated stepped base, edges are more angular, and the brighter metallic finish has visible surface seams.",
+    "A r2: All major parts are present, but sharper rib junctions, angular transitions and visible seams replace the reference\u2019s rounded casting; the finish is more metallic."
+   ]
+  },
+  "fable": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.083,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Closest pale colour, but the raised bar under the lug is missing, the lug wedge is a stepped block, the central hub gains an extra ring, and the upright pin is malformed; inner rim is too glossy and a seam shows on the lug wall.",
+    "B r1: Missing the raised pad and tapered gusset under the mounting lug, replaced by a plain flat face with odd shading; top-face detail is softer, and the light grey is close but more metallic than the reference.",
+    "A r2: All parts present and brightness closest to the reference, but the gusset under the mounting lug is a plain stepped block instead of a tapered web, the raised band on the bracket flank is missing, the front rib is sharp with small pointed artefacts at its base, and the finish is glossier/brushed with a mirror-like inner rim."
+   ]
+  }
+ }
+}

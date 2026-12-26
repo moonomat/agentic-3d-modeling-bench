@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions; adds scalloped reliefs between teeth not seen in the reference, and is brushed mid-grey metal instead of matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Same accurate sprocket layout with added tooth-valley scallops; darker, mottled grey metal is furthest from the reference's plain matte white, and the surface looks slightly blotchy.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Same accurate sprocket layout with added tooth-valley scallops; light brushed silver is the closest of the three to the white reference but is still metallic and glossy rather than matte white.",
+   "tool": "moon"
+  }
+ ]
+}

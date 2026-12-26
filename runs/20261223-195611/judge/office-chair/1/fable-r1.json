@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 20,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present and proportions close, but the five-star base is rotated relative to the reference, the height lever is longer and droops, and the upholstery reads lighter and glossier with bright seam edges.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 4,
+   "reason": "Very close match in parts, base orientation and dark matte black finish; main differences are a longer hanging lever and a slightly thicker, more rounded seat cushion than the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 3,
+   "reason": "Complete with matching dark finish, but the seat is noticeably shorter front-to-back than the reference, the lever is longer and sticks out in the top view, and there are faint bright speckled edges on seams.",
+   "tool": "threejs"
+  }
+ ]
+}

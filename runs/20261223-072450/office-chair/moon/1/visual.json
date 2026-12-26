@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All parts are present with clean surfaces, but the cushion contours are more regular, the base spokes are flatter, the controls hang lower, and the upholstery lacks natural creasing.",
+    "B r1: Complete and clean, but padding is more uniformly rounded, the base and controls differ, and upholstery is smoother and less creased than the reference.",
+    "A r2: All major parts are present, but cushions are more inflated and regularly segmented, the base is flatter, and adjustment controls are oversized; upholstery lacks the reference\u2019s wrinkles."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.333,
+   "clean_geometry": 3.667,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Closest match: all parts present, proportions and dark matte black finish very near the reference; main difference is the longer, more prominent height lever and slightly shorter gas column.",
+    "B r1: All parts present with the closest side profile; backrest top is rounder, the lever is larger than the reference's, and the finish is flatter and greyer than the reference's dark satin black.",
+    "A r2: All parts present and very close overall; the under-seat lever is longer with a large paddle, the base legs are flatter than the sloped reference legs, the backrest top is rounder, the black is slightly greyer, and there is a faint pale halo at the seat's front edge."
+   ]
+  }
+ }
+}

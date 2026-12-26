@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main building matches closely, but roof parapets and tall outer boundary walls are missing or reduced; glazing is darker, doors are grey, and railings show irregular lines.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Building masses and openings align well, but roof parapets and outer boundary walls are reduced; dark transparent glazing, black railings and greenish paving differ, with ragged railing lines.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Main architecture is close, but roof parapets and tall boundary walls are absent or reduced; glazing has heavy dark frames, doors are grey and paving is greenish, with visible seams and railing irregularities.",
+   "tool": "threejs"
+  }
+ ]
+}

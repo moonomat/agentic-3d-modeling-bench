@@ -1,0 +1,9 @@
+<body style="margin:0;background:#fff"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import * as THREE from 'three';import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';import {RoomEnvironment} from 'three/addons/environments/RoomEnvironment.js';
+const q=new URLSearchParams(location.search),r=new THREE.WebGLRenderer({antialias:true,preserveDrawingBuffer:true});r.setSize(1000,650);r.toneMapping=THREE.ACESFilmicToneMapping;document.body.append(r.domElement);
+const s=new THREE.Scene();s.background=new THREE.Color('#dfe3e8');s.environment=new THREE.PMREMGenerator(r).fromScene(new RoomEnvironment(),.02).texture;
+const g=await new GLTFLoader().loadAsync(q.get('f'));s.add(g.scene);const L=new THREE.DirectionalLight(0xffffff,2.5);L.position.set(-1,1.6,.8);s.add(L);
+if(q.get('clay'))g.scene.traverse(m=>{if(m.isMesh)m.material=new THREE.MeshStandardMaterial({color:'#b0b0b0',roughness:.6,side:2})});
+const c=q.get('cam').split(',').map(Number),t=(q.get('t')||'0,.003,0').split(',').map(Number),cam=new THREE.PerspectiveCamera(+(q.get('fov')||28),1000/650,.001,2);cam.position.set(...c);cam.lookAt(...t);r.render(s,cam);document.title='done';
+</script>

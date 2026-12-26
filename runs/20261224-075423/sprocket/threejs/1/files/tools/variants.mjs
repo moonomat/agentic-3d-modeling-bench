@@ -1,0 +1,3 @@
+import {PARAMS,buildPatches} from '../sprocket.mjs';
+const T={thicker:p=>{p.plate.thickness=7;p.hub.height=10},smallHoles:p=>{p.holes.count=6;p.holes.radius=2},spline13:p=>{p.bore.splines=13},bigScoop:p=>{p.scallop.rimRadius=3.0},tip:p=>{p.teeth.tipRadius=35.2}};
+for(const[k,f]of Object.entries(T)){const p=structuredClone(PARAMS);f(p);const E=new Map();for(const q of Object.values(buildPatches(p)))for(let t=0;t<q.i.length;t+=3)for(let e=0;e<3;e++){const K=i=>[0,1,2].map(c=>Math.round(q.p[3*i+c]*1e4)).join(),a=K(q.i[t+e]),b=K(q.i[t+(e+1)%3]);if(a==b)continue;const s=a<b?a+'|'+b:b+'|'+a;E.set(s,(E.get(s)||0)+(a<b?1:-1));}console.log(k,'open edges',[...E.values()].filter(v=>v).length);}

@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: The main assembly matches closely, but the finish is uniformly rougher and more matte, with flattened rib transitions and small angular breaks around the upper rim.",
+    "A r1: All major parts are present, but ribs and rim junctions are sharper and more stepped, with grainier surfaces and overly shiny hole liners.",
+    "C r2: The main parts and proportions match well, but rib junctions are angular, some seams remain visible, and the uniformly rough matte body contrasts with overly shiny inserts and inner rim."
+   ]
+  },
+  "fable": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Light matte grey is closest in colour, but the gusset web under the mounting ear and the raised plate on the back are missing, ribs are simplified, and chrome inserts and a shiny inner rim are not in the reference.",
+    "A r1: Shape and layout match closely, but the raised plate and gusset rib under the mounting ear are missing, the finish is a darker flat grey, and chrome-like bushings and an inner rim appear that the reference lacks.",
+    "C r2: All parts present with correct layout, but the bracket gusset ribs are simplified, the hub has an added slot, the chrome-bright inserts and mirror-like bottom rim do not match the reference's uniform cast finish, and a small stray spot shows under the base."
+   ]
+  }
+ }
+}

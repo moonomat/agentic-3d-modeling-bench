@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 2,
+   "reason": "13-tooth sprocket with splined hub is right, but it adds an extra ring of holes near the tooth roots (about 16 instead of 8) and is dark brushed metal instead of matte white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Tooth count, 8 holes, raised hub and splines match well; scalloped dimples at the tooth valleys and a deeper hub groove are added, and the finish is light metallic silver rather than matte white.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Correct 13 teeth, 8 holes and splined hub with good proportions; tooth-valley chamfers are more pronounced and the finish is shiny grey metal, darker than the white reference.",
+   "tool": "threejs"
+  }
+ ]
+}

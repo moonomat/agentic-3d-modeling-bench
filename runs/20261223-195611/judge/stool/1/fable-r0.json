@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present (seat with upturned lip, four splayed legs, aprons, stretchers); legs have a slight bulge near the top instead of a straight taper and the seat is a little wider and thinner; wood is a duller, browner tone than the reference's orange-red, with a pale streak down the seat.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present with matching layout; legs bulge slightly near the top and the seat is a little wider and thinner; wood is noticeably darker and browner than the reference's bright orange-red, especially on the legs, with a pale streak on the seat.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present with matching layout; legs bulge slightly near the top, and the seat sits slightly lower and is a little wider; warm golden-brown wood with a ply edge is the closest in tone but yellower and less red than the reference, with broader grain bands.",
+   "tool": "blender"
+  }
+ ]
+}

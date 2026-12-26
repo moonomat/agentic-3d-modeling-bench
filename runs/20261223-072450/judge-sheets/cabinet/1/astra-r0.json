@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 9,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Matches the cabinet proportions and panel layout, but the cream casing and pale fronts differ from the reference's uniform cool grey, with more prominent panel gaps.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Matches the visible parts and geometry, but the tan casing and contrasting pale fronts are warmer than the grey reference, with stronger panel outlines.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 2,
+   "reason": "Matches the cabinet geometry and layout, but the saturated golden-brown casing and contrasting pale panels differ substantially from the cool grey reference.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 11,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view (carcass, eight drawer fronts, recessed back); carcass is pale beige/tan instead of the reference's uniform pale grey-white, drawer fronts are close.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view; carcass is a medium tan wood colour, further from the reference's uniform pale grey-white than A, drawer fronts off-white and close.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view; carcass is the darkest, most saturated brown-tan of the three, far from the reference's uniform pale grey-white, and drawer fronts are slightly warmer grey.",
+   "tool": "threejs"
+  }
+ ]
+}

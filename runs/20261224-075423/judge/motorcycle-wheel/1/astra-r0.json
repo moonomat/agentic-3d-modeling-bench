@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 21,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Main assembly matches, but the valve and sprocket fasteners are missing, the rim is flatter, and the tread looks fragmented with patchier surface wear.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Overall proportions match well, but the rear hub recess is filled, sprocket fasteners are absent, and the metal is brighter while the tyre is smoother and less weathered.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Main shapes and spoke layout closely match, but sprocket fasteners are missing, tread blocks are sharper and more pronounced, and the rim and hub are brighter than the reference.",
+   "tool": "threejs"
+  }
+ ]
+}

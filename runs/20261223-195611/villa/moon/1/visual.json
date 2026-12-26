@@ -1,0 +1,33 @@
+{
+ "score": 2.75,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "score": 2.75,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Overall massing matches, but roof parapets, horizontal facade bands and boundary-wall sections are absent; glazing and railings are darker, doors are grey, and paving is greenish.",
+    "B r1: Main masses and window positions are close, but roof parapets and walkway walls are reduced; glazing is greyer and more transparent, railings are dark, and the base has uneven edges.",
+    "A r2: Main building and balconies match closely, but roof parapets and boundary-wall sections are missing or reduced; dark frames, transparent glazing and grey doors differ from the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "score": 2.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Overall form and layout match well but the roof parapet trim and the floor-slab band on the front are missing and the base is slightly uneven; no brown door or wood accents, pale green ramp, two-tone grey walls, and dark-framed grey glass and dark railings instead of light blue and tan.",
+    "B r1: Massing matches well but the floor band on the right block and the roof parapet border are missing, ramp is pale green, garage door and door panels are plain grey with no brown accents, railings dark and glass transparent with dark frames; ramp base profile differs slightly.",
+    "A r2: Massing, balconies, windows and ramp all match closely, but the raised cream roof parapet is missing, the ramp is a thin sloped slab rather than a solid base, glazing is grey with dark frames instead of flat light blue, railings are dark not beige, the garage door is not brown and the driveway is tinted green."
+   ]
+  }
+ }
+}

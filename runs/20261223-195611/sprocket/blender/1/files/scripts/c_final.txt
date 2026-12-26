@@ -1,0 +1,25 @@
+16:43:50 | INFO: Data are loaded, start creating Blender stuff
+16:43:50 | INFO: Blender create Mesh node Sprocket_13T_520
+16:43:50 | INFO: glTF import finished in 0.13s
+result bbox [-3.56527863e+01 -3.45870514e+01 -4.00000019e-03] [35.65336609 36.3132515   8.80600071] faces 71358
+glb welded: non-manifold 0 zero-area 0 volume 15143.155938378144
+connected True
+scan bbox   [-35.89418158 -34.69850514  -0.0927279 ] [35.63495725 36.56128162  8.83625822]
+scan->model |e| mean 0.0227 p50 0.0172 p95 0.0648 p99 0.0979 max 0.266; normal flips 0.0000
+plate top  n  7739 signed med +0.003 |e| p50 0.019 p95 0.083 max 0.211
+plate bot  n 11611 signed med -0.002 |e| p50 0.016 p95 0.044 max 0.070
+boss top   n  2520 signed med +0.002 |e| p50 0.013 p95 0.049 max 0.063
+boss wall  n  1705 signed med -0.001 |e| p50 0.009 p95 0.021 max 0.123
+fillet     n  1193 signed med -0.009 |e| p50 0.013 p95 0.069 max 0.106
+spline     n  5415 signed med +0.001 |e| p50 0.014 p95 0.042 max 0.069
+bore cham  n  1488 signed med -0.005 |e| p50 0.011 p95 0.053 max 0.100
+holes      n  5096 signed med +0.000 |e| p50 0.010 p95 0.046 max 0.088
+flanks     n  9495 signed med -0.001 |e| p50 0.020 p95 0.055 max 0.174
+bevel top  n  2091 signed med +0.008 |e| p50 0.027 p95 0.107 max 0.223
+bevel bot  n  2089 signed med +0.002 |e| p50 0.026 p95 0.077 max 0.250
+pocket top n  1628 signed med +0.005 |e| p50 0.026 p95 0.089 max 0.171
+pocket bot n  1577 signed med -0.007 |e| p50 0.019 p95 0.055 max 0.098
+model->scan mean 0.0235 p95 0.0694 p99 0.1069 max 0.288 at [ 33.13 -12.88   1.56]
+Blender 4.5.18 LTS (hash 4b433dc91dcc built 2026-12-15 01:32:49)
+
+Blender quit

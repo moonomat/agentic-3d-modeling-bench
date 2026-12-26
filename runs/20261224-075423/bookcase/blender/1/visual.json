@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Complete and clean, with slightly shifted shelf levels and a lighter, less weathered wood finish with oversized grain.",
+    "A r1: All parts are present with slightly shifted shelf heights and base proportions; wood is lighter with larger, smoother grain.",
+    "C r2: Parts and layout closely match, with slight vertical placement differences; the wood is lighter and has broader, smoother grain."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Geometry and layout match the reference closely, but the wood is a clearly lighter tan instead of the dark reddish brown, with a flatter matte finish.",
+    "A r1: All parts and proportions match the reference; the wood is a much lighter tan instead of the deep reddish-brown, and the back panel shows plywood grain rather than the smooth dark red-brown finish.",
+    "C r2: All parts and proportions match, with the model sitting a few pixels lower in frame; wood is a noticeably lighter, paler tan-brown than the reference's dark red-brown, and the back panel lacks the reddish mottled finish."
+   ]
+  }
+ }
+}

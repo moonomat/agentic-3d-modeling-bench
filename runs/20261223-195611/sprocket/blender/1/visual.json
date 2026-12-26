@@ -1,0 +1,33 @@
+{
+ "score": 3.125,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "score": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Parts and overall proportions match well, but teeth and hole rims have more pronounced bevels, and the lightly textured metallic grey finish differs from the matte white reference.",
+    "A r1: All parts are present, but tooth edges and hole rims are more sharply bevelled, and the finish is reflective grey metal rather than matte white.",
+    "C r2: All parts are present with close proportions, but tooth edges and hole rims are sharper, and the mottled reflective grey finish differs strongly from the matte white reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Same accurate sprocket geometry with the added hub lip and deeper tooth-gap scallops; light silver metallic finish is the closest of the three in tone but still glossy grey metal rather than matte white.",
+    "A r1: All parts present (13 teeth, 8 holes, splined bore, raised hub) with matching proportions; adds dished scallops at the tooth roots not evident in the reference; light speckled metallic grey instead of matte white.",
+    "C r2: Same accurate sprocket geometry with extra scooped valley recesses and chamfers; light satin silver is the closest of the three but still metallic and greyer than the reference's matte white."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Cabinet proportions, eight panels and recessed back closely match; tan casing and warm off-white panels replace the reference's cool grey finish.",
+    "C r1: Geometry and panel layout closely match, but the tan casing and cream-grey panels are warmer than the reference\u2019s uniform cool grey finish.",
+    "B r2: Geometry closely matches, but the tan casing and pale panels create much stronger colour contrast than the cool-grey reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Geometry matches the reference in every view, including the eight drawer fronts and the back rails, but the carcass is mid-tan wood instead of the reference's uniform pale grey-white.",
+    "C r1: Geometry matches the reference, but the body is a mid tan wood tone with grey drawers, clearly darker and more saturated than the reference's uniform pale grey-white.",
+    "B r2: Geometry matches the reference in every view; the body is a medium tan wood colour with grey drawers, further from the uniform pale grey-white than A."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.542,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present and clean; the seat is wider and slightly shallower, with darker, more streaked wood grain.",
+    "C r1: Complete with clean joints, but the seat is wider and shallower and the wood grain is coarser and more streaked than the reference.",
+    "B r2: All parts are present with clean geometry; the seat is wider and less elongated, and the wood grain is softer and more streaked."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.583,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts present and proportions match closely; seat reads slightly wider with the front apron showing in top view, and the wood is browner and less orange-red than the reference.",
+    "C r1: All parts present with matching layout; seat slightly wider and leg tops subtly shaped; wood is a browner, less saturated tone than the reddish-orange reference with finer, more uniform grain.",
+    "B r2: Complete and clean stool; seat a little wider and legs slightly more contoured at the top joints, wood is a mid brown that is less red and saturated than the reference."
+   ]
+  }
+ }
+}

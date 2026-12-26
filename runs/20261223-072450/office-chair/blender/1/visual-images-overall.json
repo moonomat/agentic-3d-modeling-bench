@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: The chair is broadly faithful, but has thicker armrests, more pronounced cushion rims, a flatter base and longer controls, with uneven edge detail and less natural upholstery creasing.",
+    "A r1: All main parts are present, but cushions are more inflated and segmented, armrests thicker, controls oversized, and cushion edges visibly layered.",
+    "C r2: Cushions have exaggerated rolled edges and visible separations, armrests are thicker, the base is flatter, and adjustment controls are larger than the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Close match in proportions and padding layout; base legs are flatter and the lever longer than the reference, the upholstery is a little lighter and shinier, and there is a pale fringe on the seat front edge.",
+    "A r1: All parts present and proportions close; seat front is thicker and more rolled, base legs flatter, height lever larger and more prominent, and the leather is slightly lighter and glossier than the reference.",
+    "C r2: Very close chair with all parts; the lever is longer than the reference, the base legs are flatter, the seat is slightly thicker at the front edge and the upholstery sheen is slightly greyer."
+   ]
+  }
+ }
+}

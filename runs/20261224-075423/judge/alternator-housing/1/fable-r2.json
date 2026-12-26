@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All bosses, ribs, windows, lugs and the ear gusset match closely; main difference is a darker, more metallic grey with bright machined faces instead of the uniform light matte grey, and the post by the triangular window is flatter.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Parts and proportions match closely, with the ear gusset slightly less diagonal than the reference; finish is darker and more metallic with slight blotchy shading rather than light matte grey.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Overall form matches, but the diagonal gusset/web under the mounting ear is replaced by a plain straight wall and some top bosses are enlarged; brightness is close but the surface is speckled and the machined rim is shiny.",
+   "tool": "moon"
+  }
+ ]
+}

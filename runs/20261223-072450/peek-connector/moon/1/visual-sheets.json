@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Closely reproduces the main body and openings, but the raised top profile is flatter and the finish is cream rather than pale grey.",
+    "A r1: Shapes, holes and recesses closely match; the finish is cream rather than the reference's neutral light gray.",
+    "C r2: All major forms and openings closely match; the pale cream finish is warmer than the reference, and the raised top detail appears slightly flatter."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.667,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Geometry matches the reference in every view with all holes and recesses present; colour is a pale cream, slightly warmer than the reference white but the closest of the three.",
+    "A r1: Geometry matches the reference in every view (outline, bores, top recess, bottom pocket); only difference is a pale cream colour instead of white/light grey.",
+    "C r2: Geometry matches the reference in every view; the pale cream colour is the closest of the three to the white reference but still slightly warm."
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 3.667,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Main assembly matches closely, but sprocket fasteners are missing, tread is more angular, and the rim is much brighter and less weathered.",
+    "C r1: Matches the main assembly closely, but has more angular shoulder tread, smoother sidewalls, brighter rims and simplified front hub details.",
+    "B r2: Main components and hub cavity match closely, but tread blocks are more angular and prominent, and the rim is brighter with different weathering."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts and proportions match; weathering is present, but the tyre grooves are too orange-brown, the rim is brighter and cleaner with rust speckles, and the tyre sidewall is smoother and darker than the dusty reference.",
+    "C r1: Geometry matches and the weathering is closest (dirty tyre, rusty spokes, rust-spotted rim), though the rim is still shinier than the reference and the dirt in the tread grooves is stronger and more orange.",
+    "B r2: Very close match in parts, proportions and blocky tread, with a weathered tyre and rust-spotted rim; the rim is brighter and cleaner than the dull reference and the tread grooves are over-emphasised in brown."
+   ]
+  }
+ }
+}

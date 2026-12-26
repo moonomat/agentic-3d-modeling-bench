@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "moon",
+  "B": "blender",
+  "C": "threejs"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and well placed; tread is shallower and softer than the reference, the rim reads as a wider, flat pale-grey band, the tyre has blotchy brown staining instead of dusty grey-black rubber, and the hub-centre bolts are simplified.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present with matching layout; tread blocks are shallow and smoothed, the tyre is a uniform brown rather than dark grimy rubber, the rim is too bright and shiny with rust specks, and the hub and sprocket are paler than the reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Closest match: crisp, deep tread and correct proportions throughout; main differences are a cleaner, brighter polished rim, a slightly cleaner tyre with less dirt variation, and simplified hub-centre bolts.",
+   "tool": "threejs"
+  }
+ ]
+}

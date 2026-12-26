@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 18,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Main building and balconies match closely, but roof parapets are missing, glazing and railings are too dark, paving is greenish, and boundary walls show triangular gaps.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Main masses and openings are retained, but roof parapets are missing, glazing is much darker, brown doors are grey, and boundary walls have triangular gaps.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 2,
+   "reason": "Building proportions largely match, but roof parapets are missing, glazing is overly transparent with dark frames, paving is greenish, and walls show triangular gaps and extra surface bands.",
+   "tool": "blender"
+  }
+ ]
+}

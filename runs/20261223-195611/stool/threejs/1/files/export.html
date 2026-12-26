@@ -1,0 +1,10 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import { PARAMS } from './params.js'; import { buildStool, buildMaterials } from './model.js';
+try {
+  const s = buildStool(PARAMS, buildMaterials(PARAMS));
+  const buf = await new GLTFExporter().parseAsync(s, { binary: true });
+  await fetch('/save/result.glb', { method: 'POST', body: buf }); await fetch('/done');
+} catch (e) { await fetch('/done', { method: 'POST', body: String(e.stack || e) }); }
+</script>

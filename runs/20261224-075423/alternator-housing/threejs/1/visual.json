@@ -1,0 +1,33 @@
+{
+ "score": 3.583,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.417,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Major parts closely match, but the rear ledge and some rim profiles differ, pronounced grooves appear inside bores and the lower rim, and the finish is darker and more metallic.",
+    "B r1: Shapes and placement closely match; the metal is darker and more uniformly textured, with visible banding inside holes and along the inner lower rim.",
+    "A r2: Closely matches the parts and proportions, but has darker, more uniformly grainy metal and visible banding inside bores and the lower rim."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Closest match in form, including the lug gusset and raised strip, with clean geometry; main differences are a somewhat darker, more metallic grey with bright machined patches on the bosses and rim, and the upright pin reading as a thin rib.",
+    "B r1: Closest match: all parts present including the ear gusset and side pad, with accurate proportions and crisp geometry; the finish is darker and more metallic than the reference, with bright machined-looking boss faces.",
+    "A r2: All bosses, ribs, windows, lugs and the ear gusset match closely; main difference is a darker, more metallic grey with bright machined faces instead of the uniform light matte grey, and the post by the triangular window is flatter."
+   ]
+  }
+ }
+}

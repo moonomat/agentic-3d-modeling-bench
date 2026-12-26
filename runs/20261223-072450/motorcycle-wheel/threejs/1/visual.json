@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 3.667,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: The assembly closely matches, but tread edges are jagged and angular, the rim is cleaner and brighter, and the central hub details are simplified.",
+    "A r1: All major parts are present; tread is sharper and more angular, while the rim is brighter and the tyre less weathered.",
+    "C r2: Main assembly is close, but hub fasteners are simplified, metal is cleaner and brighter, and tread grooves show jagged, interrupted edges."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present and geometry matches; the tyre is too uniformly dark and clean, without the dusty grooves, and the rim is polished chrome rather than dull, dirty metal.",
+    "A r1: All parts and proportions match (tyre tread, rim, spokes, hub, sprocket); the tyre is too clean and uniformly dark and the rim is bright polished chrome, missing the reference's dust, grime and rust.",
+    "C r2: Geometry matches very closely with crisp tread and correct hub, sprocket and spoke lacing; tones are right, but the tyre is too clean and uniformly dark, missing the dusty brown weathering, and the rim is shinier than the dull reference."
+   ]
+  }
+ }
+}

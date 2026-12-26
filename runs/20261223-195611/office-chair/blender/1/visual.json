@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Complete chair with a differently oriented, angular base, more pronounced cushion rolls, oversized controls, and rougher upholstery edges and highlights.",
+    "A r1: All major parts are present, but padding is more sharply layered, the base has a different orientation, controls are oversized, and some upholstery edges look ragged.",
+    "C r2: The back is flatter and squarer, cushions are more uniformly rounded, the base has a different orientation, and sharp projecting back edges reduce cleanliness; upholstery is less naturally wrinkled."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.417,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present; base star is rotated relative to the reference, backrest top is flat rather than curved in the top view, lever is oversized, upholstery is slightly lighter with more prominent pale seams, and the seat front has a pale fringe artefact.",
+    "A r1: All parts present and proportions close, but the five-star base is rotated relative to the reference, the height lever is longer and droops, and the upholstery reads lighter and glossier with bright seam edges.",
+    "C r2: Closest match: seat depth, backrest and sloped five-star base agree with the reference; lever is longer and base rotated differently; leather reads slightly lighter with more pronounced seam highlights; geometry clean."
+   ]
+  }
+ }
+}

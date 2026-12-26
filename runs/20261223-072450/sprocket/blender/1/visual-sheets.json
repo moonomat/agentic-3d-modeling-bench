@@ -1,0 +1,33 @@
+{
+ "score": 2.667,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: The overall layout matches, but the bore bevel and hub edging differ, with visibly faceted sidewalls and a dark metallic finish instead of matte white.",
+    "A r1: All main features are present, but teeth are more angular, the bore rim is more beveled, and the dark metallic finish differs strongly from the matte white reference; some surfaces appear faceted.",
+    "C r2: All major features are present, but beveled openings and squarer teeth differ, with rougher sidewall shading and a dark metallic finish instead of matte white."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.333,
+   "clean_geometry": 3.333,
+   "overall": 2.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Correct overall sprocket form with hub and splines, but it has too many holes in a busier pattern, root scallops the reference lacks, and a darker grey metal finish rather than matte white.",
+    "A r1: 13-tooth sprocket with splined hub is right, but it adds an extra ring of holes near the tooth roots (about 16 instead of 8) and is dark brushed metal instead of matte white.",
+    "C r2: Close overall silhouette, hub and splined bore; differs by brushed grey metal instead of white, added scallops at the tooth roots, extra holes and a slightly larger bore with thinner hub ring."
+   ]
+  }
+ }
+}

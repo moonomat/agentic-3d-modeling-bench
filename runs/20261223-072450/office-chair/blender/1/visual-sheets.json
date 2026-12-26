@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Close overall silhouette, but cushion divisions and arm curves differ, upholstery lacks the reference wrinkles, and a small protruding edge appears behind the seat.",
+    "A r1: Thicker, more rounded seat and arm padding, altered backrest seams, and a flatter wheelbase; upholstery is smoother and less wrinkled.",
+    "C r2: The main silhouette is close, but the seat front is more rounded, cushion divisions and base proportions differ, and the leather looks smoother than the reference."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: Very close chair with matching base, arms and under-seat mechanism; the backrest is more rounded and puffier at the top, the seat sits slightly lower and wider, and the leather finish is noticeably glossier than the matte reference.",
+    "A r1: Very close match with all parts present; backrest top slightly more rounded with heavier cushion panelling, height lever more prominent, and finish a little glossier than the reference.",
+    "C r2: Complete chair with good proportions and arm loops; the backrest is more rounded and bulged than the reference, the back shell is glossier with a mottled sheen, a lever is added, and the seat is slightly thicker."
+   ]
+  }
+ }
+}

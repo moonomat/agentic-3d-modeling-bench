@@ -1,0 +1,33 @@
+{
+ "score": 3.375,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All main parts are present, but padding is more pronounced, the base is flatter and controls longer; upholstery has excess grain and visibly layered, rough edges.",
+    "B r1: All main parts are present, but padding is more pronounced, the base and controls differ, and the upholstery is grainier with rough edges.",
+    "A r2: All major parts are present, but cushions are puffier, the base is flatter, controls are oversized, and upholstery has rougher texture and ragged edges."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 3.667,
+   "clean_geometry": 3.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Closest match with all parts and matching black leather and plastic; lever is longer than the reference, backrest is thinner in side view, and the seat front and backrest edges show soft ghosted fringes.",
+    "B r1: Very close match in proportions and black leather/plastic finish; the lever is longer with a hanging handle and a fuzzy semi-transparent fringe shows along the backrest and seat edges in the side view.",
+    "A r2: All parts present and very close overall; seat cushion is thicker and rounder, the adjustment lever is much longer and droops, the backrest top is squarer, the leather is slightly lighter and glossier than the reference, and there is faint fringing at the seat front and backrest edge in the side view."
+   ]
+  }
+ }
+}

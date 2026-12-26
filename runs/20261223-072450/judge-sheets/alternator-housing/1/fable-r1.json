@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 10,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present and proportions match; finish is flatter and grainier than the reference, the top mounting-ear boss is simplified with a smaller hole, and shiny chrome-like inserts appear in holes and on the lower rim.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 4,
+   "reason": "Near-identical housing with all ribs, bosses, windows and lugs in place; only slightly darker and more contrasty metal than the reference's lighter cast finish.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Shape and layout match closely; metal is darker and glossier than the reference, with a blackened hole on top and small dark artefacts at the centre of the underside.",
+   "tool": "blender"
+  }
+ ]
+}

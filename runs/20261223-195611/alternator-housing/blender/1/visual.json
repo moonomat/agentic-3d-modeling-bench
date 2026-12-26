@@ -1,0 +1,33 @@
+{
+ "score": 3.375,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: Major parts and proportions match closely, but ribs and recesses are sharper, the finish is darker and more metallic, and small junction and rim artefacts remain.",
+    "A r1: All major parts are present, but ribs and recesses are sharper, the finish is darker and grainier, and several junctions show seams or abrupt steps.",
+    "C r2: All major features are present, but ribs and bosses have sharper, less blended joins, with visible panel seams and a darker finish with shiny inner rims."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.5,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present and proportions right, but the wedge under the mounting lug is straight rather than tapered and the upright pin has a cone tip; finish is mid-grey, somewhat darker than the reference, with a few brighter machined faces.",
+    "A r1: All parts present, including the raised pad under the lug; the gusset beside the lug is straight-walled rather than tapered, and the finish is a darker, more metallic grey than the pale matte reference.",
+    "C r2: All parts present and clean, but the lug gusset is straight rather than tapered, the front rib ends in an added cone tip, and the finish is a mid grey somewhat darker and more metallic than the reference, with lighter machined faces."
+   ]
+  }
+ }
+}

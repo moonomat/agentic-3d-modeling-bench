@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 16,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present (13 teeth, 8 holes, raised hub, splined bore) with matching proportions, but adds scalloped grooves between teeth, splines look shallower in top view, and it is brushed mid-grey metal instead of the reference's matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "reason": "Same complete sprocket layout with added tooth scallops (on the underside too) and shallower-looking splines; darker, mottled grey metal is furthest from the matte white reference, and the surface looks slightly blotchy.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Complete and well proportioned, with the spline profile closest to the reference, but adds scalloped grooves between teeth, and the light brushed-metal finish is still grey and glossy rather than matte white.",
+   "tool": "moon"
+  }
+ ]
+}

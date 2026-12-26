@@ -1,0 +1,33 @@
+{
+ "score": 3.333,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 4.0,
+   "score": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: All parts are present; the seat is wider and slightly shallower, while the wood is more golden and glossy with stronger grain bands.",
+    "A r1: All parts are present and clean, but the seat is wider and shallower, with darker, strongly striped wood and excessive glossy highlights.",
+    "C r2: All parts are present and geometry appears clean; the seat is wider and squarer, while the finish is glossier with exaggerated golden grain bands."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "score": 3.333,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present, but the legs bulge and curve near the apron instead of being straight tapers; wood is more yellow-golden and glossier, with pale, inconsistent shading on the legs seen from below.",
+    "A r1: All parts present and proportions near identical; seat slightly wider and legs slightly bulged/chamfered at top; wood is yellower-golden and glossier than the reddish-orange reference, with a pale streak on the seat.",
+    "C r2: Complete stool, but the legs bulge near the top and the apron's lower edge is curved, the seat is slightly wider, and the wood is yellower, streakier and glossier, with washed-out highlights on the legs from below."
+   ]
+  }
+ }
+}

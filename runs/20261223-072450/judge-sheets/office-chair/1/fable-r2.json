@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with matching arms, base and casters; backrest is wider and more rounded at the top than the reference, the seat cushion is thicker, an oversized height lever is added, and the finish is slightly greyer and more uniform.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Squarer backrest matches the reference well and all parts are present; the gas column is thinner and longer, the lever protrudes prominently (visible in the top view), the arms are slightly smaller, and the leather is a little flatter and greyer.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Complete chair with good proportions and arm loops; the backrest is more rounded and bulged than the reference, the back shell is glossier with a mottled sheen, a lever is added, and the seat is slightly thicker.",
+   "tool": "blender"
+  }
+ ]
+}

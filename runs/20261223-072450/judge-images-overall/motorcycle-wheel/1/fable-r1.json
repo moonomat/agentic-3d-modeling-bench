@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference in every view (tyre, rim, spokes, hub, sprocket), but the finish is too clean: uniform dark tyre without dust or wear, bright polished rim instead of dull grimy metal, and paler, less rusty spokes.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present and correctly shaped, but the tyre has uniform brown-filled grooves rather than patchy dust, the rim and hub are too bright with a mottled noise pattern, and the sprocket is too orange-brown.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches and the weathering is closest (dirty tyre, rusty spokes, rust-spotted rim), though the rim is still shinier than the reference and the dirt in the tread grooves is stronger and more orange.",
+   "tool": "blender"
+  }
+ ]
+}

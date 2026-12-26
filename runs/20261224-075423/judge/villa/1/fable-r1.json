@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Massing, balconies, ramp and rooftop glass box all match closely; roof parapet trim is missing, the ramp is greenish instead of grey, the garage door is grey instead of brown, and the glass has dark frames and railings the reference lacks.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Same accurate massing as the reference but without the roof parapet trim; brown slatted shutters replace the blue stair glazing, the garage door is dark grey instead of brown, the ramp is green and the railings and frames are dark.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 3,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "Massing and layout match well and the railings are light like the reference, but the glass is dark slate instead of light blue, the roof parapet trim is missing, the ramp is greenish and the garage door is grey instead of brown.",
+   "tool": "moon"
+  }
+ ]
+}

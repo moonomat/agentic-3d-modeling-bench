@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.667,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All major parts are present, but ribs, rims and recesses are sharper and more angular, with darker metallic shading and visible seams at several joins.",
+    "C r1: Major components match, but bosses and ribs have sharper transitions, the finish is darker and shinier, and dark artefacts appear around a bore and beneath the centre.",
+    "B r2: The main structure matches closely, but ribs and bosses have sharper transitions, several junctions show seams, and the finish is darker and shinier."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: All parts and proportions match closely, but the finish is darker and more metallic than the reference, one boss holds a black ring insert, and a dark jagged artefact shows at the centre in the below view.",
+    "C r1: All parts and proportions match, but one boss has a black ring insert, a dark jagged artefact shows at the centre in the below view, and the finish is somewhat more metallic than the reference.",
+    "B r2: All parts present and well proportioned, but one boss insert is black instead of metal, there is a dark jagged artefact inside the hub seen from below, and the rib beside the bracket is distorted into a wedge; finish slightly shinier than the reference."
+   ]
+  }
+ }
+}

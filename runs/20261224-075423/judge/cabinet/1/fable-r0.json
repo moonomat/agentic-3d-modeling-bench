@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view, including the eight drawer fronts and the back rails, but the carcass is mid-tan wood instead of the reference's uniform pale grey-white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Same overall box and drawer layout, but the back is a recessed panel with a full four-sided frame rather than the reference's left and bottom rails, and the carcass is the darkest, most saturated orange-tan of the three.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference in every view, and the pale beige carcass is the closest in tone, though still warmer than the reference's cool pale grey-white.",
+   "tool": "moon"
+  }
+ ]
+}

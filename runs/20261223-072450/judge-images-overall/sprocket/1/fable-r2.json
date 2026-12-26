@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with matching 13 teeth, 9 holes, raised hub and splined bore; adds dished scallops at the tooth valleys that the flat-faced reference lacks, and is brushed light silver metal rather than matte white.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Same correct layout of teeth, holes, hub and spline, but with added valley scallops, a slightly shallower-looking spline from the top, and a darker glossy grey metal finish far from the matte white reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Correct teeth, holes, hub and spline, but with added valley scallops, a hub ring that reads as a separate washer with a stepped inner lip from the top, and a mottled dark grey metal finish instead of matte white.",
+   "tool": "blender"
+  }
+ ]
+}

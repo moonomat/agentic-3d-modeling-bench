@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present; base legs flatter and less sloped than the reference, lever longer and hanging lower, seat cushion rounder; leather slightly greyer and glossier; faint ghost-like halo at the seat front edge.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 3,
+   "reason": "All parts present; seat is noticeably shorter front-to-back and puffier, armrests shorter, base flatter and lever longer than the reference; dark leather finish matches well; slight halo artefact at the seat front.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Closest match: seat depth, backrest and sloped five-star base agree with the reference; lever is longer and base rotated differently; leather reads slightly lighter with more pronounced seam highlights; geometry clean.",
+   "tool": "blender"
+  }
+ ]
+}

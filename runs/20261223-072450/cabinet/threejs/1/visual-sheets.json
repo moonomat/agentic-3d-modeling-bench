@@ -1,0 +1,33 @@
+{
+ "score": 2.167,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.667,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 2.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Matches the cabinet geometry and layout, but the saturated golden-brown casing and contrasting pale panels differ substantially from the cool grey reference.",
+    "B r1: Preserves the main form and all panels, but stronger panel gaps and rear border contrast accompany a markedly different golden-brown body.",
+    "A r2: Matches the cabinet proportions and panel layout, but the golden-brown casing and cream fronts differ strongly from the reference\u2019s cool grey finish; panel seams are more pronounced."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 2.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Geometry and drawer layout match the reference, but the saturated orange-brown wood carcass with light drawer fronts is far from the reference's monochrome pale grey finish.",
+    "B r1: Shape, proportions and drawer grid match, but the saturated orange-brown wood carcass and grey drawers are far from the reference's uniform pale grey-blue finish.",
+    "A r2: Geometry and 2x4 drawer layout match, but the carcass is a saturated orange-brown wood tone with contrasting grey drawer fronts instead of the reference's uniform pale grey-white."
+   ]
+  }
+ }
+}

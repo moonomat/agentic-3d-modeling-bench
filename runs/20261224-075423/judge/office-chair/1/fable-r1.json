@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present; chair is slightly smaller and sits lower with a shorter backrest, the under-seat lever is longer with a hanging handle, the finish is a bit glossier with paler seam lines, and there is a grey ghost fringe at the seat front in the side view.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 4,
+   "clean_geometry": 3,
+   "reason": "Very close match in proportions and black leather/plastic finish; the lever is longer with a hanging handle and a fuzzy semi-transparent fringe shows along the backrest and seat edges in the side view.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 4,
+   "clean_geometry": 4,
+   "reason": "Nearly indistinguishable in proportions, padding layout and finish; the only notable differences are a longer lever with a hanging handle and different castor orientations.",
+   "tool": "moon"
+  }
+ ]
+}

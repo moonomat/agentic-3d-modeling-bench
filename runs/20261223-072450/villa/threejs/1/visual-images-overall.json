@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: Main building and balconies match closely, but roof parapets are missing, the front boundary slopes incorrectly, and dark frames, greenish paving and grey doors replace lighter finishes.",
+    "C r1: Main architectural layout is close, but roof parapets and lower boundary walls are missing or altered; black window frames, transparent glazing and green paving differ visibly.",
+    "B r2: Building proportions and openings are close, but roof parapets are absent, the boundary wall has an incorrect wedge profile, and dark frames, greenish paving and grey doors differ."
+   ]
+  },
+  "fable": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.333,
+   "materials_and_finish": 2.333,
+   "clean_geometry": 3.667,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Massing, windows, balconies and ramp match closely, but the cream roof parapet trim is missing, the ramp and yard are green instead of light grey, the garage door is grey instead of brown, and frames and railings are dark instead of beige; glass is the closest light blue of the three.",
+    "C r1: Accurate massing with light blue glass closest to the reference, but the ramp is green, window frames and railings are dark, the brown door and cream trim are missing, and the roof parapet and ramp walls are simplified.",
+    "B r2: Same accurate massing with light blue glass closest to the reference, but the roof parapet trim is missing, the ramp is a solid wedge coloured green, railings are grey rather than cream and the garage door is grey instead of brown."
+   ]
+  }
+ }
+}

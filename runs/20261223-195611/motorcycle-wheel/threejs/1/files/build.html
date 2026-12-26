@@ -1,0 +1,11 @@
+<!doctype html><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<script type="module">
+import { GLTFExporter } from 'three/addons/exporters/GLTFExporter.js';
+import { buildWheel } from './model.js';
+window.build = async () => {
+  const w = buildWheel(); let t = 0, info = []; w.traverse(m => { if (m.isMesh) { const n = m.geometry.index.count / 3; t += n; let bad = 0; for (const v of m.geometry.attributes.position.array) if (!isFinite(v)) bad++; info.push(m.name + ' ' + n + (bad ? ' NaN!' + bad : '')); } });
+  const buf = new Uint8Array(await new GLTFExporter().parseAsync(w, { binary: true, onlyVisible: true })); let s = ''; for (let i = 0; i < buf.length; i += 32768) s += String.fromCharCode(...buf.subarray(i, i + 32768));
+  return { triangles: t, info, glb: btoa(s) };
+};
+window.ready = 1;
+</script>

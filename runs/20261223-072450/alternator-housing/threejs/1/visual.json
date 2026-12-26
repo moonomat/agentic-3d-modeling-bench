@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: All major parts are present with close proportions, but flange and rib transitions are sharper, the finish is more uniformly textured, and several junctions show seams or protruding edges.",
+    "B r1: Closely reproduces the parts and proportions, but flange edges and recesses are sharper, the finish is more metallic, and small seams and protrusions interrupt some joins.",
+    "A r2: All major parts are present; edges and ribs are sharper, the finish is more metallic, and small seams and stepped joins remain visible."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "score": 3.75,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Near-identical shape and layout including the back plate and bosses; main difference is a darker, glossier metallic grey than the reference's uniform matte light grey, plus a small dark spot in the hub from below.",
+    "B r1: All parts present including the pad under the ear, ribs and bosses, with near-identical proportions; the finish is somewhat darker and more metallic/satin than the reference's uniform matte light grey, and it lacks the fine cast surface texture.",
+    "A r2: All bosses, ribs, windows, lugs and the plate under the mounting ear are present and well placed; the finish is a slightly darker, more satin metal than the reference's matte light grey, with pale patches around some bosses."
+   ]
+  }
+ }
+}

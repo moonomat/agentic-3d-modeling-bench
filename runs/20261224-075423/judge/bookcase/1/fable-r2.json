@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 14,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present and geometry matches (frame, X side braces, five shelves, back panel, feet), with slightly shifted shelf heights; wood is much lighter, yellowish tan instead of the reference's dark red-brown, and the back panel lacks the reddish mottled finish.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry and proportions effectively identical to the reference; dark brown wood is close but less red and saturated, the back panel is plain grained wood with dark knots rather than the reddish mottled finish, and shelves are slightly darker.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts and proportions match, with the model sitting a few pixels lower in frame; wood is a noticeably lighter, paler tan-brown than the reference's dark red-brown, and the back panel lacks the reddish mottled finish.",
+   "tool": "blender"
+  }
+ ]
+}

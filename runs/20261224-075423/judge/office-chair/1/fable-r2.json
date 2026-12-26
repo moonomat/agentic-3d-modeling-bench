@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 19,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present and very close overall; seat cushion is thicker and rounder, the adjustment lever is much longer and droops, the backrest top is squarer, the leather is slightly lighter and glossier than the reference, and there is faint fringing at the seat front and backrest edge in the side view.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present with a dark matte finish closest to the reference; seat is thicker and rounder, the lever is oversized and drooping, the base is rotated with bulkier twin casters, the backrest top is squarer, and there is slight edge fringing on the seat front.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All parts present; backrest is a little shorter and squarer, the seat is thicker and wider, the lever is oversized and pokes out past the seat in the top view, the finish is slightly glossier, and a small stray peg sits under the base hub.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,6 @@
+compare: rendered deviation map tmp/cmp.webp
+compare: wrote metrics tmp/cmp.json
+
+real	0m41.235s
+user	0m29.840s
+sys	0m3.035s

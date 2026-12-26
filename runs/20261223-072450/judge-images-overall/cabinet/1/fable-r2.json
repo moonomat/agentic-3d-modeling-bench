@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 2,
+   "reason": "Geometry matches the reference (carcass, eight drawer fronts, recessed back), but the carcass is a saturated tan-brown wood colour with contrasting grey drawers instead of the uniform pale grey-white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference; the pale cream carcass with light grey drawers is the closest in tone, but still warm and two-tone rather than uniform cool grey-white.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference; the carcass is a mid tan/beige with grey drawers, noticeably warmer and darker than the uniform pale grey-white, though less saturated than A.",
+   "tool": "blender"
+  }
+ ]
+}

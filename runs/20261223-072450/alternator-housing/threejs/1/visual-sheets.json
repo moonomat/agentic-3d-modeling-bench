@@ -1,0 +1,33 @@
+{
+ "score": 3.5,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.333,
+   "overall": 3.333,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Shape and detail closely match, but surfaces are more reflective and some mounting-hole rims show jagged artefacts.",
+    "B r1: Closely matches the outlines, openings and rib layout; surfaces are slightly darker and more metallic, with sharper edges.",
+    "A r2: Closely matches the parts and proportions, but looks darker and more metallic, with small protrusions and irregularities around some rims."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 4.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 4.0,
+   "overall": 3.667,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Very close match in every part, rib and boss; only slightly darker and more contrasty than the lighter matte reference.",
+    "B r1: Near-identical housing with all ribs, bosses, windows and lugs in place; only slightly darker and more contrasty metal than the reference's lighter cast finish.",
+    "A r2: All bosses, ribs, cut-outs and the lug match closely; the finish is a little darker and glossier, more brushed-metal than the reference's matte cast surface."
+   ]
+  }
+ }
+}

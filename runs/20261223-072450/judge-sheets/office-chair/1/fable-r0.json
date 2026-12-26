@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All parts present and close in form, but the star base is flatter and thinner with a wider spread, the armrests are slightly smaller, the lever is longer and more prominent, and the upholstery is a little glossier than the reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "Very close chair with matching base, arms and under-seat mechanism; the backrest is more rounded and puffier at the top, the seat sits slightly lower and wider, and the leather finish is noticeably glossier than the matte reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 4,
+   "reason": "Closest match in proportions, armrest loops, base and casters; only minor differences in backrest top contour, cushion panel seams and a slightly more satin finish, plus a longer lever.",
+   "tool": "moon"
+  }
+ ]
+}

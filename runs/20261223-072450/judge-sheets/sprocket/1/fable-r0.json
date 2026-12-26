@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Sprocket with 13 teeth, splined bore and raised hub all present and well proportioned, but it has more lightening holes than the reference's eight plus scalloped tooth roots, and is grey brushed metal instead of matte white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 2,
+   "reason": "Correct overall sprocket form with hub and splines, but it has too many holes in a busier pattern, root scallops the reference lacks, and a darker grey metal finish rather than matte white.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closest match: tooth profile, hub, splines and hole count and placement are near the reference, with added scallops at the tooth roots; the finish is light brushed metal rather than matte white.",
+   "tool": "moon"
+  }
+ ]
+}

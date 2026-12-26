@@ -1,0 +1,43 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 15,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 3,
+   "reason": "All main parts are present, but cushions are more inflated and segmented, armrests thicker, controls oversized, and cushion edges visibly layered.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closely matches the chair structure, but upholstery is smoother and more segmented, the base is flatter, and adjustment controls are larger and hang lower.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 2,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "overall": 2,
+   "reason": "All main parts are present, but the pedestal is too long, the seat is shallower, and exaggerated cushion separation creates an open gap behind the head cushion.",
+   "tool": "threejs"
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 10,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with matching tread, spokes, hub and sprocket; rim and hub are cleaner and brighter than the grimy, weathered reference and the tyre has less dirt.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Complete wheel with correct proportions, but the tread reads as circumferential grooves rather than the reference's zigzag blocks, and the rim is shinier with a noisy speckled finish.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Complete wheel with correct proportions, but the tread zigzag is coarser and larger than the reference, with strong brown colouring in the grooves, and the rim is too bright and clean.",
+   "tool": "blender"
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "blender",
+  "C": "moon"
+ },
+ "seconds": 24,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 2,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but some edges and openings differ, the finish is much darker and shinier, and side seams and underside banding are visible.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Major parts and proportions match closely, but ribs and recesses are sharper, the finish is darker and more metallic, and small junction and rim artefacts remain.",
+   "tool": "blender"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are reproduced, but the central boss has an exaggerated base transition, surfaces are shinier, and conspicuous seams and abrupt surface patches remain.",
+   "tool": "moon"
+  }
+ ]
+}

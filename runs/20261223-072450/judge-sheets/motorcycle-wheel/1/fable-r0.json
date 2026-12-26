@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 9,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present (tyre, rim, spokes, hub, sprocket); rim is wider and much brighter/cleaner, spokes are rusty brown instead of dark, and the tread is a coarser zigzag than the reference's block pattern.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closest match: tread pattern and hub/sprocket proportions agree well; rim is shinier and cleaner, spokes are brown rather than dark, and the tyre lacks the reference's dusty weathering.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present with a good hub and sprocket; rim is wider and brighter with a mottled finish, tread is simpler and shallower than the reference, and spokes are brown instead of dark.",
+   "tool": "moon"
+  }
+ ]
+}

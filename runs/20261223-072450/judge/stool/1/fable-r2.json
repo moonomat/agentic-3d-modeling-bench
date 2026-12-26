@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 2,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 20,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "All parts present with matching straight tapered legs, stretchers and curled seat lip; seat slightly wider, and the wood is a darker, olive-brown tone with a strong pale streak instead of the reference's reddish-orange.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Complete and clean stool; seat a little wider and legs slightly more contoured at the top joints, wood is a mid brown that is less red and saturated than the reference.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Complete stool, but the legs bulge near the top and the apron's lower edge is curved, the seat is slightly wider, and the wood is yellower, streakier and glossier, with washed-out highlights on the legs from below.",
+   "tool": "blender"
+  }
+ ]
+}

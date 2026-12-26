@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference in every view, including the eight drawer fronts and the offset back recess, but the carcass is mid tan wood with light grey drawers instead of the uniform pale grey-white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "overall": 2,
+   "reason": "Same cabinet and drawer layout, but the back panel is recessed with a frame on all four sides rather than the reference's two-sided lip, and the saturated orange-brown carcass is furthest from the pale grey-white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Geometry matches the reference in every view, including the back recess; the pale cream carcass with light grey drawers is the closest colour but still warmer and two-toned against the uniform cool grey-white.",
+   "tool": "moon"
+  }
+ ]
+}

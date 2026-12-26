@@ -1,0 +1,43 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "All parts present and proportions close; seat front is thicker and more rolled, base legs flatter, height lever larger and more prominent, and the leather is slightly lighter and glossier than the reference.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 4,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Closest match with dark matte leather like the reference; differs in a rounder backrest top, thicker rolled seat front, flatter base legs and an oversized height lever.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "overall": 3,
+   "reason": "Complete and clean, but the gas column is thinner and taller, the backrest squarer, the base pokes out in front in the top view, the lever is larger, and the finish is glossier than the reference.",
+   "tool": "threejs"
+  }
+ ]
+}

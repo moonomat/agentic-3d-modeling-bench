@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "threejs",
+  "C": "moon"
+ },
+ "seconds": 12,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference chest with eight drawers and the same back recess, but the carcass is mid tan-brown with contrasting grey drawers instead of a uniform pale grey-white.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 1,
+   "clean_geometry": 4,
+   "reason": "Same box and drawer layout, but the back panel is recessed inside a full four-sided frame rather than the reference's left and bottom strips, and the saturated orange-brown wood colour is far from the pale grey-white.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Geometry matches the reference including the back recess; pale cream carcass with light grey drawers is the closest of the three, but still warmer and two-toned against the uniform cool grey-white.",
+   "tool": "moon"
+  }
+ ]
+}

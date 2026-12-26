@@ -1,0 +1,40 @@
+{
+ "judge": "fable",
+ "model": "claude-fable-5-2",
+ "rotation": 0,
+ "key": {
+  "A": "threejs",
+  "B": "moon",
+  "C": "blender"
+ },
+ "seconds": 13,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts present and proportions match (five shelves, X-braced sides, back panel, crown top, feet); wood is a lighter, greyer brown than the reference's deep reddish-brown and lacks the glossy, mottled back-panel finish.",
+   "tool": "threejs"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 2,
+   "clean_geometry": 4,
+   "reason": "Geometry and layout match the reference closely, but the wood is clearly paler and washed-out tan with a blotchy grain, well off the reference's dark reddish-brown, glossy finish.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 4,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All parts and proportions match; wood tone is a warm mid-brown, closest of the three in hue but still lighter and less red than the reference, with a more pronounced plywood grain and no glossy back panel.",
+   "tool": "blender"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "score": 3.0,
+ "judges": {
+  "astra": {
+   "completeness": 3.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "C r0: Major architectural parts match reasonably well, but missing roof parapets and a diagonal boundary wall alter the silhouette; glazing, railings and paving are substantially darker.",
+    "B r1: Building proportions are close, but roof edging and boundary walls differ, the front base has a diagonal edge, and dark glazing, gray doors and greenish paving depart from the reference.",
+    "A r2: Main building and balconies are present, but roof parapets are missing, the front boundary has a diagonal distortion, and glazing, paving and doors are too dark."
+   ]
+  },
+  "fable": {
+   "completeness": 3.333,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 2.0,
+   "clean_geometry": 3.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "C r0: Complete massing with balconies, railings and the roof box in the right places; the glazing is very dark, the ramp/ground is green-grey and wedge-like, the walls are slightly darker, and the cream roof trim and brown garage door are missing.",
+    "B r1: Same accurate massing and layout, but glass is near-black, walls are greyer, the ground is green instead of light grey, and the brown door and cream roof trim are missing; base is a wedge.",
+    "A r2: Massing, terraces, railings and rooftop glass box match well, but glazing is dark grey-black instead of light blue, the ramp is green instead of light grey, the brown garage door and cream roof trim are missing, and the base is a wedge rather than a full block."
+   ]
+  }
+ }
+}

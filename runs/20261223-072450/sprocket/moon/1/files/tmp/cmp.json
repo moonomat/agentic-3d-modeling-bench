@@ -1,0 +1,122 @@
+{
+  "summary": "PASS (F=1.00 vs 0.95). No regions out of tolerance. Area: 100% in-tol, 0% too big, 0% too small. Map: tmp/cmp.webp",
+  "target_diagonal": 0.101361,
+  "tolerance": 0.000506806,
+  "tolerance_rel": 0.005,
+  "precision_samples": 1000000,
+  "bounds": {
+    "target": {
+      "min": [
+        -0.0358942,
+        -0.0000927246,
+        -0.0365613
+      ],
+      "max": [
+        0.035635,
+        0.00883626,
+        0.0346985
+      ],
+      "size": [
+        0.0715291,
+        0.00892898,
+        0.0712598
+      ]
+    },
+    "input": {
+      "min": [
+        -0.0357114,
+        0,
+        -0.03631
+      ],
+      "max": [
+        0.0356294,
+        0.0088,
+        0.0346337
+      ],
+      "size": [
+        0.0713409,
+        0.0088,
+        0.0709437
+      ]
+    },
+    "size_ratio": [
+      0.997368,
+      0.985555,
+      0.995564
+    ],
+    "center_offset": [
+      0.0000886023,
+      0.0000282346,
+      0.000093231
+    ],
+    "center_offset_rel": 0.00129911
+  },
+  "fscore": 1,
+  "precision": 1,
+  "recall": 1,
+  "fscore_at": {
+    "0.5%": 1,
+    "1%": 1,
+    "2%": 1
+  },
+  "precision_at": {
+    "0.5%": 1,
+    "1%": 1,
+    "2%": 1
+  },
+  "recall_at": {
+    "0.5%": 1,
+    "1%": 1,
+    "2%": 1
+  },
+  "max_deviation": 0.000382519,
+  "max_deviation_rel": 0.00377382,
+  "mean_deviation": 0.000034761,
+  "mean_signed_deviation": 0.0000081843,
+  "mean_signed_deviation_rel": 0.0000807438,
+  "deviation_histogram": [
+    {
+      "band": "too_small_severe",
+      "color": "blue",
+      "from": null,
+      "to": -0.00101361,
+      "fraction": 0
+    },
+    {
+      "band": "too_small",
+      "color": "blue",
+      "from": -0.00101361,
+      "to": -0.000506806,
+      "fraction": 0
+    },
+    {
+      "band": "in_tolerance",
+      "color": "gray",
+      "from": -0.000506806,
+      "to": 0.000506806,
+      "fraction": 1
+    },
+    {
+      "band": "too_big",
+      "color": "red",
+      "from": 0.000506806,
+      "to": 0.00101361,
+      "fraction": 0
+    },
+    {
+      "band": "too_big_severe",
+      "color": "red",
+      "from": 0.00101361,
+      "to": null,
+      "fraction": 0
+    }
+  ],
+  "regions": [],
+  "pass": true,
+  "pass_threshold": 0.95,
+  "legend": {
+    "deviation_map": "TARGET surface: blue = too small (grow), gray = within tolerance, red = too big (shrink)."
+  },
+  "deviation_map": "tmp/cmp.webp",
+  "invented_map": null
+}

@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 2,
+ "key": {
+  "A": "moon",
+  "B": "threejs",
+  "C": "blender"
+ },
+ "seconds": 17,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "All major parts are present, but cushions are more inflated and regularly segmented, the base is flatter, and adjustment controls are oversized; upholstery lacks the reference\u2019s wrinkles.",
+   "tool": "moon"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 4,
+   "reason": "Complete chair with a shorter back, shallower seat and longer exposed pedestal; flatter base spokes and enlarged controls differ, while upholstery is smoother than the reference.",
+   "tool": "threejs"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but padding is more segmented, arm pads are thicker and controls larger; conspicuous gaps around cushion edges and the rear shell weaken the geometry.",
+   "tool": "blender"
+  }
+ ]
+}

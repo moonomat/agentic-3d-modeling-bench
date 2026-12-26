@@ -1,0 +1,40 @@
+{
+ "judge": "astra",
+ "model": "gpt-6-astra",
+ "rotation": 1,
+ "key": {
+  "A": "blender",
+  "B": "moon",
+  "C": "threejs"
+ },
+ "seconds": 20,
+ "results": [
+  {
+   "label": "A",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "All major parts are present, but ribs and recesses are sharper, the finish is darker and grainier, and several junctions show seams or abrupt steps.",
+   "tool": "blender"
+  },
+  {
+   "label": "B",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "The overall assembly matches closely, but the central boss has an exaggerated stepped base, edges are more angular, and the brighter metallic finish has visible surface seams.",
+   "tool": "moon"
+  },
+  {
+   "label": "C",
+   "completeness": 4,
+   "shape_and_layout": 3,
+   "materials_and_finish": 3,
+   "clean_geometry": 3,
+   "reason": "Major parts and proportions match well, but the finish is darker with conspicuously shiny rings, and the side wall and underside rim show thin seams and overlapping-looking edges.",
+   "tool": "threejs"
+  }
+ ]
+}

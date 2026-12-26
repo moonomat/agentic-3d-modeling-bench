@@ -1,0 +1,33 @@
+{
+ "score": 3.25,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "B r0: All main parts are present, but the back and seat are wider and more segmented, the base is flatter, controls are oversized, and some upholstery edges are uneven.",
+    "A r1: All main parts are present, but cushions are squarer and more segmented, the base is flatter, controls are oversized, and upholstery edges show minor irregularities.",
+    "C r2: The pedestal is longer and thinner, wheels are smaller, cushion seams are deeper, and upholstery is smoother with some uneven lower edges."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 3.0,
+   "clean_geometry": 3.0,
+   "score": 3.25,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "B r0: All parts present; backrest is a little shorter and thinner, lever is longer and pokes out in the top view, finish is slightly greyer and glossier than the reference, and a small stray piece sits under the base hub.",
+    "A r1: All parts present; chair is slightly smaller and sits lower with a shorter backrest, the under-seat lever is longer with a hanging handle, the finish is a bit glossier with paler seam lines, and there is a grey ghost fringe at the seat front in the side view.",
+    "C r2: All parts present; backrest is a little shorter and squarer, the seat is thicker and wider, the lever is oversized and pokes out past the seat in the top view, the finish is slightly glossier, and a small stray peg sits under the base hub."
+   ]
+  }
+ }
+}

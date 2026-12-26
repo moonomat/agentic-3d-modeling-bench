@@ -1,0 +1,33 @@
+{
+ "score": 2.833,
+ "judges": {
+  "astra": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.0,
+   "clean_geometry": 4.0,
+   "overall": 3.0,
+   "calls": 3,
+   "model": "gpt-6-astra",
+   "reasons": [
+    "A r0: All parts are present, but the bore has a broader bevel and the hub has extra edging; the dark reflective metal differs from the matte white reference.",
+    "C r1: Reproduces all main features with clean geometry, but teeth are more angular, the bore rim is more beveled, and the reflective gray metal differs strongly from the matte white reference.",
+    "B r2: The overall proportions match well, but the bore and small holes have more pronounced bevels, and the finish is reflective metal instead of matte white."
+   ]
+  },
+  "fable": {
+   "completeness": 4.0,
+   "shape_and_layout": 3.0,
+   "materials_and_finish": 1.667,
+   "clean_geometry": 3.667,
+   "overall": 2.667,
+   "calls": 3,
+   "model": "claude-fable-5-2",
+   "reasons": [
+    "A r0: Sprocket with 13 teeth, splined bore and raised hub all present and well proportioned, but it has more lightening holes than the reference's eight plus scalloped tooth roots, and is grey brushed metal instead of matte white.",
+    "C r1: Correct 13 teeth, 8 holes and splined hub with good proportions; tooth-valley chamfers are more pronounced and the finish is shiny grey metal, darker than the white reference.",
+    "B r2: Sprocket, hub and holes present, but the spline teeth are shallower with a larger bore, teeth are slightly more hooked, tooth-root scallops and extra holes are added, and the finish is shiny grey metal rather than matte white."
+   ]
+  }
+ }
+}
